@@ -771,7 +771,7 @@ export const CM2_SCIENCES_MELANGES_ET_SOLUTIONS: Lesson = {
       kind: 'choice',
       prompt: {
         fr: 'Quel verbe convient ? « Le sucre … dans le café. »',
-        es: '¿Qué verbo conviene? «El azúcar … en el café.»',
+        es: '¿Qué verbo conviene? «El azúcar … en el café».',
       },
       options: [
         {

@@ -457,7 +457,7 @@ export const SIXIEME_ANGLAIS_SCHOOL_LIFE: Lesson = {
           kind: 'steps',
           title: {
             fr: 'Transformer « She likes maths. »',
-            es: 'Transformar «She likes maths.»',
+            es: 'Transformar «She likes maths».',
           },
           steps: [
             {
@@ -770,7 +770,7 @@ export const SIXIEME_ANGLAIS_SCHOOL_LIFE: Lesson = {
             },
             explanation: {
               fr: "« My friend always has pizza on Friday. » L'adverbe always se place devant le verbe has.",
-              es: '«My friend always has pizza on Friday.» El adverbio always va delante del verbo has.',
+              es: '«My friend always has pizza on Friday». El adverbio always va delante del verbo has.',
             },
           },
         },
@@ -1138,7 +1138,7 @@ export const SIXIEME_ANGLAIS_SCHOOL_LIFE: Lesson = {
       },
       explanation: {
         fr: "Il est 8 h 45. Il manque un quart d'heure avant neuf heures : « It's quarter to nine. »",
-        es: "Son las 8:45. Falta un cuarto de hora para las nueve: «It's quarter to nine.»",
+        es: "Son las 8:45. Falta un cuarto de hora para las nueve: «It's quarter to nine».",
       },
     },
     {
@@ -1261,7 +1261,7 @@ export const SIXIEME_ANGLAIS_SCHOOL_LIFE: Lesson = {
       },
       explanation: {
         fr: 'La question commence par Does : la réponse courte reprend does. « Yes, she does. »',
-        es: 'La pregunta empieza por Does: la respuesta corta repite does. «Yes, she does.»',
+        es: 'La pregunta empieza por Does: la respuesta corta repite does. «Yes, she does».',
       },
     },
     {
@@ -1285,7 +1285,7 @@ export const SIXIEME_ANGLAIS_SCHOOL_LIFE: Lesson = {
       },
       explanation: {
         fr: "« I never go to school on Sunday. » L'adverbe never se place devant le verbe go.",
-        es: '«I never go to school on Sunday.» El adverbio never va delante del verbo go.',
+        es: '«I never go to school on Sunday». El adverbio never va delante del verbo go.',
       },
     },
     {
@@ -1302,7 +1302,7 @@ export const SIXIEME_ANGLAIS_SCHOOL_LIFE: Lesson = {
       },
       explanation: {
         fr: "Vrai. Le verbe est be : l'adverbe se place après. Avec un autre verbe, il passerait devant : « Hugo often arrives late. »",
-        es: 'Verdadero. El verbo es be: el adverbio va después. Con otro verbo iría delante: «Hugo often arrives late.»',
+        es: 'Verdadero. El verbo es be: el adverbio va después. Con otro verbo iría delante: «Hugo often arrives late».',
       },
     },
     {
@@ -1345,7 +1345,7 @@ export const SIXIEME_ANGLAIS_SCHOOL_LIFE: Lesson = {
       answer: 'a',
       explanation: {
         fr: "Il est 10 h 15 : un quart d'heure est passé depuis dix heures. « It's quarter past ten. »",
-        es: "Son las 10:15: ha pasado un cuarto de hora desde las diez. «It's quarter past ten.»",
+        es: "Son las 10:15: ha pasado un cuarto de hora desde las diez. «It's quarter past ten».",
       },
     },
     {
@@ -1408,7 +1408,7 @@ export const SIXIEME_ANGLAIS_SCHOOL_LIFE: Lesson = {
       kind: 'choice',
       prompt: {
         fr: "Hugo ne porte pas d'uniforme. Complète : « Hugo … a uniform. »",
-        es: 'Hugo no lleva uniforme. Completa: «Hugo … a uniform.»',
+        es: 'Hugo no lleva uniforme. Completa: «Hugo … a uniform».',
       },
       options: [
         { id: 'a', text: "doesn't wear" },
@@ -1419,7 +1419,7 @@ export const SIXIEME_ANGLAIS_SCHOOL_LIFE: Lesson = {
       answer: 'a',
       explanation: {
         fr: "Hugo est une seule personne : l'aide est does. Après « doesn't », le verbe n'a pas de -s : « Hugo doesn't wear a uniform. »",
-        es: "Hugo es una sola persona: la ayuda es does. Después de «doesn't», el verbo no lleva -s: «Hugo doesn't wear a uniform.»",
+        es: "Hugo es una sola persona: la ayuda es does. Después de «doesn't», el verbo no lleva -s: «Hugo doesn't wear a uniform».",
       },
     },
     {
@@ -1458,7 +1458,7 @@ export const SIXIEME_ANGLAIS_SCHOOL_LIFE: Lesson = {
       answer: 'a',
       explanation: {
         fr: "L'adverbe de fréquence se place devant le verbe, et le verbe garde son -s avec Maya : « Maya usually walks to school. »",
-        es: 'El adverbio de frecuencia va delante del verbo, y el verbo conserva su -s con Maya: «Maya usually walks to school.»',
+        es: 'El adverbio de frecuencia va delante del verbo, y el verbo conserva su -s con Maya: «Maya usually walks to school».',
       },
     },
     {
@@ -1507,7 +1507,7 @@ export const SIXIEME_ANGLAIS_SCHOOL_LIFE: Lesson = {
       id: 'negative',
       front: {
         fr: 'Mets à la forme négative : « She likes maths. »',
-        es: 'Pon en forma negativa: «She likes maths.»',
+        es: 'Pon en forma negativa: «She likes maths».',
       },
       back: "She doesn't like maths.",
     },
@@ -1515,7 +1515,7 @@ export const SIXIEME_ANGLAIS_SCHOOL_LIFE: Lesson = {
       id: 'question',
       front: {
         fr: 'Transforme en question : « You like art. »',
-        es: 'Transforma en pregunta: «You like art.»',
+        es: 'Transforma en pregunta: «You like art».',
       },
       back: "Do you like art? Yes, I do. / No, I don't.",
     },

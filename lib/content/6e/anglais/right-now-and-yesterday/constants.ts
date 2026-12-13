@@ -249,7 +249,7 @@ export const SIXIEME_ANGLAIS_RIGHT_NOW_AND_YESTERDAY: Lesson = {
             },
             explanation: {
               fr: '« The baby is sleeping. » : ça se passe maintenant, donc be + -ing. « The baby sleeps » dirait une habitude : le bébé dort, en général.',
-              es: '«The baby is sleeping.»: pasa ahora, así que be + -ing. «The baby sleeps» diría una costumbre: el bebé duerme, en general.',
+              es: '«The baby is sleeping»: pasa ahora, así que be + -ing. «The baby sleeps» diría una costumbre: el bebé duerme, en general.',
             },
           },
         },
@@ -1233,7 +1233,7 @@ export const SIXIEME_ANGLAIS_RIGHT_NOW_AND_YESTERDAY: Lesson = {
       mode: 'text',
       prompt: {
         fr: 'Écris le verbe visit au prétérit : « Last weekend, I … my aunt. »',
-        es: 'Escribe el verbo visit en pasado simple: «Last weekend, I … my aunt.»',
+        es: 'Escribe el verbo visit en pasado simple: «Last weekend, I … my aunt».',
       },
       answers: ['visited'],
       hint: {
@@ -1349,7 +1349,7 @@ export const SIXIEME_ANGLAIS_RIGHT_NOW_AND_YESTERDAY: Lesson = {
       },
       explanation: {
         fr: '« Yesterday, I went to the park with my cousin. » Le moment, le sujet, le verbe, puis le lieu et la personne.',
-        es: '«Yesterday, I went to the park with my cousin.» El momento, el sujeto, el verbo y después el lugar y la persona.',
+        es: '«Yesterday, I went to the park with my cousin». El momento, el sujeto, el verbo y después el lugar y la persona.',
       },
     },
     {
@@ -1392,7 +1392,7 @@ export const SIXIEME_ANGLAIS_RIGHT_NOW_AND_YESTERDAY: Lesson = {
       answer: 'a',
       explanation: {
         fr: "Ça se passe maintenant : be + verbe en -ing. « I'm reading a book. »",
-        es: 'Pasa ahora: be + verbo en -ing. «I’m reading a book.»',
+        es: 'Pasa ahora: be + verbo en -ing. «I’m reading a book».',
       },
     },
     {
@@ -1457,7 +1457,7 @@ export const SIXIEME_ANGLAIS_RIGHT_NOW_AND_YESTERDAY: Lesson = {
       mode: 'text',
       prompt: {
         fr: 'Écris le verbe watch au prétérit : « Last night, we … a film. »',
-        es: 'Escribe el verbo watch en pasado simple: «Last night, we … a film.»',
+        es: 'Escribe el verbo watch en pasado simple: «Last night, we … a film».',
       },
       answers: ['watched'],
       explanation: {

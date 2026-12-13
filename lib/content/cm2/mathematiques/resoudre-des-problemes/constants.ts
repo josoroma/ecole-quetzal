@@ -236,7 +236,7 @@ export const CM2_MATHS_RESOUDRE_DES_PROBLEMES: Lesson = {
           },
           body: {
             fr: '« Ana a 48 billes. C’est 15 de plus que Leo. » Ici, c’est Ana qui a le plus. La barre de Leo est la plus courte : 48 − 15 = 33 billes.\n\nDessine d’abord qui a le plus. Le schéma te dit s’il faut ajouter ou enlever.',
-            es: '«Ana tiene 48 canicas. Son 15 más que las de Leo.» Aquí es Ana quien tiene más. La barra de Leo es la más corta: 48 − 15 = 33 canicas.\n\nDibuja primero quién tiene más. El modelo te dice si hay que sumar o restar.',
+            es: '«Ana tiene 48 canicas. Son 15 más que las de Leo». Aquí es Ana quien tiene más. La barra de Leo es la más corta: 48 − 15 = 33 canicas.\n\nDibuja primero quién tiene más. El modelo te dice si hay que sumar o restar.',
           },
         },
         {
@@ -660,7 +660,7 @@ export const CM2_MATHS_RESOUDRE_DES_PROBLEMES: Lesson = {
           title: { fr: 'La phrase réponse', es: 'La frase de respuesta' },
           body: {
             fr: 'Elle reprend les mots de la question, avec le nombre trouvé et son unité.\n\nQuestion : « Combien la marchande rend-elle ? »\n\nRéponse : « La marchande rend 0,70 € à Kofi. »',
-            es: 'Retoma las palabras de la pregunta, con el número encontrado y su unidad.\n\nPregunta: «¿Cuánto devuelve la vendedora?»\n\nRespuesta: «La vendedora le devuelve 0,70 € a Kofi.»',
+            es: 'Retoma las palabras de la pregunta, con el número encontrado y su unidad.\n\nPregunta: «¿Cuánto devuelve la vendedora?»\n\nRespuesta: «La vendedora le devuelve 0,70 € a Kofi».',
           },
         },
         {
@@ -921,7 +921,7 @@ export const CM2_MATHS_RESOUDRE_DES_PROBLEMES: Lesson = {
       kind: 'truefalse',
       prompt: {
         fr: '« Inès a 34 ans. Elle a 26 ans de plus que son fils. » Pour trouver l’âge du fils, on calcule 34 + 26.',
-        es: '«Inés tiene 34 años. Tiene 26 años más que su hijo.» Para encontrar la edad del hijo, se calcula 34 + 26.',
+        es: '«Inés tiene 34 años. Tiene 26 años más que su hijo». Para encontrar la edad del hijo, se calcula 34 + 26.',
       },
       answer: false,
       hint: {

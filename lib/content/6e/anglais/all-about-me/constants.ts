@@ -198,7 +198,7 @@ export const SIXIEME_ANGLAIS_ALL_ABOUT_ME: Lesson = {
             },
             explanation: {
               fr: "« How old are you? » demande l'âge, et l'âge se dit avec be : « I'm eleven. » La réponse « I'm fine » va avec une autre question : « How are you? »",
-              es: "«How old are you?» pregunta la edad, y la edad se dice con be: «I'm eleven.» La respuesta «I'm fine» va con otra pregunta: «How are you?»",
+              es: "«How old are you?» pregunta la edad, y la edad se dice con be: «I'm eleven». La respuesta «I'm fine» va con otra pregunta: «How are you?»",
             },
           },
         },
@@ -920,7 +920,7 @@ export const SIXIEME_ANGLAIS_ALL_ABOUT_ME: Lesson = {
             },
             explanation: {
               fr: "« He's got a sister. Her name is Hana. » : « he » est Kenji, donc Hana est la sœur de Kenji. Lucía écrit « I haven't got a sister ».",
-              es: "«He's got a sister. Her name is Hana.»: «he» es Kenji, así que Hana es la hermana de Kenji. Lucía escribe «I haven't got a sister».",
+              es: "«He's got a sister. Her name is Hana»: «he» es Kenji, así que Hana es la hermana de Kenji. Lucía escribe «I haven't got a sister».",
             },
           },
         },
@@ -1117,7 +1117,7 @@ export const SIXIEME_ANGLAIS_ALL_ABOUT_ME: Lesson = {
       },
       explanation: {
         fr: "L'âge se dit avec be : « I'm eleven. » La forme longue est « I'm eleven years old », avec « old » à la fin.",
-        es: "La edad se dice con be: «I'm eleven.» La forma larga es «I'm eleven years old», con «old» al final.",
+        es: "La edad se dice con be: «I'm eleven». La forma larga es «I'm eleven years old», con «old» al final.",
       },
     },
     {
@@ -1186,7 +1186,7 @@ export const SIXIEME_ANGLAIS_ALL_ABOUT_ME: Lesson = {
       },
       explanation: {
         fr: "La question est posée avec be. Avec I, be donne am : « No, I'm not. » La réponse « No, I haven't » va avec une question en « Have you got…? ».",
-        es: "La pregunta se hace con be. Con I, be da am: «No, I'm not.» La respuesta «No, I haven't» va con una pregunta con «Have you got…?».",
+        es: "La pregunta se hace con be. Con I, be da am: «No, I'm not». La respuesta «No, I haven't» va con una pregunta con «Have you got…?».",
       },
     },
     {
@@ -1251,7 +1251,7 @@ export const SIXIEME_ANGLAIS_ALL_ABOUT_ME: Lesson = {
       mode: 'exact',
       prompt: {
         fr: 'Traduis en anglais, avec les majuscules : « Elle est mexicaine. »',
-        es: 'Traduce al inglés, con las mayúsculas: «Ella es mexicana.»',
+        es: 'Traduce al inglés, con las mayúsculas: «Ella es mexicana».',
       },
       answers: [
         'She is Mexican.',
@@ -1265,7 +1265,7 @@ export const SIXIEME_ANGLAIS_ALL_ABOUT_ME: Lesson = {
       },
       explanation: {
         fr: "« She is Mexican. » ou « She's Mexican. » La nationalité prend une majuscule et ne se met pas au féminin.",
-        es: "«She is Mexican.» o «She's Mexican.» La nacionalidad lleva mayúscula y no cambia en femenino.",
+        es: "«She is Mexican» o «She's Mexican». La nacionalidad lleva mayúscula y no cambia en femenino.",
       },
     },
     {
@@ -1273,7 +1273,7 @@ export const SIXIEME_ANGLAIS_ALL_ABOUT_ME: Lesson = {
       kind: 'multi',
       prompt: {
         fr: "Lis la fiche : « This is Kenji. He's twelve. He's from Japan. He's got a sister, but he hasn't got a pet. » Quelles phrases sont vraies ?",
-        es: "Lee la ficha: «This is Kenji. He's twelve. He's from Japan. He's got a sister, but he hasn't got a pet.» ¿Qué frases son verdaderas?",
+        es: "Lee la ficha: «This is Kenji. He's twelve. He's from Japan. He's got a sister, but he hasn't got a pet». ¿Qué frases son verdaderas?",
       },
       options: [
         { id: 'a', text: 'Kenji is Japanese.' },
@@ -1335,7 +1335,7 @@ export const SIXIEME_ANGLAIS_ALL_ABOUT_ME: Lesson = {
       kind: 'choice',
       prompt: {
         fr: "Kenji n'a pas de frère. Complète : « Kenji … a brother. »",
-        es: 'Kenji no tiene hermano. Completa: «Kenji … a brother.»',
+        es: 'Kenji no tiene hermano. Completa: «Kenji … a brother».',
       },
       options: [
         { id: 'a', text: "hasn't got" },
@@ -1346,7 +1346,7 @@ export const SIXIEME_ANGLAIS_ALL_ABOUT_ME: Lesson = {
       answer: 'a',
       explanation: {
         fr: "Kenji est une seule personne : has. La négation se met sur has : « Kenji hasn't got a brother. »",
-        es: "Kenji es una sola persona: has. La negación va en has: «Kenji hasn't got a brother.»",
+        es: "Kenji es una sola persona: has. La negación va en has: «Kenji hasn't got a brother».",
       },
     },
     {
@@ -1385,7 +1385,7 @@ export const SIXIEME_ANGLAIS_ALL_ABOUT_ME: Lesson = {
       answer: 'a',
       explanation: {
         fr: 'La réponse courte reprend has, sans got : « Yes, she has. »',
-        es: 'La respuesta corta repite has, sin got: «Yes, she has.»',
+        es: 'La respuesta corta repite has, sin got: «Yes, she has».',
       },
     },
     {
@@ -1402,7 +1402,7 @@ export const SIXIEME_ANGLAIS_ALL_ABOUT_ME: Lesson = {
       ],
       explanation: {
         fr: "Sofia est une fille : « She's from Spain. » Le frère est celui de Sofia : « Her brother ».",
-        es: "Sofia es una chica: «She's from Spain.» El hermano es de Sofia: «Her brother».",
+        es: "Sofia es una chica: «She's from Spain». El hermano es de Sofia: «Her brother».",
       },
     },
     {
@@ -1430,12 +1430,12 @@ export const SIXIEME_ANGLAIS_ALL_ABOUT_ME: Lesson = {
       mode: 'exact',
       prompt: {
         fr: 'Traduis en anglais, avec les majuscules : « Je suis espagnol. »',
-        es: 'Traduce al inglés, con las mayúsculas: «Soy español.»',
+        es: 'Traduce al inglés, con las mayúsculas: «Soy español».',
       },
       answers: ['I am Spanish.', "I'm Spanish.", 'I am Spanish', "I'm Spanish"],
       explanation: {
         fr: "« I am Spanish. » ou « I'm Spanish. » Le sujet I est obligatoire et la nationalité prend une majuscule.",
-        es: "«I am Spanish.» o «I'm Spanish.» El sujeto I es obligatorio y la nacionalidad lleva mayúscula.",
+        es: "«I am Spanish» o «I'm Spanish». El sujeto I es obligatorio y la nacionalidad lleva mayúscula.",
       },
     },
   ],

@@ -451,7 +451,7 @@ export const SIXIEME_ANGLAIS_MY_TOWN: Lesson = {
             kind: 'choice',
             prompt: {
               fr: 'Regarde le plan. Complète : « The post office is … the bank and the supermarket. »',
-              es: 'Mira el plano. Completa: «The post office is … the bank and the supermarket.»',
+              es: 'Mira el plano. Completa: «The post office is … the bank and the supermarket».',
             },
             visual: {
               kind: 'table',
@@ -784,7 +784,7 @@ export const SIXIEME_ANGLAIS_MY_TOWN: Lesson = {
             },
             explanation: {
               fr: '« Go straight on and take the first street on the left. » Le verbe ouvre la phrase, sans sujet : c’est l’impératif.',
-              es: '«Go straight on and take the first street on the left.» El verbo abre la frase, sin sujeto: es el imperativo.',
+              es: '«Go straight on and take the first street on the left». El verbo abre la frase, sin sujeto: es el imperativo.',
             },
           },
         },
@@ -1119,7 +1119,7 @@ export const SIXIEME_ANGLAIS_MY_TOWN: Lesson = {
       kind: 'truefalse',
       prompt: {
         fr: 'Regarde le plan. Cette phrase est-elle vraie ? « The café is opposite the bank. »',
-        es: 'Mira el plano. ¿Esta frase es verdadera? «The café is opposite the bank.»',
+        es: 'Mira el plano. ¿Esta frase es verdadera? «The café is opposite the bank».',
       },
       visual: {
         kind: 'table',
@@ -1152,7 +1152,7 @@ export const SIXIEME_ANGLAIS_MY_TOWN: Lesson = {
       kind: 'choice',
       prompt: {
         fr: 'Regarde le plan. Complète : « The library is … the cinema. »',
-        es: 'Mira el plano. Completa: «The library is … the cinema.»',
+        es: 'Mira el plano. Completa: «The library is … the cinema».',
       },
       visual: {
         kind: 'table',
@@ -1192,7 +1192,7 @@ export const SIXIEME_ANGLAIS_MY_TOWN: Lesson = {
       mode: 'text',
       prompt: {
         fr: 'Regarde le plan et complète avec un seul mot : « The bakery is next … the café. »',
-        es: 'Mira el plano y completa con una sola palabra: «The bakery is next … the café.»',
+        es: 'Mira el plano y completa con una sola palabra: «The bakery is next … the café».',
       },
       visual: {
         kind: 'table',
@@ -1217,7 +1217,7 @@ export const SIXIEME_ANGLAIS_MY_TOWN: Lesson = {
       },
       explanation: {
         fr: '« The bakery is next to the café. » Next ne va jamais seul : on dit « next to ».',
-        es: '«The bakery is next to the café.» Next nunca va solo: se dice «next to».',
+        es: '«The bakery is next to the café». Next nunca va solo: se dice «next to».',
       },
     },
     {
@@ -1273,7 +1273,7 @@ export const SIXIEME_ANGLAIS_MY_TOWN: Lesson = {
       kind: 'choice',
       prompt: {
         fr: 'Lucía est à la gare. Elle suit ces indications : « Go straight on. Take the first street on the right. » Où va-t-elle ?',
-        es: 'Lucía está en la estación. Sigue estas indicaciones: «Go straight on. Take the first street on the right.» ¿A dónde va?',
+        es: 'Lucía está en la estación. Sigue estas indicaciones: «Go straight on. Take the first street on the right». ¿A dónde va?',
       },
       visual: {
         kind: 'table',
@@ -1405,7 +1405,7 @@ export const SIXIEME_ANGLAIS_MY_TOWN: Lesson = {
       answer: 'a',
       explanation: {
         fr: "La réponse courte reprend there et is : « No, there isn't. » Il s'agit d'un seul cinéma, donc isn't et pas aren't.",
-        es: "La respuesta corta repite there e is: «No, there isn't.» Se trata de un solo cine, así que isn't y no aren't.",
+        es: "La respuesta corta repite there e is: «No, there isn't». Se trata de un solo cine, así que isn't y no aren't.",
       },
     },
     {
@@ -1467,7 +1467,7 @@ export const SIXIEME_ANGLAIS_MY_TOWN: Lesson = {
       kind: 'choice',
       prompt: {
         fr: 'Tu es à la gare. « Go straight on. Take the first street on the left. » Quel lieu trouves-tu dans cette rue ?',
-        es: 'Estás en la estación. «Go straight on. Take the first street on the left.» ¿Qué lugar encuentras en esa calle?',
+        es: 'Estás en la estación. «Go straight on. Take the first street on the left». ¿Qué lugar encuentras en esa calle?',
       },
       visual: {
         kind: 'table',
@@ -1511,7 +1511,7 @@ export const SIXIEME_ANGLAIS_MY_TOWN: Lesson = {
       ],
       explanation: {
         fr: 'On dit « on a farm » et « in the countryside » : « I live on a farm in the countryside. »',
-        es: 'Se dice «on a farm» e «in the countryside»: «I live on a farm in the countryside.»',
+        es: 'Se dice «on a farm» e «in the countryside»: «I live on a farm in the countryside».',
       },
     },
   ],

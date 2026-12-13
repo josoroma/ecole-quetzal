@@ -1294,7 +1294,7 @@ export const SIXIEME_HISTOIRE_GEO_PALEOLITHIQUE_NEOLITHIQUE: Lesson = {
       mode: 'number',
       prompt: {
         fr: 'Un panneau de musée indique : « Village fondé vers 5000 avant J.-C. » Il y a environ combien d’années ?',
-        es: 'Un cartel de museo dice: «Aldea fundada hacia 5000 a. C.» ¿Hace unos cuántos años?',
+        es: 'Un cartel de museo dice: «Aldea fundada hacia 5000 a. C.». ¿Hace unos cuántos años?',
       },
       answers: ['7000'],
       suffix: { fr: 'ans', es: 'años' },

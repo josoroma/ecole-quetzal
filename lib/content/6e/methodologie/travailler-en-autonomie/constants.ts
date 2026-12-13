@@ -217,7 +217,7 @@ export const SIXIEME_METHODOLOGIE_TRAVAILLER_EN_AUTONOMIE: Lesson = {
             {
               text: {
                 fr: 'Le professeur dit : « Le Nil est le plus long fleuve d’Afrique. Il traverse l’Égypte et se jette dans la mer Méditerranée. »',
-                es: 'El profesor dice: «El Nilo es el río más largo de África. Atraviesa Egipto y desemboca en el mar Mediterráneo.»',
+                es: 'El profesor dice: «El Nilo es el río más largo de África. Atraviesa Egipto y desemboca en el mar Mediterráneo».',
               },
             },
             {
@@ -279,7 +279,7 @@ export const SIXIEME_METHODOLOGIE_TRAVAILLER_EN_AUTONOMIE: Lesson = {
             kind: 'choice',
             prompt: {
               fr: 'Le professeur dit : « Les Grecs de l’Antiquité vivaient dans des cités indépendantes, comme Athènes et Sparte. » Quelle note garde le mieux le sens ?',
-              es: 'El profesor dice: «Los griegos de la Antigüedad vivían en ciudades independientes, como Atenas y Esparta.» ¿Qué apunte conserva mejor el sentido?',
+              es: 'El profesor dice: «Los griegos de la Antigüedad vivían en ciudades independientes, como Atenas y Esparta». ¿Qué apunte conserva mejor el sentido?',
             },
             options: [
               {
@@ -562,14 +562,14 @@ export const SIXIEME_METHODOLOGIE_TRAVAILLER_EN_AUTONOMIE: Lesson = {
                 id: 'precise',
                 text: {
                   fr: '« J’ai calculé le prix d’un ticket, mais je ne sais pas comment trouver le prix de quatre tickets. »',
-                  es: '«Calculé el precio de un boleto, pero no sé cómo encontrar el precio de cuatro boletos.»',
+                  es: '«Calculé el precio de un boleto, pero no sé cómo encontrar el precio de cuatro boletos».',
                 },
               },
               {
                 id: 'rien',
                 text: {
                   fr: '« Je ne comprends rien. »',
-                  es: '«No entiendo nada.»',
+                  es: '«No entiendo nada».',
                 },
               },
               {
@@ -583,7 +583,7 @@ export const SIXIEME_METHODOLOGIE_TRAVAILLER_EN_AUTONOMIE: Lesson = {
                 id: 'nul',
                 text: {
                   fr: '« Je suis nulle en maths. »',
-                  es: '«Soy mala para las mate.»',
+                  es: '«Soy mala para las mate».',
                 },
               },
             ],
@@ -1306,14 +1306,14 @@ export const SIXIEME_METHODOLOGIE_TRAVAILLER_EN_AUTONOMIE: Lesson = {
           id: 'precise',
           text: {
             fr: '« J’ai trouvé le verbe, mais je ne sais pas comment trouver son sujet. »',
-            es: '«Encontré el verbo, pero no sé cómo encontrar su sujeto.»',
+            es: '«Encontré el verbo, pero no sé cómo encontrar su sujeto».',
           },
         },
         {
           id: 'rien',
           text: {
             fr: '« Je n’y arrive pas. »',
-            es: '«No me sale.»',
+            es: '«No me sale».',
           },
         },
         {

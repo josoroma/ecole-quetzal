@@ -143,7 +143,7 @@ export const GUIDE_ACCOMPAGNER_SANS_FAIRE_A_LA_PLACE: Guide = {
               { fr: 'Avant', es: 'Antes' },
               {
                 fr: '« Qu’est-ce que l’exercice te demande ? Dis-le avec tes mots. »',
-                es: '«¿Qué te pide el ejercicio? Dilo con tus palabras.»',
+                es: '«¿Qué te pide el ejercicio? Dilo con tus palabras».',
               },
               {
                 fr: 'Il vérifie qu’il a compris ce qu’on attend de lui.',
@@ -181,7 +181,7 @@ export const GUIDE_ACCOMPAGNER_SANS_FAIRE_A_LA_PLACE: Guide = {
               { fr: 'Après', es: 'Después' },
               {
                 fr: '« Explique-moi comme si je n’avais jamais vu cette leçon. »',
-                es: '«Explícamelo como si yo nunca hubiera visto esta lección.»',
+                es: '«Explícamelo como si yo nunca hubiera visto esta lección».',
               },
               {
                 fr: 'Il s’explique les étapes.',
@@ -245,7 +245,7 @@ export const GUIDE_ACCOMPAGNER_SANS_FAIRE_A_LA_PLACE: Guide = {
             {
               text: {
                 fr: 'Demandez-lui jusqu’où il comprend : « Montre-moi la dernière ligne dont tu es sûr. »',
-                es: 'Pregúntele hasta dónde entiende: «Muéstrame la última línea de la que estás seguro.»',
+                es: 'Pregúntele hasta dónde entiende: «Muéstrame la última línea de la que estás seguro».',
               },
             },
             {
@@ -278,7 +278,7 @@ export const GUIDE_ACCOMPAGNER_SANS_FAIRE_A_LA_PLACE: Guide = {
           kind: 'text',
           body: {
             fr: 'Le découragement demande une autre réponse. Ryan et Deci (2000) placent le sentiment de compétence parmi les besoins qui soutiennent la motivation, et le CSEN, le conseil scientifique de l’éducation nationale en France, conseille de viser la maîtrise : l’enfant se compare à lui-même. Le guide de l’EEF compte la gestion des émotions parmi ce que l’adulte peut aider l’enfant à apprendre.\n\nQuand il dit « je suis nul », ouvrez « Mes progrès » et montrez-lui une leçon qui avait une étoile et en a deux maintenant. Ou donnez-lui un fait précis : « Lundi, tu ne savais pas encore poser cette division. Aujourd’hui, tu as fait seul les deux premières étapes. »',
-            es: 'El desánimo pide otra respuesta. Ryan y Deci (2000) ubican el sentimiento de competencia entre las necesidades que sostienen la motivación, y el CSEN, el consejo científico del ministerio francés de educación, aconseja apuntar al dominio: el niño se compara consigo mismo. La guía de la EEF cuenta el manejo de las emociones entre lo que el adulto puede ayudar al niño a aprender.\n\nCuando diga «no sirvo para esto», abra «Mi progreso» y muéstrele una lección que tenía una estrella y ahora tiene dos. O dele un hecho preciso: «El lunes todavía no sabías plantear esta división. Hoy hiciste solo los dos primeros pasos.»',
+            es: 'El desánimo pide otra respuesta. Ryan y Deci (2000) ubican el sentimiento de competencia entre las necesidades que sostienen la motivación, y el CSEN, el consejo científico del ministerio francés de educación, aconseja apuntar al dominio: el niño se compara consigo mismo. La guía de la EEF cuenta el manejo de las emociones entre lo que el adulto puede ayudar al niño a aprender.\n\nCuando diga «no sirvo para esto», abra «Mi progreso» y muéstrele una lección que tenía una estrella y ahora tiene dos. O dele un hecho preciso: «El lunes todavía no sabías plantear esta división. Hoy hiciste solo los dos primeros pasos».',
           },
         },
       ],
@@ -309,40 +309,40 @@ export const GUIDE_ACCOMPAGNER_SANS_FAIRE_A_LA_PLACE: Guide = {
           ],
           rows: [
             [
-              { fr: '« Tu es intelligent. »', es: '«Eres muy inteligente.»' },
+              { fr: '« Tu es intelligent. »', es: '«Eres muy inteligente».' },
               {
                 fr: '« Tu as vérifié ton résultat avec un calcul approché. »',
-                es: '«Comprobaste tu resultado con un cálculo aproximado.»',
+                es: '«Comprobaste tu resultado con un cálculo aproximado».',
               },
             ],
             [
               {
                 fr: '« Bravo, c’est parfait. »',
-                es: '«Muy bien, está perfecto.»',
+                es: '«Muy bien, está perfecto».',
               },
               {
                 fr: '« Tu as relu ta dictée et trouvé seul deux accords oubliés. »',
-                es: '«Releíste tu dictado y encontraste solo dos concordancias que faltaban.»',
+                es: '«Releíste tu dictado y encontraste solo dos concordancias que faltaban».',
               },
             ],
             [
               {
                 fr: '« Pourtant, c’est facile. »',
-                es: '«Pero si es fácil.»',
+                es: '«Pero si es fácil».',
               },
               {
                 fr: '« Celui-là était difficile, et tu as essayé une autre méthode. »',
-                es: '«Ese era difícil y probaste otro método.»',
+                es: '«Ese era difícil y probaste otro método».',
               },
             ],
             [
               {
                 fr: '« Tu vas plus vite que ta sœur. »',
-                es: '«Vas más rápido que tu hermana.»',
+                es: '«Vas más rápido que tu hermana».',
               },
               {
                 fr: '« Quatorze calculs cette fois, onze lundi dernier. »',
-                es: '«Catorce cálculos esta vez, once el lunes pasado.»',
+                es: '«Catorce cálculos esta vez, once el lunes pasado».',
               },
             ],
           ],

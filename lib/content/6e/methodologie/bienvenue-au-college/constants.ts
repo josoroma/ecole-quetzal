@@ -350,7 +350,7 @@ export const SIXIEME_METHODOLOGIE_BIENVENUE_AU_COLLEGE: Lesson = {
             {
               text: {
                 fr: 'Mardi, la professeure de maths dit : « Pour jeudi, exercices 3 et 4 page 52. »',
-                es: 'El martes, la profesora de matemáticas dice: «Para el jueves, ejercicios 3 y 4 de la página 52.»',
+                es: 'El martes, la profesora de matemáticas dice: «Para el jueves, ejercicios 3 y 4 de la página 52».',
               },
             },
             {
@@ -622,7 +622,7 @@ export const SIXIEME_METHODOLOGIE_BIENVENUE_AU_COLLEGE: Lesson = {
             {
               text: {
                 fr: 'Choisis **un** objectif précis, que tu peux faire chaque semaine : « Je me teste sur ma leçon de maths le mardi et le jeudi. »',
-                es: 'Elige **un** objetivo preciso que puedas cumplir cada semana: «Me pongo a prueba con mi lección de mate el martes y el jueves.»',
+                es: 'Elige **un** objetivo preciso que puedas cumplir cada semana: «Me pongo a prueba con mi lección de mate el martes y el jueves».',
               },
             },
             {
@@ -1185,7 +1185,7 @@ export const SIXIEME_METHODOLOGIE_BIENVENUE_AU_COLLEGE: Lesson = {
       kind: 'multi',
       prompt: {
         fr: 'Le bilan de Diego dit en maths : « Des leçons pas assez apprises. » Quels objectifs sont assez précis pour être cochés chaque semaine ?',
-        es: 'El boletín de Diego dice en mate: «Lecciones poco estudiadas.» ¿Qué objetivos son lo bastante precisos para marcarlos cada semana?',
+        es: 'El boletín de Diego dice en mate: «Lecciones poco estudiadas». ¿Qué objetivos son lo bastante precisos para marcarlos cada semana?',
       },
       options: [
         {

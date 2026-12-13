@@ -245,7 +245,7 @@ export const GUIDE_LIRE_ECRIRE_CHAQUE_JOUR: Guide = {
             {
               text: {
                 fr: 'Dites-lui ce que vous faites : « Je compte les mots que tu lis pendant une minute. Lis bien, sans sauter de mots. »',
-                es: 'Dígale lo que va a hacer: «Voy a contar las palabras que lees durante un minuto. Lee bien, sin saltarte palabras.»',
+                es: 'Dígale lo que va a hacer: «Voy a contar las palabras que lees durante un minuto. Lee bien, sin saltarte palabras».',
               },
             },
             {

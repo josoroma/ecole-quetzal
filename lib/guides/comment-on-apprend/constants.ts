@@ -172,37 +172,37 @@ export const GUIDE_COMMENT_ON_APPREND: Guide = {
           ],
           rows: [
             [
-              { fr: '« Bien. »', es: '«Bien.»' },
+              { fr: '« Bien. »', es: '«Bien».' },
               {
                 fr: '« Tu as aligné les virgules avant d’additionner : c’est pour ça que le résultat est juste. »',
-                es: '«Alineaste las comas antes de sumar: por eso el resultado es correcto.»',
+                es: '«Alineaste las comas antes de sumar: por eso el resultado es correcto».',
               },
             ],
             [
-              { fr: '« C’est faux. »', es: '«Está mal.»' },
+              { fr: '« C’est faux. »', es: '«Está mal».' },
               {
                 fr: '« Relis la question : elle demande le périmètre, et tu as calculé l’aire. »',
-                es: '«Vuelve a leer la pregunta: pide el perímetro y tú calculaste el área.»',
+                es: '«Vuelve a leer la pregunta: pide el perímetro y tú calculaste el área».',
               },
             ],
             [
               {
                 fr: '« Fais attention à l’orthographe. »',
-                es: '«Fíjate en la ortografía.»',
+                es: '«Fíjate en la ortografía».',
               },
               {
                 fr: '« Il reste un accord à corriger dans la deuxième phrase. Cherche le sujet du verbe. »',
-                es: '«Queda una concordancia por corregir en la segunda oración. Busca el sujeto del verbo.»',
+                es: '«Queda una concordancia por corregir en la segunda oración. Busca el sujeto del verbo».',
               },
             ],
             [
               {
                 fr: '« Tu ne sais pas tes tables. »',
-                es: '«No te sabes las tablas.»',
+                es: '«No te sabes las tablas».',
               },
               {
                 fr: '« Les tables de 2 à 5 sont sues. Cette semaine, on travaille celle de 7. »',
-                es: '«Ya te sabes las tablas del 2 al 5. Esta semana trabajamos la del 7.»',
+                es: '«Ya te sabes las tablas del 2 al 5. Esta semana trabajamos la del 7».',
               },
             ],
           ],
