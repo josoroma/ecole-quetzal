@@ -1,3 +1,4 @@
+import { SIXIEME_ANGLAIS } from '@/lib/content/6e/anglais/constants'
 import { SIXIEME_FRANCAIS } from '@/lib/content/6e/francais/constants'
 import { SIXIEME_HISTOIRE_GEO } from '@/lib/content/6e/histoire-geo/constants'
 import { SIXIEME_MATHEMATIQUES } from '@/lib/content/6e/mathematiques/constants'
@@ -26,5 +27,6 @@ export const COURSES: SubjectCourse[] = [
   SIXIEME_FRANCAIS,
   SIXIEME_HISTOIRE_GEO,
   SIXIEME_SCIENCES,
+  SIXIEME_ANGLAIS,
   SIXIEME_METHODOLOGIE,
 ]
