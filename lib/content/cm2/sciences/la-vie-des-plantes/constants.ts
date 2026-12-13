@@ -267,8 +267,8 @@ export const CM2_SCIENCES_LA_VIE_DES_PLANTES: Lesson = {
         {
           kind: 'text',
           body: {
-            fr: 'Entre A et B, seule l’eau change : sans eau, la graine ne germe pas. Entre A et C, seule la lumière change : la graine germe quand même.\n\nPour D, regarde bien. Le réfrigérateur est froid, mais il est aussi sombre. On le compare donc à C, sombre lui aussi : seule la température change. Au froid, la graine ne germe pas.',
-            es: 'Entre A y B solo cambia el agua: sin agua, la semilla no germina. Entre A y C solo cambia la luz: la semilla germina igual.\n\nPara D, mira bien. El refrigerador es frío, pero también es oscuro. Se compara entonces con C, que también está a oscuras: solo cambia la temperatura. En el frío, la semilla no germina.',
+            fr: 'Entre A et B, seule l’eau change : sans eau, la graine ne germe pas. Entre A et C, seule la lumière change : la graine germe quand même.\n\nPour D, regarde bien. Le réfrigérateur est froid, mais il est aussi sombre. On le compare donc à C, sombre lui aussi : seule la température change. Au froid, le haricot ne germe pas. Chaque espèce a ses températures : certaines graines germent au frais, d’autres seulement au chaud.',
+            es: 'Entre A y B solo cambia el agua: sin agua, la semilla no germina. Entre A y C solo cambia la luz: la semilla germina igual.\n\nPara D, mira bien. El refrigerador es frío, pero también es oscuro. Se compara entonces con C, que también está a oscuras: solo cambia la temperatura. En el frío, el frijol no germina. Cada especie tiene sus temperaturas: algunas semillas germinan con el fresco y otras solo con el calor.',
           },
         },
         {
@@ -394,10 +394,10 @@ export const CM2_SCIENCES_LA_VIE_DES_PLANTES: Lesson = {
         {
           kind: 'callout',
           tone: 'culture',
-          title: { fr: 'En sixième', es: 'En sixième' },
+          title: { fr: 'Au collège', es: 'En secundaria' },
           body: {
             fr: 'Au collège, tu apprendras le nom de cette fabrication de matière à la lumière : la photosynthèse.',
-            es: 'En *sixième* (primer año de secundaria) vas a aprender el nombre de esa fabricación de materia con la luz: la fotosíntesis.',
+            es: 'En el *collège* (los cuatro primeros años de secundaria) vas a aprender el nombre de esa fabricación de materia con la luz: la fotosíntesis.',
           },
         },
         {
@@ -664,8 +664,8 @@ export const CM2_SCIENCES_LA_VIE_DES_PLANTES: Lesson = {
       es: 'Una semilla contiene una planta pequeña y reservas. Está **viva**, en espera.',
     },
     {
-      fr: 'Pour **germer**, une graine a besoin d’eau, d’air et d’une température douce. Elle n’a besoin ni de terre ni de lumière.',
-      es: 'Para **germinar**, una semilla necesita agua, aire y una temperatura templada. No necesita ni tierra ni luz.',
+      fr: 'Pour **germer**, une graine comme le haricot a besoin d’eau, d’air et d’une température douce. Elle n’a besoin ni de terre ni de lumière.',
+      es: 'Para **germinar**, una semilla como el frijol necesita agua, aire y una temperatura templada. No necesita ni tierra ni luz.',
     },
     {
       fr: 'Pour **grandir**, une plante verte a besoin de lumière, d’eau, de sels minéraux et d’un gaz de l’air.',
@@ -1406,8 +1406,8 @@ export const CM2_SCIENCES_LA_VIE_DES_PLANTES: Lesson = {
     {
       id: 'germer',
       front: {
-        fr: 'De quoi une graine a-t-elle besoin pour germer ?',
-        es: '¿Qué necesita una semilla para germinar?',
+        fr: 'De quoi une graine de haricot a-t-elle besoin pour germer ?',
+        es: '¿Qué necesita una semilla de frijol para germinar?',
       },
       back: {
         fr: 'D’eau, d’air et d’une température douce. Ni terre ni lumière.',

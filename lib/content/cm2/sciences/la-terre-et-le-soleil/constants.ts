@@ -94,12 +94,12 @@ export const CM2_SCIENCES_LA_TERRE_ET_LE_SOLEIL: Lesson = {
             [
               { fr: 'Uranus', es: 'Urano' },
               { fr: 'géante', es: 'gigante' },
-              { fr: '84 ans', es: '84 años' },
+              { fr: 'environ 84 ans', es: 'unos 84 años' },
             ],
             [
               { fr: 'Neptune', es: 'Neptuno' },
               { fr: 'géante', es: 'gigante' },
-              { fr: '165 ans', es: '165 años' },
+              { fr: 'environ 165 ans', es: 'unos 165 años' },
             ],
           ],
         },
@@ -401,8 +401,8 @@ export const CM2_SCIENCES_LA_TERRE_ET_LE_SOLEIL: Lesson = {
             },
             {
               text: {
-                fr: 'En été, à midi, le Soleil est haut dans le ciel : ses rayons arrivent presque droits, comme avec la lampe droite. En hiver, il reste bas : ses rayons arrivent penchés, comme avec la lampe penchée.',
-                es: 'En verano, a mediodía, el Sol está alto en el cielo: sus rayos llegan casi derechos, como con la linterna derecha. En invierno se queda bajo: sus rayos llegan inclinados, como con la linterna inclinada.',
+                fr: 'En été, à midi, le Soleil est haut dans le ciel : ses rayons arrivent plus droits, comme avec la lampe droite. En hiver, il reste bas : ses rayons arrivent penchés, comme avec la lampe penchée.',
+                es: 'En verano, a mediodía, el Sol está alto en el cielo: sus rayos llegan más derechos, como con la linterna derecha. En invierno se queda bajo: sus rayos llegan inclinados, como con la linterna inclinada.',
               },
             },
             {
@@ -631,8 +631,8 @@ export const CM2_SCIENCES_LA_TERRE_ET_LE_SOLEIL: Lesson = {
         {
           kind: 'text',
           body: {
-            fr: 'La ligne qui sépare le jour de la nuit coupe toujours l’équateur en deux moitiés égales. Un endroit situé sur l’équateur passe donc la moitié de chaque tour de la Terre au soleil : 12 heures de jour, toute l’année. Plus on s’éloigne de l’équateur, plus l’inclinaison de l’axe allonge les jours d’été et raccourcit les jours d’hiver.\n\nPrès de l’équateur, le Soleil de midi reste haut dans le ciel toute l’année. Il n’y a donc pas de saison froide comme l’hiver de la France.',
-            es: 'La línea que separa el día de la noche siempre corta el ecuador en dos mitades iguales. Un lugar situado sobre el ecuador pasa entonces la mitad de cada vuelta de la Tierra al sol: 12 horas de día, todo el año. Cuanto más lejos del ecuador, más alarga la inclinación del eje los días de verano y más acorta los de invierno.\n\nCerca del ecuador, el Sol del mediodía se mantiene alto en el cielo todo el año. Por eso no hay una estación fría como el invierno de Francia.',
+            fr: 'La ligne qui sépare le jour de la nuit coupe toujours l’équateur en deux moitiés égales. Un endroit situé sur l’équateur passe donc la moitié de chaque tour de la Terre au soleil : environ 12 heures de jour, toute l’année. Plus on s’éloigne de l’équateur, plus l’inclinaison de l’axe allonge les jours d’été et raccourcit les jours d’hiver.\n\nPrès de l’équateur, le Soleil de midi reste haut dans le ciel toute l’année. Il n’y a donc pas de saison froide comme l’hiver de la France.',
+            es: 'La línea que separa el día de la noche siempre corta el ecuador en dos mitades iguales. Un lugar situado sobre el ecuador pasa entonces la mitad de cada vuelta de la Tierra al sol: unas 12 horas de día, todo el año. Cuanto más lejos del ecuador, más alarga la inclinación del eje los días de verano y más acorta los de invierno.\n\nCerca del ecuador, el Sol del mediodía se mantiene alto en el cielo todo el año. Por eso no hay una estación fría como el invierno de Francia.',
           },
         },
         {

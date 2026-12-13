@@ -223,8 +223,8 @@ export const CM2_SCIENCES_OBJETS_TECHNIQUES_ET_PROGRAMMATION: Lesson = {
           tone: 'idee',
           title: { fr: 'Avec une chaîne', es: 'Con una cadena' },
           body: {
-            fr: 'Sur un vélo, le plateau et le pignon ne se touchent pas. La chaîne les relie : ils tournent dans le **même sens**. Le pignon a souvent moins de dents que le plateau, alors la roue arrière fait plusieurs tours pour un tour de pédales.',
-            es: 'En una bicicleta, el plato y el piñón no se tocan. La cadena los une: giran en el **mismo sentido**. El piñón suele tener menos dientes que el plato, así que la rueda trasera da varias vueltas por cada vuelta de los pedales.',
+            fr: 'Sur un vélo, le plateau et le pignon ne se touchent pas. La chaîne les relie : ils tournent dans le **même sens**. Le pignon a souvent moins de dents que le plateau, alors la roue arrière fait plus d’un tour pour un tour de pédales.',
+            es: 'En una bicicleta, el plato y el piñón no se tocan. La cadena los une: giran en el **mismo sentido**. El piñón suele tener menos dientes que el plato, así que la rueda trasera da más de una vuelta por cada vuelta de los pedales.',
           },
         },
         {

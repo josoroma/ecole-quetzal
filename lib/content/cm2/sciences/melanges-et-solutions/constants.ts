@@ -349,8 +349,8 @@ export const CM2_SCIENCES_MELANGES_ET_SOLUTIONS: Lesson = {
             [
               { fr: 'Tri à l’aimant', es: 'Separación con imán' },
               {
-                fr: 'On approche un aimant. Il attire les objets en fer ou en acier.',
-                es: 'Se acerca un imán. Atrae los objetos de hierro o de acero.',
+                fr: 'On approche un aimant. Il attire les objets en fer et la plupart des objets en acier.',
+                es: 'Se acerca un imán. Atrae los objetos de hierro y la mayoría de los objetos de acero.',
               },
               {
                 fr: 'Clous et sable, trombones et riz',

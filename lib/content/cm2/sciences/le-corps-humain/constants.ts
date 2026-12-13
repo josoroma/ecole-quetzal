@@ -311,8 +311,8 @@ export const CM2_SCIENCES_LE_CORPS_HUMAIN: Lesson = {
             es: 'No se espira solo dióxido de carbono',
           },
           body: {
-            fr: 'L’air que tu inspires n’est pas du dioxygène pur : il en contient environ un cinquième. L’air que tu expires en contient encore, un peu moins, avec davantage de dioxyde de carbone.\n\nLes poumons ne sont pas des ballons vides. Ils ressemblent à des éponges et n’ont pas de muscle. Le **diaphragme**, un muscle placé juste dessous, et les muscles des côtes les font se gonfler.',
-            es: 'El aire que inspiras no es oxígeno puro: contiene más o menos una quinta parte. El aire que espiras todavía contiene, un poco menos, con más dióxido de carbono.\n\nLos pulmones no son globos vacíos. Se parecen a esponjas y no tienen músculo. El **diafragma**, un músculo situado justo debajo, y los músculos de las costillas hacen que se inflen.',
+            fr: 'L’air que tu inspires n’est pas du dioxygène pur : il en contient environ un cinquième. L’air que tu expires en contient encore, un peu moins, avec davantage de dioxyde de carbone.\n\nLes poumons ne sont pas des ballons vides. Ils ressemblent à des éponges et ne se gonflent pas tout seuls. Le **diaphragme**, un muscle placé juste dessous, et les muscles des côtes les font se gonfler.',
+            es: 'El aire que inspiras no es oxígeno puro: contiene más o menos una quinta parte. El aire que espiras todavía contiene, un poco menos, con más dióxido de carbono.\n\nLos pulmones no son globos vacíos. Se parecen a esponjas y no se inflan solos. El **diafragma**, un músculo situado justo debajo, y los músculos de las costillas hacen que se inflen.',
           },
         },
         {
@@ -477,8 +477,8 @@ export const CM2_SCIENCES_LE_CORPS_HUMAIN: Lesson = {
             es: 'La sangre nunca es azul',
           },
           body: {
-            fr: 'Sur les schémas, on colorie en rouge le sang riche en dioxygène et en bleu celui qui en contient moins. C’est un code de couleurs. Le vrai sang est toujours rouge, plus clair ou plus sombre.\n\nLe cœur n’est pas à gauche. Il est au milieu de la poitrine, entre les deux poumons, avec la pointe tournée vers la gauche.',
-            es: 'En los esquemas se pinta de rojo la sangre rica en oxígeno y de azul la que contiene menos. Es un código de colores. La sangre de verdad siempre es roja, más clara o más oscura.\n\nEl corazón no está a la izquierda. Está en el centro del pecho, entre los dos pulmones, con la punta dirigida hacia la izquierda.',
+            fr: 'Sur les schémas, on colorie en rouge le sang riche en dioxygène et en bleu celui qui en contient moins. C’est un code de couleurs. Le vrai sang est toujours rouge, plus clair ou plus sombre.\n\nLe cœur n’est pas tout à gauche. Il est près du milieu de la poitrine, entre les deux poumons, un peu décalé vers la gauche, avec la pointe tournée vers la gauche.',
+            es: 'En los esquemas se pinta de rojo la sangre rica en oxígeno y de azul la que contiene menos. Es un código de colores. La sangre de verdad siempre es roja, más clara o más oscura.\n\nEl corazón no está del todo a la izquierda. Está cerca del centro del pecho, entre los dos pulmones, un poco corrido hacia la izquierda, con la punta dirigida hacia la izquierda.',
           },
         },
         {
@@ -693,8 +693,8 @@ export const CM2_SCIENCES_LE_CORPS_HUMAIN: Lesson = {
                 es: 'El corazón y los músculos se vuelven más fuertes cuando trabajan.',
               },
               {
-                fr: 'L’Organisation mondiale de la santé conseille aux enfants une heure d’activité par jour en moyenne.',
-                es: 'La Organización Mundial de la Salud aconseja a los niños una hora de actividad al día en promedio.',
+                fr: 'L’Organisation mondiale de la santé conseille aux enfants au moins une heure par jour en moyenne d’une activité qui fait respirer plus vite.',
+                es: 'La Organización Mundial de la Salud aconseja a los niños al menos una hora al día en promedio de una actividad que haga respirar más rápido.',
               },
             ],
           ],
@@ -762,8 +762,8 @@ export const CM2_SCIENCES_LE_CORPS_HUMAIN: Lesson = {
             es: 'Un plato de arroz con frijoles',
           },
           body: {
-            fr: 'Du riz et des haricots noirs dans la même assiette : un féculent et un aliment riche en protéines. Avec un œuf, une tranche de papaye et un verre d’eau, quatre familles sont réunies.\n\nLes sodas et les bonbons apportent beaucoup de sucre et presque rien d’autre. L’eau est la seule boisson dont le corps a besoin.',
-            es: 'Arroz y frijoles negros en el mismo plato: un cereal y un alimento rico en proteínas. Con un huevo, una tajada de papaya y un vaso de agua, se reúnen cuatro grupos.\n\nLas gaseosas y los confites aportan mucho azúcar y casi nada más. El agua es la única bebida que el cuerpo necesita.',
+            fr: 'Du riz et des haricots noirs dans la même assiette : un féculent et un aliment riche en protéines. Avec un morceau de fromage, une tranche de papaye et un verre d’eau, quatre familles sont réunies.\n\nLes sodas et les bonbons apportent beaucoup de sucre et presque rien d’autre. L’eau est la seule boisson dont le corps a besoin.',
+            es: 'Arroz y frijoles negros en el mismo plato: un cereal y un alimento rico en proteínas. Con un pedazo de queso, una tajada de papaya y un vaso de agua, se reúnen cuatro grupos.\n\nLas gaseosas y los dulces aportan mucho azúcar y casi nada más. El agua es la única bebida que el cuerpo necesita.',
           },
         },
         {
