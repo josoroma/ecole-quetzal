@@ -135,7 +135,7 @@ describe('drawing and view', () => {
       next = value
     })
     expect(view.pots).toHaveLength(2)
-    expect(view.mission.text).toContain('tiestos')
+    expect(view.mission.text).toContain('macetas')
     view.days.onChange(5)
     expect(next.days).toBe(5)
     view.controls[1].onChange(['dark'])

@@ -157,7 +157,7 @@ export const PLANT_MISSIONS: PlantMission[] = [
     days: 10,
     text: {
       fr: 'Les deux pots ont de l’eau, de la lumière et une température douce. Fais avancer les jours jusqu’au jour 10.',
-      es: 'Los dos tiestos tienen agua, luz y una temperatura suave. Haz avanzar los días hasta el día 10.',
+      es: 'Las dos macetas tienen agua, luz y una temperatura suave. Haz avanzar los días hasta el día 10.',
     },
     done: {
       fr: 'Au jour 10, le haricot a une tige verte et des feuilles. Il a trouvé ce qu’il lui faut : de l’eau, de la lumière et de la douceur.',
@@ -171,7 +171,7 @@ export const PLANT_MISSIONS: PlantMission[] = [
     days: 10,
     text: {
       fr: 'Change une seule chose : mets le pot A dans le noir. Avant d’avancer les jours, dis ce que tu prévois. Va jusqu’au jour 10 et compare avec le pot B.',
-      es: 'Cambia una sola cosa: pon el tiesto A en la oscuridad. Antes de avanzar los días, di lo que prevés. Ve hasta el día 10 y compara con el tiesto B.',
+      es: 'Cambia una sola cosa: pon la maceta A en la oscuridad. Antes de avanzar los días, di lo que prevés. Ve hasta el día 10 y compara con la maceta B.',
     },
     done: {
       fr: 'Dans le noir, le haricot germe avec les réserves de sa graine. Sa tige s’allonge, fine et pâle. Sans lumière, il ne fabrique pas de matière : il meurt quand les réserves sont finies.',
@@ -185,7 +185,7 @@ export const PLANT_MISSIONS: PlantMission[] = [
     days: 6,
     text: {
       fr: 'Change une seule chose : donne beaucoup trop d’eau au pot A. Va jusqu’au jour 6 et compare avec le pot B.',
-      es: 'Cambia una sola cosa: dale demasiada agua al tiesto A. Ve hasta el día 6 y compara con el tiesto B.',
+      es: 'Cambia una sola cosa: dale demasiada agua a la maceta A. Ve hasta el día 6 y compara con la maceta B.',
     },
     done: {
       fr: 'Dans une terre noyée, la graine manque d’air. Elle pourrit au lieu de germer. Trop d’eau fait du mal, comme pas assez.',
@@ -199,7 +199,7 @@ export const PLANT_MISSIONS: PlantMission[] = [
     days: 8,
     text: {
       fr: 'Cette fois, ne donne aucune eau au pot A. Rien d’autre ne change. Va jusqu’au jour 8.',
-      es: 'Esta vez, no le des nada de agua al tiesto A. No cambia nada más. Ve hasta el día 8.',
+      es: 'Esta vez, no le des nada de agua a la maceta A. No cambia nada más. Ve hasta el día 8.',
     },
     done: {
       fr: 'Une graine sèche ne germe pas. Il lui faut de l’eau pour se réveiller.',
@@ -213,7 +213,7 @@ export const PLANT_MISSIONS: PlantMission[] = [
     days: 10,
     text: {
       fr: 'Mets le pot A au froid, à 5 °C. Rien d’autre ne change. Va jusqu’au jour 10.',
-      es: 'Pon el tiesto A en el frío, a 5 °C. No cambia nada más. Ve hasta el día 10.',
+      es: 'Pon la maceta A en el frío, a 5 °C. No cambia nada más. Ve hasta el día 10.',
     },
     done: {
       fr: 'Il fait trop froid : la graine ne germe pas. Elle attend une température plus douce.',
@@ -227,7 +227,7 @@ export const PLANT_MISSIONS: PlantMission[] = [
     days: 6,
     text: {
       fr: 'Mets le pot A à 40 °C. Rien d’autre ne change. Va jusqu’au jour 6.',
-      es: 'Pon el tiesto A a 40 °C. No cambia nada más. Ve hasta el día 6.',
+      es: 'Pon la maceta A a 40 °C. No cambia nada más. Ve hasta el día 6.',
     },
     done: {
       fr: 'Trop chaud : la graine germe mal, ou pas du tout. Le haricot a besoin d’une température douce, ni froide ni brûlante.',
@@ -241,7 +241,7 @@ export const PLANT_MISSIONS: PlantMission[] = [
     days: 8,
     text: {
       fr: 'Tu veux savoir si la lumière aide le haricot. Mais les deux pots diffèrent par deux choses : la lumière et la température. Change un réglage pour qu’une seule chose les distingue, puis va jusqu’au jour 8.',
-      es: 'Quieres saber si la luz ayuda al frijol. Pero los dos tiestos se diferencian en dos cosas: la luz y la temperatura. Cambia un ajuste para que solo una cosa los distinga y ve hasta el día 8.',
+      es: 'Quieres saber si la luz ayuda al frijol. Pero las dos macetas se diferencian en dos cosas: la luz y la temperatura. Cambia un ajuste para que solo una cosa las distinga y ve hasta el día 8.',
     },
     done: {
       fr: 'Un seul réglage est différent. Si les deux plants ne poussent pas pareil, tu sais pourquoi. Un test juste change une seule chose à la fois.',
@@ -253,7 +253,7 @@ export const PLANT_MISSIONS: PlantMission[] = [
     days: 10,
     text: {
       fr: 'Trouve un seul changement qui ralentit le haricot du pot A sans le tuer. Va jusqu’au jour 10 et compare avec le pot B.',
-      es: 'Encuentra un solo cambio que haga más lento al frijol del tiesto A sin matarlo. Ve hasta el día 10 y compara con el tiesto B.',
+      es: 'Encuentra un solo cambio que haga más lento al frijol de la maceta A sin matarlo. Ve hasta el día 10 y compara con la maceta B.',
     },
     done: {
       fr: 'Un peu moins d’eau, de lumière ou de chaleur ralentit la pousse sans tuer le plant. Les extrêmes (rien, ou trop) le font mourir ou empêchent la graine de germer.',
@@ -265,53 +265,53 @@ export const PLANT_MISSIONS: PlantMission[] = [
 export const FATE_TEXT: Record<Fate, L10n> = {
   seed: {
     fr: 'Pot A : la graine est dans la terre. Il ne se voit encore rien.',
-    es: 'Tiesto A: la semilla está en la tierra. Todavía no se ve nada.',
+    es: 'Maceta A: la semilla está en la tierra. Todavía no se ve nada.',
   },
   dry: {
     fr: 'Pot A : sans eau, la graine reste sèche et dure. Elle ne germe pas.',
-    es: 'Tiesto A: sin agua, la semilla sigue seca y dura. No germina.',
+    es: 'Maceta A: sin agua, la semilla sigue seca y dura. No germina.',
   },
   cold: {
     fr: 'Pot A : il fait trop froid. La graine attend et ne germe pas.',
-    es: 'Tiesto A: hace demasiado frío. La semilla espera y no germina.',
+    es: 'Maceta A: hace demasiado frío. La semilla espera y no germina.',
   },
   rotten: {
     fr: 'Pot A : la terre est noyée. La graine manque d’air et pourrit.',
-    es: 'Tiesto A: la tierra está encharcada. A la semilla le falta aire y se pudre.',
+    es: 'Maceta A: la tierra está encharcada. A la semilla le falta aire y se pudre.',
   },
   burnt: {
     fr: 'Pot A : il fait trop chaud. La graine germe mal, ou pas du tout : ici, elle ne germe pas.',
-    es: 'Tiesto A: hace demasiado calor. La semilla germina mal o no germina: aquí no germina.',
+    es: 'Maceta A: hace demasiado calor. La semilla germina mal o no germina: aquí no germina.',
   },
   green: {
     fr: 'Pot A : le haricot a germé. Sa tige est verte et il porte des feuilles.',
-    es: 'Tiesto A: el frijol germinó. Su tallo es verde y tiene hojas.',
+    es: 'Maceta A: el frijol germinó. Su tallo es verde y tiene hojas.',
   },
   slow: {
     fr: 'Pot A : le haricot pousse, mais plus lentement que dans de bonnes conditions.',
-    es: 'Tiesto A: el frijol crece, pero más despacio que en buenas condiciones.',
+    es: 'Maceta A: el frijol crece, pero más despacio que en buenas condiciones.',
   },
   pale: {
     fr: 'Pot A : sans lumière, la tige s’allonge, fine et pâle. Le haricot vit sur les réserves de sa graine.',
-    es: 'Tiesto A: sin luz, el tallo se alarga, fino y pálido. El frijol vive de las reservas de su semilla.',
+    es: 'Maceta A: sin luz, el tallo se alarga, fino y pálido. El frijol vive de las reservas de su semilla.',
   },
   dead: {
     fr: 'Pot A : les réserves de la graine sont finies. Sans lumière, le plant est mort.',
-    es: 'Tiesto A: las reservas de la semilla se acabaron. Sin luz, la planta murió.',
+    es: 'Maceta A: las reservas de la semilla se acabaron. Sin luz, la planta murió.',
   },
 }
 
 export const PLANT_GROWTH_TEXT = {
   potA: { fr: 'A · à tester', es: 'A · a probar' },
   potB: { fr: 'B · témoin', es: 'B · testigo' },
-  editing: { fr: 'Pot à régler', es: 'Tiesto por ajustar' },
+  editing: { fr: 'Pot à régler', es: 'Maceta por ajustar' },
   water: { fr: 'Eau', es: 'Agua' },
   light: { fr: 'Lumière', es: 'Luz' },
   temp: { fr: 'Température', es: 'Temperatura' },
   days: { fr: 'Jours', es: 'Días' },
   day: { fr: 'Jour', es: 'Día' },
-  heightA: { fr: 'Pot A', es: 'Tiesto A' },
-  heightB: { fr: 'Pot B (témoin)', es: 'Tiesto B (testigo)' },
+  heightA: { fr: 'Pot A', es: 'Maceta A' },
+  heightB: { fr: 'Pot B (témoin)', es: 'Maceta B (testigo)' },
   differences: { fr: 'Réglages différents', es: 'Ajustes distintos' },
   next: { fr: 'Suite', es: 'Siguiente' },
   restart: { fr: 'Recommencer', es: 'Empezar de nuevo' },
@@ -319,7 +319,7 @@ export const PLANT_GROWTH_TEXT = {
   selectedPot: { fr: 'réglé ici', es: 'ajustado aquí' },
   start: {
     fr: 'Avant de faire avancer les jours, dis ce que tu prévois pour le pot A. Puis compare avec ce que tu observes.',
-    es: 'Antes de avanzar los días, di lo que prevés para el tiesto A. Después compara con lo que observas.',
+    es: 'Antes de avanzar los días, di lo que prevés para la maceta A. Después compara con lo que observas.',
   },
   moreDays: {
     fr: 'Les réglages sont bons. Fais avancer les jours jusqu’au jour {days}.',
@@ -327,11 +327,11 @@ export const PLANT_GROWTH_TEXT = {
   },
   same: {
     fr: 'Les deux pots ont les mêmes réglages. Change une chose du pot A : {factor}.',
-    es: 'Los dos tiestos tienen los mismos ajustes. Cambia una cosa del tiesto A: {factor}.',
+    es: 'Las dos macetas tienen los mismos ajustes. Cambia una cosa de la maceta A: {factor}.',
   },
   sameAny: {
     fr: 'Les deux pots ont les mêmes réglages. Change un seul réglage du pot A.',
-    es: 'Los dos tiestos tienen los mismos ajustes. Cambia un solo ajuste del tiesto A.',
+    es: 'Las dos macetas tienen los mismos ajustes. Cambia un solo ajuste de la maceta A.',
   },
   many: {
     fr: 'Tu changes {count} choses à la fois : {list}. Si les plants sont différents, tu ne sauras pas pourquoi. Garde un seul réglage différent.',
@@ -339,11 +339,11 @@ export const PLANT_GROWTH_TEXT = {
   },
   wrongFactor: {
     fr: 'Tu changes {list}, mais le défi parle de {factor}. Remets l’autre réglage comme dans le pot B.',
-    es: 'Cambias {list}, pero el desafío habla de {factor}. Deja el otro ajuste como en el tiesto B.',
+    es: 'Cambias {list}, pero el desafío habla de {factor}. Deja el otro ajuste como en la maceta B.',
   },
   wrongLevel: {
     fr: 'Tu changes bien {factor}, mais pas comme le défi le demande. Relis-le et règle le pot A.',
-    es: 'Cambias bien {factor}, pero no como pide el desafío. Vuélvelo a leer y ajusta el tiesto A.',
+    es: 'Cambias bien {factor}, pero no como pide el desafío. Vuélvelo a leer y ajusta la maceta A.',
   },
   readGrow: {
     fr: 'Un haricot germe avec de l’eau et une température douce. Pour grandir, il lui faut aussi de la lumière.',
@@ -351,7 +351,7 @@ export const PLANT_GROWTH_TEXT = {
   },
   readTest: {
     fr: 'Pour savoir ce qui agit, on change une seule chose et on garde l’autre pot comme témoin.',
-    es: 'Para saber qué actúa, se cambia una sola cosa y se deja el otro tiesto como testigo.',
+    es: 'Para saber qué actúa, se cambia una sola cosa y se deja la otra maceta como testigo.',
   },
   slowHint: {
     fr: 'Ce changement ne ralentit pas simplement le haricot. Essaie un réglage moins extrême.',

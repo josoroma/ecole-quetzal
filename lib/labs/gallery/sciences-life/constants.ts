@@ -42,7 +42,7 @@ export const SCIENCES_LIFE_GALLERY: LabGalleryItem[] = [
     },
     summary: {
       fr: 'Fais varier l’eau, la lumière et la température d’un pot de haricot et compare-le avec un pot témoin.',
-      es: 'Cambia el agua, la luz y la temperatura de un tiesto de frijol y compáralo con un tiesto testigo.',
+      es: 'Cambia el agua, la luz y la temperatura de una maceta de frijol y compárala con una maceta testigo.',
     },
     subject: 'sciences',
     levels: ['cm2', '6e'],
