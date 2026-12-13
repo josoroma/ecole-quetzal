@@ -42,4 +42,37 @@ export const MATHS_NUMBER_GALLERY: LabGalleryItem[] = [
     subject: 'mathematiques',
     levels: ['cm2', '6e'],
   },
+  {
+    spec: {
+      id: 'place-value',
+      decimals: true,
+      start: 47.5,
+    },
+    title: {
+      fr: 'Le tableau de numération avec la virgule',
+      es: 'La tabla de valor posicional con coma',
+    },
+    summary: {
+      fr: 'Ajoute et retire des jetons dans le tableau de numération : dix jetons d’une colonne font un jeton de la colonne voisine.',
+      es: 'Agrega y quita fichas en la tabla de valor posicional: diez fichas de una columna forman una ficha de la columna vecina.',
+    },
+    subject: 'mathematiques',
+    levels: ['6e'],
+  },
+  {
+    spec: {
+      id: 'place-value',
+      start: 3507200,
+    },
+    title: {
+      fr: 'Change un chiffre et lis le nombre',
+      es: 'Cambia una cifra y lee el número',
+    },
+    summary: {
+      fr: 'Ajoute et retire des jetons dans le tableau de numération : dix jetons d’une colonne font un jeton de la colonne voisine.',
+      es: 'Agrega y quita fichas en la tabla de valor posicional: diez fichas de una columna forman una ficha de la columna vecina.',
+    },
+    subject: 'mathematiques',
+    levels: ['cm2'],
+  },
 ]
