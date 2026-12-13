@@ -11,7 +11,7 @@ export const GUIDE_LIRE_ECRIRE_CHAQUE_JOUR: Guide = {
     es: 'Leer en voz alta y en silencio, las referencias de fluidez lectora para CM2 y sixième, cronometrar un minuto sin presionar al niño, conseguir libros con poco dinero, un dictado y unas líneas de escritura por día, y mantener vivos dos idiomas en casa.',
   },
   minutes: 11,
-  reviewed: '2026-12-12',
+  reviewed: '2026-12-13',
   sources: [
     'francais-cycle3-2025',
     'depp-fluence-2026',
@@ -56,8 +56,8 @@ export const GUIDE_LIRE_ECRIRE_CHAQUE_JOUR: Guide = {
                 es: 'Al menos siete obras completas por año en el *cours moyen* (CM1 y CM2). En CM2, al menos tres obras clásicas y cuatro libros de literatura infantil y juvenil. Una lectura personal y silenciosa todos los días. La lectura expresiva en voz alta.',
               },
               {
-                fr: 'Écrire chaque jour : copie d’une vingtaine de lignes sans erreur, écrits courts, dictées, textes personnels. Deux types de textes mis en avant : décrire et faire dialoguer.',
-                es: 'Escribir todos los días: copia de unas veinte líneas sin errores, escritos cortos, dictados, textos personales. Dos tipos de texto destacados: describir y hacer dialogar a personajes.',
+                fr: 'Écrire chaque jour : copie de textes, écrits courts, dictées, textes personnels. Acquérir des stratégies de copie. Deux situations d’écriture mises en avant : décrire et faire dialoguer.',
+                es: 'Escribir todos los días: copia de textos, escritos cortos, dictados, textos personales. Adquirir estrategias de copia. Dos situaciones de escritura destacadas: describir y hacer dialogar a personajes.',
               },
             ],
             [
@@ -346,8 +346,8 @@ export const GUIDE_LIRE_ECRIRE_CHAQUE_JOUR: Guide = {
         {
           kind: 'text',
           body: {
-            fr: 'Une note de service du ministère (2018) demande que la dictée devienne un exercice quotidien à l’école élémentaire. Toutes ses formes y ont leur place : l’autodictée, où l’enfant écrit de mémoire un texte appris ; la dictée préparée ; la dictée où l’on raisonne sur chaque accord ; la dictée de contrôle. Chaque séance peut annoncer un point précis, par exemple l’accord dans le groupe nominal.\n\nAu Québec, une recherche d’un an dans 40 classes, avec plus de 900 élèves, a suivi des dictées pendant lesquelles les élèves discutent et justifient l’orthographe des mots. L’élève moyen a fait 4 à 5 erreurs d’accord de moins en dictée, contre un gain habituel de 1 à 1,5 par an. Le progrès s’est retrouvé dans ses propres textes, surtout chez les élèves sous la moyenne. L’étude compare les mesures d’avant et d’après, sans groupe témoin tiré au sort.',
-            es: 'Una nota de servicio del ministerio francés (2018) pide que el dictado se vuelva un ejercicio diario en la escuela primaria. Todas sus formas tienen lugar: el autodictado, en el que el niño escribe de memoria un texto aprendido; el dictado preparado; el dictado en el que se razona sobre cada concordancia; el dictado de control. Cada sesión puede anunciar un punto preciso, por ejemplo la concordancia dentro del grupo nominal.\n\nEn Quebec, una investigación de un año en 40 clases, con más de 900 alumnos, siguió dictados durante los cuales los alumnos discuten y justifican la ortografía de las palabras. El alumno promedio cometió de 4 a 5 errores de concordancia menos en el dictado, frente a una mejora habitual de 1 a 1,5 por año. El progreso apareció también en sus propios textos, sobre todo en los alumnos por debajo del promedio. El estudio compara mediciones de antes y después, sin un grupo de control elegido al azar.',
+            fr: 'Une note de service du ministère (2018) demande que la dictée devienne un exercice quotidien à l’école élémentaire. Toutes ses formes y ont leur place : l’autodictée, où l’enfant écrit de mémoire un texte appris ; la dictée préparée ; la dictée où l’on raisonne sur chaque accord ; la dictée de contrôle. Chaque séance peut annoncer un point précis, par exemple l’accord dans le groupe nominal.\n\nAu Québec, une recherche d’un an dans 40 classes, avec plus de 900 élèves, a suivi des dictées pendant lesquelles les élèves discutent et justifient l’orthographe des mots. L’élève moyen a fait 4 à 5 erreurs d’accord de moins en dictée, contre un gain habituel de 1 à 1,5 par an. Le progrès s’est retrouvé dans ses propres textes, surtout chez les élèves sous la moyenne. La page ne dit pas si l’étude comparait ces classes à un groupe témoin.',
+            es: 'Una nota de servicio del ministerio francés (2018) pide que el dictado se vuelva un ejercicio diario en la escuela primaria. Todas sus formas tienen lugar: el autodictado, en el que el niño escribe de memoria un texto aprendido; el dictado preparado; el dictado en el que se razona sobre cada concordancia; el dictado de control. Cada sesión puede anunciar un punto preciso, por ejemplo la concordancia dentro del grupo nominal.\n\nEn Quebec, una investigación de un año en 40 clases, con más de 900 alumnos, siguió dictados durante los cuales los alumnos discuten y justifican la ortografía de las palabras. El alumno promedio cometió de 4 a 5 errores de concordancia menos en el dictado, frente a una mejora habitual de 1 a 1,5 por año. El progreso apareció también en sus propios textos, sobre todo en los alumnos por debajo del promedio. La página no dice si el estudio comparó esas clases con un grupo de control.',
           },
         },
         {
@@ -522,8 +522,8 @@ export const GUIDE_LIRE_ECRIRE_CHAQUE_JOUR: Guide = {
               es: 'Lean en los dos idiomas. Si la escuela del país es en español, la lectura de la noche puede ser en francés; si en casa se habla español, conserven también libros en español.',
             },
             {
-              fr: 'Laissez l’espagnol aider à comprendre une consigne : la revue de Huang et Chalmers (2023) ne montre ni que cela nuit, ni que cela fait progresser en français. Les mots nouveaux, eux, s’apprennent en français : un carnet avec le mot, une phrase en français qui l’emploie, puis la traduction.',
-              es: 'Deje que el español ayude a entender una instrucción: la revisión de Huang y Chalmers (2023) no muestra que perjudique ni que haga progresar en francés. Las palabras nuevas, en cambio, se aprenden en francés: una libreta con la palabra, una oración en francés que la use y después la traducción.',
+              fr: 'Laissez l’espagnol aider à comprendre une consigne. La revue de Huang et Chalmers (2023) porte sur des classes d’anglais langue étrangère, avec dix études de qualité souvent faible : elle ne permet de conclure ni que passer par une autre langue nuit, ni que cela fait progresser. Les mots nouveaux, eux, s’apprennent en français : un carnet avec le mot, une phrase en français qui l’emploie, puis la traduction.',
+              es: 'Deje que el español ayude a entender una instrucción. La revisión de Huang y Chalmers (2023) trata de clases de inglés como lengua extranjera, con diez estudios de calidad a menudo baja: no permite concluir que pasar por otra lengua perjudique ni que haga progresar. Las palabras nuevas, en cambio, se aprenden en francés: una libreta con la palabra, una oración en francés que la use y después la traducción.',
             },
             {
               fr: 'Quand un mot de l’autre langue se glisse dans une phrase, reprenez la phrase dans la bonne langue, sans moquerie ni commentaire.',

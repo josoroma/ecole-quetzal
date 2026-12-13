@@ -11,7 +11,7 @@ export const GUIDE_EVALUER_LES_PROGRES: Guide = {
     es: 'Qué miden las evaluaciones nacionales francesas y quién las presenta, qué puede observar una familia en casa, cómo leer las notas y las estrellas de este curso, y qué aspecto tiene lo «adquirido» en lectura, escritura y cálculo al final de CM2.',
   },
   minutes: 10,
-  reviewed: '2026-12-12',
+  reviewed: '2026-12-13',
   sources: [
     'reperes-cm2-2026-guide',
     'reperes-cm2-2026-resultats',
@@ -74,8 +74,8 @@ export const GUIDE_EVALUER_LES_PROGRES: Guide = {
             [
               { fr: 'Sous quelle forme ?', es: '¿De qué forma?' },
               {
-                fr: 'Des cahiers papier, en six séquences chronométrées : quatre de français, deux de mathématiques',
-                es: 'Cuadernillos en papel, en seis secuencias cronometradas: cuatro de francés y dos de matemáticas',
+                fr: 'Un cahier papier, en six séquences chronométrées : trois de français en classe entière, une minute de lecture à voix haute seul avec l’enseignant, et deux de mathématiques',
+                es: 'Un cuadernillo en papel, en seis secuencias cronometradas: tres de francés con toda la clase, un minuto de lectura en voz alta a solas con el docente y dos de matemáticas',
               },
               {
                 fr: 'Sur ordinateur, une séquence de 50 minutes en français et une en mathématiques, corrigées automatiquement ; et une minute de lecture à voix haute, seul avec un professeur',
@@ -246,14 +246,14 @@ export const GUIDE_EVALUER_LES_PROGRES: Guide = {
           steps: [
             {
               text: {
-                fr: 'Choisissez un texte que l’enfant n’a jamais lu, d’environ 200 mots. Le test national de 6e utilise un texte d’environ 210 mots (DEPP, novembre 2026).',
-                es: 'Elija un texto que el niño nunca haya leído, de unas 200 palabras. La prueba nacional de 6e usa un texto de unas 210 palabras (DEPP, noviembre de 2026).',
+                fr: 'Choisissez un texte que l’enfant n’a jamais lu, d’environ 200 mots. Le test national de 6e utilise un texte documentaire de 210 mots (DEPP, novembre 2026).',
+                es: 'Elija un texto que el niño nunca haya leído, de unas 200 palabras. La prueba nacional de 6e usa un texto informativo de 210 palabras (DEPP, noviembre de 2026).',
               },
             },
             {
               text: {
-                fr: 'Demandez-lui de lire à voix haute pendant une minute, aussi vite et aussi juste qu’il le peut : c’est la consigne du test national. Chronométrez.',
-                es: 'Pídale que lea en voz alta durante un minuto, tan rápido y tan correctamente como pueda: es la consigna de la prueba nacional. Cronometre.',
+                fr: 'Demandez-lui de lire à voix haute pendant une minute, aussi vite qu’il le peut : c’est la consigne du test national de CM2 (guide du professeur, 2026). Seuls les mots lus correctement compteront. Chronométrez.',
+                es: 'Pídale que lea en voz alta durante un minuto, tan rápido como pueda: es la consigna de la prueba nacional de CM2 (guía del profesor, 2026). Solo contarán las palabras leídas correctamente. Cronometre.',
               },
             },
             {
@@ -445,12 +445,12 @@ export const GUIDE_EVALUER_LES_PROGRES: Guide = {
             [
               { fr: 'Écriture', es: 'Escritura' },
               {
-                fr: 'Écrire chaque jour. Copier une vingtaine de lignes sans erreur. Décrire, faire dialoguer des personnages. Faire un brouillon, puis réviser son texte.',
-                es: 'Escribir cada día. Copiar unas veinte líneas sin errores. Describir, hacer dialogar a personajes. Hacer un borrador y luego revisar su texto.',
+                fr: 'Écrire chaque jour : copie de textes, écrits courts, dictées, textes personnels. Acquérir des stratégies de copie. Décrire, faire dialoguer des personnages. Faire un brouillon, puis réviser son texte.',
+                es: 'Escribir cada día: copia de textos, escritos cortos, dictados, textos personales. Adquirir estrategias de copia. Describir, hacer dialogar a personajes. Hacer un borrador y luego revisar su texto.',
               },
               {
-                fr: 'Une copie sans erreur. Un texte que l’enfant a relu et corrigé lui-même.',
-                es: 'Una copia sin errores. Un texto que el niño releyó y corrigió él mismo.',
+                fr: 'Une copie soignée, relue par l’enfant. Un texte qu’il a relu et corrigé lui-même.',
+                es: 'Una copia cuidada, releída por el niño. Un texto que él releyó y corrigió por sí mismo.',
               },
             ],
             [
@@ -470,8 +470,8 @@ export const GUIDE_EVALUER_LES_PROGRES: Guide = {
             [
               { fr: 'Nombres', es: 'Números' },
               {
-                fr: 'Lire, écrire et comparer les entiers jusqu’à 999 999 999 et les décimaux jusqu’aux millièmes. Additionner et soustraire des fractions de même dénominateur, ou dont un dénominateur est multiple de l’autre.',
-                es: 'Leer, escribir y comparar los enteros hasta 999 999 999 y los decimales hasta las milésimas. Sumar y restar fracciones con el mismo denominador, o cuando un denominador es múltiplo del otro.',
+                fr: 'Lire, écrire et comparer les entiers jusqu’à 999 999 999 et les décimaux jusqu’aux millièmes. Additionner et soustraire des fractions ; multiplier une fraction par un entier.',
+                es: 'Leer, escribir y comparar los enteros hasta 999 999 999 y los decimales hasta las milésimas. Sumar y restar fracciones; multiplicar una fracción por un entero.',
               },
               {
                 fr: 'Placer un nombre sur une droite graduée. Dire lequel de deux nombres est le plus grand, et pourquoi.',
@@ -492,8 +492,8 @@ export const GUIDE_EVALUER_LES_PROGRES: Guide = {
             [
               { fr: 'Problèmes', es: 'Problemas' },
               {
-                fr: 'Résoudre des problèmes en une ou plusieurs étapes. Le programme en demande une dizaine par semaine en classe.',
-                es: 'Resolver problemas de uno o varios pasos. El programa pide unos diez por semana en clase.',
+                fr: 'Résoudre des problèmes en une ou plusieurs étapes. Le programme en demande au moins dix par semaine en classe.',
+                es: 'Resolver problemas de uno o varios pasos. El programa pide al menos diez por semana en clase.',
               },
               {
                 fr: 'L’enfant dit-il ce qu’il cherche avant de calculer ?',
@@ -533,8 +533,8 @@ export const GUIDE_EVALUER_LES_PROGRES: Guide = {
         {
           kind: 'text',
           body: {
-            fr: 'Les évaluations nationales rangent les résultats en trois groupes dont le nom décrit un besoin : accompagnement à prévoir, acquis fragiles, pas de difficulté repérée (DEPP, novembre 2026). Aucun de ces noms ne qualifie l’élève. Une note de ce cours se lit de la même façon : elle décrit quelques réponses, un jour donné.',
-            es: 'Las evaluaciones nacionales ordenan los resultados en tres grupos cuyo nombre describe una necesidad: apoyo por prever, logros frágiles, ninguna dificultad detectada (DEPP, noviembre de 2026). Ninguno de esos nombres califica al alumno. Una nota de este curso se lee de la misma manera: describe unas cuantas respuestas, un día determinado.',
+            fr: 'Les évaluations nationales de CM2 rangent les résultats de chaque compétence en trois groupes : besoin d’accompagnement identifié, acquis fragiles, pas de difficulté identifiée (DEPP, novembre 2026). Aucun de ces noms ne qualifie l’élève. Une note de ce cours se lit de la même façon : elle décrit quelques réponses, un jour donné.',
+            es: 'Las evaluaciones nacionales de CM2 ordenan los resultados de cada competencia en tres grupos: necesidad de apoyo identificada, logros frágiles, ninguna dificultad identificada (DEPP, noviembre de 2026). Ninguno de esos nombres califica al alumno. Una nota de este curso se lee de la misma manera: describe unas cuantas respuestas, un día determinado.',
           },
         },
         {

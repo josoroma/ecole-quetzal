@@ -58,7 +58,7 @@ export const FAMILY_SOURCES: Source[] = [
       'D. Rohrer, R. F. Dedrick & S. Stershic, Journal of Educational Psychology, 107(3), 900–908 (ERIC EJ1071568)',
     url: 'https://eric.ed.gov/?id=EJ1071568',
     published: '2015',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'recherche',
     note: {
       fr: 'Étude sur 126 élèves : des problèmes de types mélangés donnent de meilleurs résultats un jour et trente jours plus tard. Résumé lu dans la notice ERIC.',
@@ -88,7 +88,7 @@ export const FAMILY_SOURCES: Source[] = [
       'J. Hattie & H. Timperley, Review of Educational Research, 77(1), 81–112 (ERIC EJ782448)',
     url: 'https://eric.ed.gov/?id=EJ782448',
     published: '2007',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'recherche',
     note: {
       fr: 'Le retour donné à l’élève pèse beaucoup sur l’apprentissage, en bien ou en mal selon sa forme. Seul le résumé de la notice ERIC a été lu.',
@@ -118,7 +118,7 @@ export const FAMILY_SOURCES: Source[] = [
     publisher: 'B. Rosenshine, American Educator, Spring 2012 (ERIC EJ971753)',
     url: 'https://files.eric.ed.gov/fulltext/EJ971753.pdf',
     published: '2012',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'recherche',
     note: {
       fr: 'Dix principes tirés de l’observation d’enseignants efficaces. Pages 12 à 14 lues dans le texte complet.',
@@ -146,7 +146,7 @@ export const FAMILY_SOURCES: Source[] = [
     publisher: 'Conseil scientifique de l’éducation nationale (CSEN)',
     url: 'https://www.csen.education.gouv.fr/wp-content/uploads/2025/11/005ef64c-b66b-45c0-b842-e0581b701a1b-VERSIONPDF6.pdf',
     published: '2022',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'recherche',
     note: {
       fr: 'Liste des pratiques que le CSEN juge appuyées par la recherche, et des idées qu’il conseille d’éviter.',
@@ -162,7 +162,7 @@ export const FAMILY_SOURCES: Source[] = [
       'K. J. Carbonneau, S. C. Marley & J. P. Selig, Journal of Educational Psychology, 105(2), 380–400 (ERIC EJ1007941)',
     url: 'https://eric.ed.gov/?id=EJ1007941',
     published: '2013',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'recherche',
     note: {
       fr: 'Méta-analyse de 55 études (7 237 élèves) sur les objets à manipuler en mathématiques. Résumé lu dans la notice ERIC.',
@@ -178,7 +178,7 @@ export const FAMILY_SOURCES: Source[] = [
       'L. S. Fuchs et al., Institute of Education Sciences, What Works Clearinghouse',
     url: 'https://ies.ed.gov/ncee/wwc/PracticeGuide/26',
     published: '2021',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'recherche',
     note: {
       fr: 'Guide pratique des États-Unis : six recommandations pour les élèves en difficulté en mathématiques, dont les représentations concrètes et la droite graduée.',
@@ -240,7 +240,7 @@ export const FAMILY_SOURCES: Source[] = [
       'Education Endowment Foundation (DERA archive, UCL Institute of Education)',
     url: 'https://dera.ioe.ac.uk/32623/1/EEF_Parental_Engagement_Guidance_Report.pdf',
     published: '2018',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'recherche',
     note: {
       fr: 'Guide anglais sur le travail avec les parents. Résumé des pages 6 et 7 lu dans la copie de l’archive DERA.',
@@ -272,7 +272,7 @@ export const FAMILY_SOURCES: Source[] = [
       'E. M. Pomerantz, E. A. Moorman & S. D. Litwack, Review of Educational Research, 77(3), 373–410 (ERIC EJ782048)',
     url: 'https://eric.ed.gov/?id=EJ782048',
     published: '2007',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'recherche',
     note: {
       fr: 'La manière d’aider et la raison d’aider comptent plus que la quantité d’aide. Résumé lu dans la notice ERIC.',
@@ -287,7 +287,7 @@ export const FAMILY_SOURCES: Source[] = [
       'E. A. Patall, H. Cooper & J. C. Robinson, Review of Educational Research, 78(4), 1039–1101 (ERIC EJ896560)',
     url: 'https://eric.ed.gov/?id=EJ896560',
     published: '2008',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'recherche',
     note: {
       fr: 'Synthèse sur l’aide des parents aux devoirs. Les liens observés sont des corrélations. Résumé lu dans la notice ERIC.',
@@ -319,7 +319,7 @@ export const FAMILY_SOURCES: Source[] = [
       'S. Montrul, J. Torregrossa, J. Paradis & E. Daskalaki, Frontiers in Language Sciences, 4',
     url: 'https://doi.org/10.3389/flang.2025.1768943',
     published: '2026',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'recherche',
     note: {
       fr: 'Texte complet lu. C’est un éditorial qui présente un ensemble d’études, et non une revue systématique.',
@@ -349,7 +349,7 @@ export const FAMILY_SOURCES: Source[] = [
     publisher: 'K.-W. Chao Chao, Revista de Lenguas Modernas, n° 25',
     url: 'https://archivo.revistas.ucr.ac.cr//index.php/rlm/article/view/27707',
     published: '2017',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'recherche',
     note: {
       fr: 'Textes d’élèves de deux écoles publiques bilingues du Costa Rica, recueillis en 2013. Seul le résumé a été lu ; il ne donne pas d’exemples.',
@@ -364,7 +364,7 @@ export const FAMILY_SOURCES: Source[] = [
       'Scientifique en chef du Québec, résumé du rapport Nadeau (UQAM) pour le FRQSC',
     url: 'https://www.scientifique-en-chef.gouv.qc.ca/en/research-impact/innovative-practices-and-their-impact-on-spelling-skills',
     published: '2016-03-04',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'recherche',
     note: {
       fr: 'Une année, 40 classes, plus de 900 élèves. Mesures avant et après, sans groupe témoin tiré au sort. Résumé officiel lu, pas le rapport complet.',
@@ -380,7 +380,7 @@ export const FAMILY_SOURCES: Source[] = [
       'Ministère de l’Éducation nationale, BO spécial n° 3 du 26 avril 2018',
     url: 'https://maitrise-de-langue-69.enseigne.ac-lyon.fr/spip/IMG/pdf/dgesco_recommandations_pedagogiques_1er_degre__enseignement_de_la_grammaire_et_du_vocabulaire__maitrise_langue_francaise.pdf',
     published: '2018-04-26',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'recherche',
     note: {
       fr: 'Recommandation officielle, et non une étude. Lue dans une copie hébergée par l’académie de Lyon, surlignée par un tiers ; la page du Bulletin officiel n’a pas pu être ouverte.',
@@ -395,7 +395,7 @@ export const FAMILY_SOURCES: Source[] = [
       'Commission d’experts, rapport remis au président de la République (vie-publique.fr)',
     url: 'https://www.vie-publique.fr/files/rapport/pdf/293978.pdf',
     published: '2024-04',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'recherche',
     note: {
       fr: 'Seule la synthèse (pages 7 à 10) a été lue. Elle ne donne pas de durée quotidienne en minutes pour les 6–11 ans.',
@@ -442,7 +442,7 @@ export const FAMILY_SOURCES: Source[] = [
       'DEPP, Note d’information n° 26.31 (A. M’Bafoumou & M. Hick), ministère de l’Éducation nationale',
     url: 'https://www.education.gouv.fr/sites/default/files/document/deppni-2026-31fluence-de-lecturepdf-518870.pdf',
     published: '2026-07',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'donnees',
     note: {
       fr: 'Résultats nationaux de septembre 2025, du CE1 à la quatrième. Le test mesure l’automatisation du déchiffrage, pas la compréhension.',
@@ -456,7 +456,7 @@ export const FAMILY_SOURCES: Source[] = [
     publisher: 'MDN Web Docs (Mozilla)',
     url: 'https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria',
     published: 's. d.',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'donnees',
     note: {
       fr: 'Documentation technique sans date, mise à jour en continu : dans quels cas un navigateur efface les données enregistrées par un site.',
@@ -471,7 +471,7 @@ export const FAMILY_SOURCES: Source[] = [
     publisher: 'CNIL (Commission nationale de l’informatique et des libertés)',
     url: 'https://www.cnil.fr/fr/recommandation-8-prevoir-des-garanties-specifiques-pour-proteger-linteret-de-lenfant',
     published: '2021-06-09',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'donnees',
     note: {
       fr: 'Une des huit recommandations de la CNIL pour la protection des mineurs en ligne.',

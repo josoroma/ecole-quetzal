@@ -11,7 +11,7 @@ export const GUIDE_LES_PROGRAMMES_CETTE_ANNEE: Guide = {
     es: 'Los programas franceses cambian materia por materia. Esta guía dice qué texto oficial vale para cada materia este año y el próximo, qué es nuevo, qué sigue este curso y qué anuncian los textos.',
   },
   minutes: 8,
-  reviewed: '2026-12-12',
+  reviewed: '2026-12-13',
   sources: [
     'calendrier-programmes-2026',
     'rentree-2026-dossier-presse',
@@ -437,8 +437,8 @@ export const GUIDE_LES_PROGRAMMES_CETTE_ANNEE: Guide = {
                 es: 'Matemáticas en CM2 (texto de 2025)',
               },
               {
-                fr: 'Les probabilités commencent dès le cours moyen. L’élève n’a pas de calculatrice personnelle. Le coefficient de proportionnalité et le produit en croix ne sont pas enseignés au cours moyen ; les pourcentages attendent la 6e. On additionne et on soustrait des fractions dès le CM2. Le texte demande une dizaine de problèmes par semaine.',
-                es: 'Las probabilidades empiezan desde el *cours moyen* (CM1 y CM2). El alumno no tiene calculadora personal. El coeficiente de proporcionalidad y la regla de tres por producto cruzado no se enseñan en el *cours moyen*; los porcentajes esperan a 6e. Se suman y se restan fracciones desde CM2. El texto pide unos diez problemas por semana.',
+                fr: 'Les probabilités commencent dès le cours moyen. L’élève n’a pas de calculatrice personnelle. Le coefficient de proportionnalité et le produit en croix ne sont pas enseignés au cours moyen ; les pourcentages attendent la 6e. On additionne et on soustrait des fractions dès le CM1, et le CM2 y ajoute le produit d’un entier par une fraction. Le texte demande au moins dix problèmes par semaine.',
+                es: 'Las probabilidades empiezan desde el *cours moyen* (CM1 y CM2). El alumno no tiene calculadora personal. El coeficiente de proporcionalidad y la regla de tres por producto cruzado no se enseñan en el *cours moyen*; los porcentajes esperan a 6e. Se suman y se restan fracciones desde CM1, y CM2 añade el producto de un entero por una fracción. El texto pide al menos diez problemas por semana.',
               },
             ],
             [

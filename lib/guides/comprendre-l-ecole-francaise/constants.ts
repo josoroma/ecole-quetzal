@@ -11,7 +11,7 @@ export const GUIDE_COMPRENDRE_L_ECOLE_FRANCAISE: Guide = {
     es: 'Los grados, los ciclos, las materias y sus horas, la manera en que la escuela informa del avance de un alumno y las palabras francesas que un padre encuentra, explicadas para quien conoció otro sistema escolar.',
   },
   minutes: 10,
-  reviewed: '2026-12-12',
+  reviewed: '2026-12-13',
   sources: [
     'sp-instruction-famille',
     'calendrier-programmes-2026',
@@ -26,6 +26,7 @@ export const GUIDE_COMPRENDRE_L_ECOLE_FRANCAISE: Guide = {
     'sp-conseil-classe',
     'sp-delegues-classe',
     'bo13-2026-brevet',
+    'sp-brevet-2026',
     'anglais-college-2025',
     'sp-passage-cm2-6e',
     'sp-eleve-venant-etranger',
@@ -213,8 +214,8 @@ export const GUIDE_COMPRENDRE_L_ECOLE_FRANCAISE: Guide = {
         {
           kind: 'text',
           body: {
-            fr: 'Les heures de langue vivante et d’EPS ont aussi été retrouvées dans des programmes parus au Bulletin officiel en 2026 (pour l’EPS, celui du 28 mai 2026). Les autres lignes viennent de la seule page Eurydice : l’arrêté de 2015 n’a pas pu être ouvert.',
-            es: 'Las horas de lengua viva y de EPS se encontraron también en programas publicados en el Bulletin officiel en 2026 (para EPS, el del 28 de mayo de 2026). Las demás líneas vienen solo de la página de Eurydice: la orden ministerial de 2015 no se pudo abrir.',
+            fr: 'Les 108 heures annuelles d’EPS figurent aussi dans le programme d’EPS paru au Bulletin officiel du 28 mai 2026. Les autres lignes viennent de la seule page Eurydice : l’arrêté de 2015 n’a pas pu être ouvert. Sur cette page, la ligne « histoire-géographie et EMC » est mal mise en forme ; une note y donne 36 heures d’EMC par an, soit 1 heure par semaine.',
+            es: 'Las 108 horas anuales de EPS aparecen también en el programa de EPS publicado en el Bulletin officiel del 28 de mayo de 2026. Las demás líneas vienen solo de la página de Eurydice: la orden ministerial de 2015 no se pudo abrir. En esa página, la línea «historia-geografía y EMC» está mal presentada; una nota indica 36 horas de EMC al año, es decir, 1 hora por semana.',
           },
         },
         {
@@ -225,8 +226,8 @@ export const GUIDE_COMPRENDRE_L_ECOLE_FRANCAISE: Guide = {
             es: 'Esas 24 horas son el máximo de una clase',
           },
           body: {
-            fr: 'Elles comprennent le sport, les arts et les récréations, environ 15 minutes par demi-journée (Eurydice, 27 février 2026). À la maison, un adulte qui suit un seul enfant n’a pas à reproduire ce total. Regardez plutôt les proportions : le français et les mathématiques prennent plus de la moitié de la semaine.',
-            es: 'Incluyen el deporte, las artes y los recreos, unos 15 minutos por media jornada (Eurydice, 27 de febrero de 2026). En casa, un adulto que acompaña a un solo niño no tiene que reproducir ese total. Mire más bien las proporciones: el francés y las matemáticas ocupan más de la mitad de la semana.',
+            fr: 'Elles comprennent le sport, les arts et les récréations, d’environ 15 minutes à l’école élémentaire, prises de façon équilibrée sur toutes les matières (Eurydice, 27 février 2026). À la maison, un adulte qui suit un seul enfant n’a pas à reproduire ce total. Regardez plutôt les proportions : le français et les mathématiques prennent plus de la moitié de la semaine.',
+            es: 'Incluyen el deporte, las artes y los recreos, de unos 15 minutos en la primaria, descontados de manera equilibrada de todas las materias (Eurydice, 27 de febrero de 2026). En casa, un adulto que acompaña a un solo niño no tiene que reproducir ese total. Mire más bien las proporciones: el francés y las matemáticas ocupan más de la mitad de la semana.',
           },
         },
       ],
@@ -371,15 +372,15 @@ export const GUIDE_COMPRENDRE_L_ECOLE_FRANCAISE: Guide = {
         {
           kind: 'text',
           body: {
-            fr: 'À la fin du CM2, le directeur de l’école vérifie que le livret est complet et le transmet (même fiche).\n\nAu collège, le **conseil de classe** réunit au moins trois fois par an le chef d’établissement, les professeurs de la classe, deux élèves délégués et deux parents délégués. Il rédige l’appréciation générale qui figure sur le bilan périodique de chaque élève et peut accorder une mention, par exemple des encouragements ou des félicitations (Service-public, « Conseil de classe au collège et au lycée », fiche vérifiée le 9 janvier 2026).',
-            es: 'Al final de CM2, el director de la escuela comprueba que el *livret* esté completo y lo transmite (misma ficha).\n\nEn el *collège*, el **conseil de classe** (consejo de clase) reúne al menos tres veces al año al director del centro, a los profesores de la clase, a dos alumnos delegados y a dos padres delegados. Redacta la valoración general que aparece en el *bilan périodique* de cada alumno y puede otorgar una mención, por ejemplo *encouragements* (ánimos) o *félicitations* (felicitaciones) (Service-public, «Conseil de classe au collège et au lycée», ficha verificada el 9 de enero de 2026).',
+            fr: 'À la fin du CM2, le directeur de l’école doit s’assurer que le livret est complet (même fiche).\n\nAu collège, le **conseil de classe** se réunit au moins trois fois par an. Le chef d’établissement le préside ; y siègent les professeurs de la classe, deux élèves délégués, deux parents délégués, le conseiller principal d’éducation (CPE) et le psychologue de l’Éducation nationale. Il arrête l’appréciation générale qui figure sur le bilan périodique de chaque élève et peut accorder une mention prévue par le règlement intérieur, par exemple des encouragements ou des félicitations (Service-public, « Conseil de classe au collège ou au lycée », fiche vérifiée le 9 janvier 2026).',
+            es: 'Al final de CM2, el director de la escuela debe asegurarse de que el *livret* esté completo (misma ficha).\n\nEn el *collège*, el **conseil de classe** (consejo de clase) se reúne al menos tres veces al año. Lo preside el director del centro; participan los profesores de la clase, dos alumnos delegados, dos padres delegados, el *conseiller principal d’éducation* (CPE, consejero principal de educación) y el psicólogo de la Educación Nacional. Fija la valoración general que aparece en el *bilan périodique* de cada alumno y puede otorgar una mención prevista por el reglamento interno, por ejemplo *encouragements* (ánimos) o *félicitations* (felicitaciones) (Service-public, «Conseil de classe au collège ou au lycée», ficha verificada el 9 de enero de 2026).',
           },
         },
         {
           kind: 'text',
           body: {
-            fr: 'Le diplôme de fin de collège, le **brevet**, donne une moyenne sur 20, et la moyenne annuelle des notes de toutes les matières y compte pour 40 % depuis la session 2026 (Bulletin officiel du 27 mars 2026). L’échelle sur 20 est donc celle de l’examen.\n\nNous n’avons pas pu confirmer sur une page officielle si chaque collège note sur 20 dès la 6e ou remet aussi des bilans par compétences : posez la question au collège.',
-            es: 'El diploma de fin de *collège*, el **brevet**, da un promedio sobre 20, y el promedio anual de las notas de todas las materias cuenta en él un 40 % desde la convocatoria de 2026 (Bulletin officiel del 27 de marzo de 2026). La escala sobre 20 es entonces la del examen.\n\nNo pudimos confirmar en una página oficial si cada *collège* califica sobre 20 desde 6e o si entrega también informes por competencias: hágale la pregunta al *collège*.',
+            fr: 'Le diplôme de fin de collège, le **brevet**, donne une moyenne sur 20 depuis la session 2026. Le contrôle continu, qui prend en compte la moyenne annuelle des notes de toutes les matières, y compte pour 40 % (Bulletin officiel du 27 mars 2026 ; Service-public, actualité du 27 mars 2026). L’échelle sur 20 est donc celle de l’examen.\n\nNous n’avons pas pu confirmer sur une page officielle si chaque collège note sur 20 dès la 6e ou remet aussi des bilans par compétences : posez la question au collège.',
+            es: 'El diploma de fin de *collège*, el **brevet**, da un promedio sobre 20 desde la convocatoria de 2026. La evaluación continua, que toma en cuenta el promedio anual de las notas de todas las materias, cuenta en él un 40 % (Bulletin officiel del 27 de marzo de 2026; Service-public, noticia del 27 de marzo de 2026). La escala sobre 20 es entonces la del examen.\n\nNo pudimos confirmar en una página oficial si cada *collège* califica sobre 20 desde 6e o si entrega también informes por competencias: hágale la pregunta al *collège*.',
           },
         },
         {
@@ -560,8 +561,8 @@ export const GUIDE_COMPRENDRE_L_ECOLE_FRANCAISE: Guide = {
             [
               'Professeur principal',
               {
-                fr: 'Le professeur qui présente le bilan de la classe au conseil de classe et organise l’élection des délégués.',
-                es: 'El profesor que presenta el balance de la clase ante el *conseil de classe* y organiza la elección de los delegados.',
+                fr: 'Le professeur qui présente le bilan de la classe au conseil de classe. Il organise l’élection des délégués, sauf si le chef d’établissement désigne un autre professeur.',
+                es: 'El profesor que presenta el balance de la clase ante el *conseil de classe*. Organiza la elección de los delegados, salvo si el director del centro designa a otro profesor.',
               },
             ],
             [
@@ -660,8 +661,8 @@ export const GUIDE_COMPRENDRE_L_ECOLE_FRANCAISE: Guide = {
             [
               'Conseiller culturel (COCAC)',
               {
-                fr: 'Le conseiller de coopération et d’action culturelle de l’ambassade de France. Le CNED demande son avis pour une classe réglementée suivie depuis l’étranger.',
-                es: 'El consejero de cooperación y de acción cultural de la embajada de Francia. El CNED pide su opinión para una *classe réglementée* seguida desde el extranjero.',
+                fr: 'Le conseiller de coopération et d’action culturelle de l’ambassade de France. Pour une classe réglementée suivie depuis l’étranger, le CNED demande son avis favorable lors d’une première inscription et pour l’entrée dans certaines classes, dont la 6e.',
+                es: 'El consejero de cooperación y de acción cultural de la embajada de Francia. Para una *classe réglementée* seguida desde el extranjero, el CNED pide su dictamen favorable en una primera inscripción y para el ingreso a ciertos grados, entre ellos 6e.',
               },
             ],
             [

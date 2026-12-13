@@ -11,7 +11,7 @@ export const GUIDE_PREMIERS_PAS: Guide = {
     es: 'Lo que el curso aporta y lo que no da, una primera visita de veinte minutos con el niño, para qué sirve cada herramienta y dónde queda guardado el trabajo.',
   },
   minutes: 8,
-  reviewed: '2026-12-12',
+  reviewed: '2026-12-13',
   sources: [
     'francais-cycle3-2025',
     'maths-cycle3-2025',
@@ -42,8 +42,8 @@ export const GUIDE_PREMIERS_PAS: Guide = {
         {
           kind: 'text',
           body: {
-            fr: 'Au 12 décembre 2026, les leçons de français et de mathématiques suivent les programmes de 2025, et celles d’enseignement moral et civique le programme de 2024. L’histoire-géographie et les sciences suivent le texte consolidé de 2023, que de nouveaux programmes remplaceront à la rentrée de septembre 2027.',
-            es: 'Al 12 de diciembre de 2026, las lecciones de francés y de matemáticas siguen los programas de 2025, y las de educación moral y cívica, el programa de 2024. Historia-geografía y ciencias siguen el texto consolidado de 2023, que nuevos programas reemplazarán a partir de septiembre de 2027.',
+            fr: 'Au 13 décembre 2026, les leçons de français et de mathématiques suivent les programmes de 2025, et celles d’enseignement moral et civique le programme de 2024. En CM2, l’histoire-géographie et les sciences suivent le texte consolidé de 2023, que de nouveaux programmes remplaceront à la rentrée de septembre 2027. En 6e, ces leçons suivent déjà les programmes de 2026, qui s’y appliquent à partir de septembre 2027.',
+            es: 'Al 13 de diciembre de 2026, las lecciones de francés y de matemáticas siguen los programas de 2025, y las de educación moral y cívica, el programa de 2024. En CM2, historia-geografía y ciencias siguen el texto consolidado de 2023, que nuevos programas reemplazarán a partir de septiembre de 2027. En 6e, esas lecciones siguen ya los programas de 2026, que se aplican allí a partir de septiembre de 2027.',
           },
         },
         {
@@ -320,8 +320,8 @@ export const GUIDE_PREMIERS_PAS: Guide = {
         {
           kind: 'text',
           body: {
-            fr: 'Tout ce que l’enfant fait est enregistré dans le navigateur de l’appareil qu’il utilise, et seulement là. Quetzal n’a ni compte ni mot de passe, et aucun serveur ne reçoit ses réponses : rien n’est envoyé à personne. Le nom du profil, les résultats et les textes de l’atelier d’écriture ne quittent pas l’appareil.\n\nLa CNIL, l’autorité française de protection des données, recommande pour les mineurs des réglages protecteurs par défaut, sans profilage ni réutilisation commerciale de leurs données. Le cours applique cette recommandation en ne collectant aucune donnée.',
-            es: 'Todo lo que el niño hace queda guardado en el navegador del aparato que usa, y solo ahí. Quetzal no tiene cuenta ni contraseña, y ningún servidor recibe sus respuestas: no se envía nada a nadie. El nombre del perfil, los resultados y los textos del taller de escritura no salen del aparato.\n\nLa CNIL, la autoridad francesa de protección de datos, recomienda para los menores una configuración protectora por defecto, sin perfiles ni reutilización comercial de sus datos. El curso aplica esa recomendación al no recoger ningún dato.',
+            fr: 'Tout ce que l’enfant fait est enregistré dans le navigateur de l’appareil qu’il utilise, et seulement là. Quetzal n’a ni compte ni mot de passe, et aucun serveur ne reçoit ses réponses : rien n’est envoyé à personne. Le nom du profil, les résultats et les textes de l’atelier d’écriture ne quittent pas l’appareil.\n\nLa CNIL, l’autorité française de protection des données, recommande pour les mineurs des réglages protecteurs par défaut, le profilage désactivé par défaut et aucune réutilisation de leurs données à des fins commerciales ou publicitaires (recommandation du 9 juin 2021). Le cours applique cette recommandation en ne collectant aucune donnée.',
+            es: 'Todo lo que el niño hace queda guardado en el navegador del aparato que usa, y solo ahí. Quetzal no tiene cuenta ni contraseña, y ningún servidor recibe sus respuestas: no se envía nada a nadie. El nombre del perfil, los resultados y los textos del taller de escritura no salen del aparato.\n\nLa CNIL, la autoridad francesa de protección de datos, recomienda para los menores una configuración protectora por defecto, la elaboración de perfiles desactivada por defecto y ninguna reutilización de sus datos con fines comerciales o publicitarios (recomendación del 9 de junio de 2021). El curso aplica esa recomendación al no recoger ningún dato.',
           },
         },
         {
@@ -343,8 +343,8 @@ export const GUIDE_PREMIERS_PAS: Guide = {
               es: 'Borrar los datos de navegación borra también el trabajo.',
             },
             {
-              fr: 'Le navigateur peut effacer ces données de lui-même. La documentation de Mozilla (MDN) explique que ce stockage n’est pas garanti : il peut être vidé quand la mémoire de l’appareil est pleine, et Safari, quand sa protection contre le pistage est active, supprime les données d’un site resté sans visite pendant sept jours d’utilisation du navigateur.',
-              es: 'El navegador puede borrar esos datos por su cuenta. La documentación de Mozilla (MDN) explica que este almacenamiento no está garantizado: puede vaciarse cuando la memoria del aparato está llena, y Safari, cuando su protección contra el rastreo está activa, elimina los datos de un sitio que no se ha visitado durante siete días de uso del navegador.',
+              fr: 'Le navigateur peut effacer ces données de lui-même. La documentation de Mozilla (MDN) explique que ce stockage n’est pas garanti : il peut être vidé quand l’espace de stockage de l’appareil manque, et Safari, quand sa protection contre le pistage est active, supprime les données d’un site avec lequel l’utilisateur n’a eu aucune interaction (un clic, un toucher) pendant sept jours d’utilisation du navigateur.',
+              es: 'El navegador puede borrar esos datos por su cuenta. La documentación de Mozilla (MDN) explica que este almacenamiento no está garantizado: puede vaciarse cuando falta espacio de almacenamiento en el aparato, y Safari, cuando su protección contra el rastreo está activa, elimina los datos de un sitio con el que el usuario no tuvo ninguna interacción (un clic, un toque) durante siete días de uso del navegador.',
             },
             {
               fr: 'Personne ne peut retrouver un travail perdu à votre place : il n’en existe aucune copie ailleurs.',

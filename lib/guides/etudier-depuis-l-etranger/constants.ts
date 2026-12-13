@@ -11,7 +11,7 @@ export const GUIDE_ETUDIER_DEPUIS_L_ETRANGER: Guide = {
     es: 'Para un niño francés que estudia en casa fuera de Francia: lo que dicen las normas francesas, lo que se encontró sobre las normas del país de acogida con el ejemplo de Costa Rica, la red francesa en el extranjero, el CNED, y las preguntas para el consulado y el ministerio del país.',
   },
   minutes: 12,
-  reviewed: '2026-12-12',
+  reviewed: '2026-12-13',
   sources: [
     'sp-instruction-famille',
     'sp-scolariser-etranger',
@@ -167,8 +167,8 @@ export const GUIDE_ETUDIER_DEPUIS_L_ETRANGER: Guide = {
         {
           kind: 'text',
           body: {
-            fr: 'Les **bourses scolaires** de l’AEFE demandent que l’enfant soit français, ait au moins 3 ans, vive à l’étranger avec un parent inscrit au registre consulaire, et fréquente un établissement français reconnu ou, à défaut, une école dont au moins 50 % de l’enseignement est en français (Service-public, fiche F32800). L’instruction à la maison ne figure pas parmi ces cas.',
-            es: 'Las **becas escolares** de la AEFE exigen que el niño sea francés, tenga al menos 3 años, viva en el extranjero con un padre o una madre inscrito en el registro consular, y asista a un centro francés reconocido o, en su defecto, a una escuela donde al menos el 50 % de la enseñanza sea en francés (Service-public, ficha F32800). La educación en casa no figura entre esos casos.',
+            fr: 'Les **bourses scolaires** de l’AEFE demandent que l’enfant soit français, ait au moins 3 ans, vive à l’étranger avec un parent inscrit au registre consulaire, et fréquente un établissement français reconnu ou, à défaut, une école dont au moins 50 % de l’enseignement est en français. Les ressources de la famille doivent aussi rester sous un plafond fixé chaque année (Service-public, fiche F32800). L’instruction à la maison ne figure pas parmi ces cas.',
+            es: 'Las **becas escolares** de la AEFE exigen que el niño sea francés, tenga al menos 3 años, viva en el extranjero con un padre o una madre inscrito en el registro consular, y asista a un centro francés reconocido o, en su defecto, a una escuela donde al menos el 50 % de la enseñanza sea en francés. Los ingresos de la familia también deben quedar por debajo de un tope fijado cada año (Service-public, ficha F32800). La educación en casa no figura entre esos casos.',
           },
         },
       ],
@@ -284,15 +284,15 @@ export const GUIDE_ETUDIER_DEPUIS_L_ETRANGER: Guide = {
         {
           kind: 'text',
           body: {
-            fr: 'Les établissements du réseau de l’**AEFE** (Agence pour l’enseignement français à l’étranger) gèrent chacun leurs inscriptions, avec leur procédure et leur calendrier. Pour un enfant qui ne vient pas d’une école française, beaucoup organisent un test de niveau ou d’admission (AEFE, « Comment s’inscrire ? », 6 avril 2023). La décision de passage d’un établissement français à l’étranger vaut ensuite dans les écoles publiques et sous contrat en France (Service-public, fiche F21304).\n\nLe **CNED** (Centre national d’enseignement à distance) est l’opérateur public d’enseignement à distance. Il propose quatre formules aux élèves qui vivent hors de France (CNED, 4 novembre 2026). Les tarifs ne figurent pas sur les pages lues.',
-            es: 'Los centros de la red de la **AEFE** (*Agence pour l’enseignement français à l’étranger*, la agencia de la enseñanza francesa en el extranjero) gestionan cada uno sus inscripciones, con su procedimiento y su calendario. Para un niño que no viene de una escuela francesa, muchos organizan una prueba de nivel o de admisión (AEFE, «Comment s’inscrire ?», 6 de abril de 2023). La decisión de paso de un centro francés en el extranjero vale luego en las escuelas públicas y con contrato en Francia (Service-public, ficha F21304).\n\nEl **CNED** (*Centre national d’enseignement à distance*) es el operador público francés de enseñanza a distancia. Propone cuatro fórmulas a los alumnos que viven fuera de Francia (CNED, 4 de noviembre de 2026). Las páginas leídas no incluyen las tarifas.',
+            fr: 'Les établissements du réseau de l’**AEFE** (Agence pour l’enseignement français à l’étranger) gèrent chacun leurs inscriptions, avec leur procédure et leur calendrier. Pour un enfant qui ne vient pas d’une école française, beaucoup organisent un test de niveau ou d’admission (AEFE, « Comment s’inscrire ? », 6 avril 2023). La décision de passage d’un établissement français à l’étranger vaut ensuite dans les écoles publiques et sous contrat en France (Service-public, fiche F21304).\n\nLe **CNED** (Centre national d’enseignement à distance) est l’opérateur public d’enseignement à distance. Pour les élèves qui vivent hors de France, il propose la classe complète, en inscription réglementée ou libre, des cours à la carte et une scolarité complémentaire internationale (CNED, 4 novembre 2026). Les tarifs ne figurent pas sur les pages lues.',
+            es: 'Los centros de la red de la **AEFE** (*Agence pour l’enseignement français à l’étranger*, la agencia de la enseñanza francesa en el extranjero) gestionan cada uno sus inscripciones, con su procedimiento y su calendario. Para un niño que no viene de una escuela francesa, muchos organizan una prueba de nivel o de admisión (AEFE, «Comment s’inscrire ?», 6 de abril de 2023). La decisión de paso de un centro francés en el extranjero vale luego en las escuelas públicas y con contrato en Francia (Service-public, ficha F21304).\n\nEl **CNED** (*Centre national d’enseignement à distance*) es el operador público francés de enseñanza a distancia. Para los alumnos que viven fuera de Francia, propone la *classe complète* (año completo), con inscripción reglamentada o libre, *cours à la carte* (materias sueltas) y una *scolarité complémentaire internationale* (escolaridad complementaria internacional) (CNED, 4 de noviembre de 2026). Las páginas leídas no incluyen las tarifas.',
           },
         },
         {
           kind: 'table',
           caption: {
-            fr: 'Les quatre formules du CNED à l’international. Sources : CNED, pages du 4 novembre 2026 et du 1er juin 2026, et page d’inscription à la scolarité complémentaire (2026).',
-            es: 'Las cuatro fórmulas del CNED a nivel internacional. Fuentes: CNED, páginas del 4 de noviembre de 2026 y del 1 de junio de 2026, y página de inscripción a la escolaridad complementaria (2026).',
+            fr: 'Les formules du CNED à l’international. Sources : CNED, pages du 4 novembre 2026 et du 1er juin 2026, et page d’inscription à la scolarité complémentaire (2026).',
+            es: 'Las fórmulas del CNED a nivel internacional. Fuentes: CNED, páginas del 4 de noviembre de 2026 y del 1 de junio de 2026, y página de inscripción a la escolaridad complementaria (2026).',
           },
           headers: [
             { fr: 'Formule', es: 'Fórmula' },
@@ -306,8 +306,8 @@ export const GUIDE_ETUDIER_DEPUIS_L_ETRANGER: Guide = {
                 es: '*Classe complète réglementée*',
               },
               {
-                fr: 'Avis favorable du conseiller culturel de l’ambassade. L’année précédente passée dans le système français (école publique ou sous contrat, établissement homologué ou CNED réglementé), avec un avis d’orientation et les bulletins. Pensée pour les familles sans établissement homologué près de chez elles.',
-                es: 'Dictamen favorable del consejero cultural de la embajada. Haber cursado el año anterior en el sistema francés (escuela pública o con contrato, centro homologado o CNED reglamentado), con un dictamen de orientación y los boletines. Pensada para las familias sin un centro homologado cerca de su casa.',
+                fr: 'Avis favorable du conseiller culturel de l’ambassade pour une première inscription et pour l’entrée dans certaines classes, dont la 6e. L’année précédente passée dans le système français (école publique ou sous contrat, établissement homologué ou CNED réglementé), avec un avis d’orientation et les bulletins. Pensée pour les familles sans établissement homologué près de chez elles.',
+                es: 'Dictamen favorable del consejero cultural de la embajada para una primera inscripción y para el ingreso a ciertos grados, entre ellos 6e. Haber cursado el año anterior en el sistema francés (escuela pública o con contrato, centro homologado o CNED reglamentado), con un dictamen de orientación y los boletines. Pensada para las familias sin un centro homologado cerca de su casa.',
               },
               {
                 fr: 'Certificat de scolarité, bulletins, avis d’orientation en fin d’année, statut de candidat scolaire aux examens. Les familles françaises peuvent demander une bourse.',
@@ -332,8 +332,8 @@ export const GUIDE_ETUDIER_DEPUIS_L_ETRANGER: Guide = {
                 es: 'Una materia o más. En modalidad libre, sin autorización; en modalidad reglamentada, para un alumno de *collège* o de *lycée* de un centro homologado, con el acuerdo del director del centro.',
               },
               {
-                fr: 'Non précisé sur les pages lues.',
-                es: 'No se precisa en las páginas leídas.',
+                fr: 'En libre, un relevé de notes envoyé à la fin de la formation. En réglementé, le relevé est intégré au dossier de l’établissement et compte pour son avis d’orientation.',
+                es: 'En modalidad libre, un registro de notas que se envía al final del curso. En modalidad reglamentada, el registro se integra al expediente del centro y cuenta para su dictamen de orientación.',
               },
             ],
             [
@@ -376,8 +376,8 @@ export const GUIDE_ETUDIER_DEPUIS_L_ETRANGER: Guide = {
         {
           kind: 'text',
           body: {
-            fr: 'À l’école élémentaire, par exemple pendant le CM2, la famille d’un enfant instruit à la maison ou venu d’une école non française l’inscrit à la mairie. L’enfant peut aller en classe tout de suite, et l’équipe de l’école l’évalue pour décider de sa classe. La décision d’un établissement français à l’étranger, ou l’avis de passage du CNED, vaut dans les écoles publiques et sous contrat (Service-public, fiche F1866, vérifiée le 19 juin 2026).\n\nAu collège, un enfant instruit à la maison ou venu d’une école non française passe un examen dont le Dasen fixe le contenu. Un élève qui vient d’un établissement français à l’étranger ou du CNED est traité comme s’il changeait d’adresse (Service-public, fiche F21304). Une famille qui vit à l’étranger ne peut pas se voir refuser l’inscription ; l’enfant est rattaché à la commune où il va vivre (Service-public, fiche F2322, vérifiée le 20 mars 2026).',
-            es: 'En la primaria, por ejemplo durante CM2, la familia de un niño instruido en casa o que viene de una escuela no francesa lo inscribe en la *mairie* (alcaldía). El niño puede ir a clase de inmediato, y el equipo de la escuela lo evalúa para decidir su grado. La decisión de un centro francés en el extranjero, o el dictamen de paso del CNED, vale en las escuelas públicas y con contrato (Service-public, ficha F1866, verificada el 19 de junio de 2026).\n\nEn el *collège*, un niño instruido en casa o que viene de una escuela no francesa presenta un examen cuyo contenido fija el *Dasen*. Un alumno que viene de un centro francés en el extranjero o del CNED se trata como si cambiara de domicilio (Service-public, ficha F21304). A una familia que vive en el extranjero no se le puede negar la inscripción; el niño queda adscrito a la comuna donde va a vivir (Service-public, ficha F2322, verificada el 20 de marzo de 2026).',
+            fr: 'À l’école élémentaire, par exemple pendant le CM2, la famille d’un enfant instruit à la maison ou venu d’une école non française l’inscrit à la mairie. L’enfant peut aller en classe tout de suite, et l’équipe de l’école l’évalue pour décider de sa classe. La décision d’un établissement français à l’étranger, ou l’avis de passage du CNED, vaut dans les écoles publiques et sous contrat (Service-public, fiche F1866, vérifiée le 19 juin 2026).\n\nAu collège, un enfant instruit à la maison ou venu d’une école non française passe un examen dont le Dasen fixe le contenu. Un élève qui vient d’un établissement français à l’étranger ou du CNED est traité comme s’il changeait d’adresse (Service-public, fiche F21304). La classe libre du CNED ne donne pas de décision de passage (CNED, 4 novembre 2026) : pour cet élève, demandez à la DSDEN ce qui s’applique. Le fait que les parents habitent à l’étranger ne peut pas être une cause de refus d’inscription. L’enfant est inscrit dans une commune où la famille a une résidence, ou dans celle du domicile de la personne qui le garde (Service-public, fiche F2322, vérifiée le 20 mars 2026).',
+            es: 'En la primaria, por ejemplo durante CM2, la familia de un niño instruido en casa o que viene de una escuela no francesa lo inscribe en la *mairie* (alcaldía). El niño puede ir a clase de inmediato, y el equipo de la escuela lo evalúa para decidir su grado. La decisión de un centro francés en el extranjero, o el dictamen de paso del CNED, vale en las escuelas públicas y con contrato (Service-public, ficha F1866, verificada el 19 de junio de 2026).\n\nEn el *collège*, un niño instruido en casa o que viene de una escuela no francesa presenta un examen cuyo contenido fija el *Dasen*. Un alumno que viene de un centro francés en el extranjero o del CNED se trata como si cambiara de domicilio (Service-public, ficha F21304). La *classe libre* del CNED no da una decisión de paso (CNED, 4 de noviembre de 2026): para ese alumno, pregunte a la DSDEN qué se aplica. Que los padres vivan en el extranjero no puede ser un motivo para negar la inscripción. El niño se inscribe en una comuna donde la familia tiene una residencia, o en la del domicilio de la persona que lo cuida (Service-public, ficha F2322, verificada el 20 de marzo de 2026).',
           },
         },
         {

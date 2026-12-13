@@ -11,7 +11,7 @@ export const GUIDE_ENTRER_EN_SIXIEME: Guide = {
     es: 'Lo que decide el ingreso a 6e según dónde cursó el niño CM2, el examen de admisión y quién lo organiza, las oficinas que hay que contactar con la pregunta que conviene hacerles, los papeles que hay que guardar, la vida en 6e y el brevet que viene después.',
   },
   minutes: 11,
-  reviewed: '2026-12-12',
+  reviewed: '2026-12-13',
   sources: [
     'sp-passage-cm2-6e',
     'sp-inscription-college',
@@ -50,8 +50,8 @@ export const GUIDE_ENTRER_EN_SIXIEME: Guide = {
         {
           kind: 'table',
           caption: {
-            fr: 'Entrer en 6e dans un collège public ou privé sous contrat en France, selon le cadre du CM2. Règles lues le 12 décembre 2026.',
-            es: 'Entrar a 6e en un collège público o privado con contrato en Francia, según el marco de CM2. Normas leídas el 12 de diciembre de 2026.',
+            fr: 'Entrer en 6e dans un collège public ou privé sous contrat en France, selon le cadre du CM2. Règles relues le 13 décembre 2026.',
+            es: 'Entrar a 6e en un collège público o privado con contrato en Francia, según el marco de CM2. Normas releídas el 13 de diciembre de 2026.',
           },
           headers: [
             { fr: 'Où l’enfant fait son CM2', es: 'Dónde cursa el niño CM2' },
@@ -114,8 +114,8 @@ export const GUIDE_ENTRER_EN_SIXIEME: Guide = {
                 es: 'No hay decisión de paso ni certificado de escolaridad. En la academia de Nancy-Metz, en 2026, estos alumnos presentaban el examen. Pregunte a la DSDEN qué vale en su departamento.',
               },
               {
-                fr: 'CNED (7 septembre 2026) ; académie de Nancy-Metz (27 mars 2026)',
-                es: 'CNED (7 de septiembre de 2026); academia de Nancy-Metz (27 de marzo de 2026)',
+                fr: 'CNED (4 novembre 2026) ; académie de Nancy-Metz (27 mars 2026)',
+                es: 'CNED (4 de noviembre de 2026); academia de Nancy-Metz (27 de marzo de 2026)',
               },
             ],
             [
@@ -170,8 +170,8 @@ export const GUIDE_ENTRER_EN_SIXIEME: Guide = {
             es: 'Esta tabla vale para un collège en Francia',
           },
           body: {
-            fr: 'Un établissement français à l’étranger suit sa propre procédure (voir plus bas). Ces lignes résument des fiches officielles lues le 12 décembre 2026. Pour un collège en France, c’est la DSDEN du département où l’enfant vivra qui dit ce qui s’applique à votre situation.',
-            es: 'Un centro francés en el extranjero sigue su propio procedimiento (ver más abajo). Estas filas resumen fichas oficiales leídas el 12 de diciembre de 2026. Para un *collège* en Francia, es la DSDEN del departamento donde vivirá el niño la que dice qué se aplica a su situación.',
+            fr: 'Un établissement français à l’étranger suit sa propre procédure (voir plus bas). Ces lignes résument des fiches officielles relues le 13 décembre 2026. Pour un collège en France, c’est la DSDEN du département où l’enfant vivra qui dit ce qui s’applique à votre situation.',
+            es: 'Un centro francés en el extranjero sigue su propio procedimiento (ver más abajo). Estas filas resumen fichas oficiales releídas el 13 de diciembre de 2026. Para un *collège* en Francia, es la DSDEN del departamento donde vivirá el niño la que dice qué se aplica a su situación.',
           },
         },
       ],
@@ -186,8 +186,8 @@ export const GUIDE_ENTRER_EN_SIXIEME: Guide = {
         {
           kind: 'text',
           body: {
-            fr: 'L’examen est écrit. Il porte sur les matières principales de la classe suivie (le CM2) et de la classe demandée (la 6e). Le **Dasen**, qui dirige les services de l’Éducation nationale du département, en fixe le contenu. Le chef du collège d’accueil l’organise et préside le jury ; le Dasen décide ensuite de l’affectation. Une session exceptionnelle est possible après un déménagement ou un événement familial. La fiche renvoie à la note de service n° 81-173 du 16 avril 1981 (Service-public, fiche F1410, vérifiée le 10 mars 2026).\n\nLa bonne adresse est la **DSDEN** (direction des services départementaux de l’Éducation nationale) du département où l’enfant va vivre. Une famille qui vit à l’étranger ne peut pas se voir refuser l’inscription : l’enfant est rattaché à la commune où il habitera, ou à celle de la personne qui s’occupera de lui (Service-public, fiche F2322, vérifiée le 20 mars 2026).',
-            es: 'El examen es escrito. Trata de las materias principales del grado cursado (CM2) y del grado solicitado (6e). El **Dasen**, que dirige los servicios de Educación Nacional del departamento, fija su contenido. El director del *collège* de destino lo organiza y preside el jurado; luego el *Dasen* decide la asignación. Es posible una sesión excepcional después de una mudanza o de un acontecimiento familiar. La ficha remite a la nota de servicio n.º 81-173 del 16 de abril de 1981 (Service-public, ficha F1410, verificada el 10 de marzo de 2026).\n\nLa oficina indicada es la **DSDEN** (*direction des services départementaux de l’Éducation nationale*, la oficina departamental de Educación Nacional) del departamento donde el niño va a vivir. A una familia que vive en el extranjero no se le puede negar la inscripción: el niño queda adscrito a la comuna donde vivirá, o a la de la persona que lo cuidará (Service-public, ficha F2322, verificada el 20 de marzo de 2026).',
+            fr: 'Pour un élève qui vient d’une école privée hors contrat, la fiche F1410 décrit un examen écrit. Il porte sur les principales matières enseignées à la fois dans la classe suivie (le CM2) et dans la classe demandée (la 6e). Le **Dasen**, qui dirige les services de l’Éducation nationale du département, en fixe le contenu. Le chef du collège d’accueil l’organise et préside le jury ; le Dasen décide ensuite de l’affectation. Un examen peut aussi être organisé en dehors des périodes habituelles pour une raison particulière, par exemple un déménagement ou un événement familial. La fiche renvoie à la note de service n° 81-173 du 16 avril 1981 (Service-public, fiche F1410, vérifiée le 10 mars 2026).\n\nPour un enfant qui vient d’une école étrangère ou de l’instruction dans la famille, la fiche F21304 prévoit aussi un examen, dont le Dasen fixe le contenu. Il est organisé par le chef de l’établissement d’accueil ou par les services départementaux (Service-public, fiche F21304, vérifiée le 5 août 2026).\n\nLa bonne adresse est la **DSDEN** (direction des services départementaux de l’Éducation nationale) du département où l’enfant va vivre. Le fait que les parents habitent à l’étranger ne peut pas être une cause de refus d’inscription. L’enfant est inscrit dans une commune où la famille a une résidence, ou dans celle du domicile de la personne qui le garde (Service-public, fiche F2322, vérifiée le 20 mars 2026).',
+            es: 'Para un alumno que viene de una escuela privada sin contrato, la ficha F1410 describe un examen escrito. Trata de las principales materias que se enseñan a la vez en el grado cursado (CM2) y en el grado solicitado (6e). El **Dasen**, que dirige los servicios de Educación Nacional del departamento, fija su contenido. El director del *collège* de destino lo organiza y preside el jurado; luego el *Dasen* decide la asignación. También se puede organizar un examen fuera de los períodos habituales por una razón particular, por ejemplo una mudanza o un acontecimiento familiar. La ficha remite a la nota de servicio n.º 81-173 del 16 de abril de 1981 (Service-public, ficha F1410, verificada el 10 de marzo de 2026).\n\nPara un niño que viene de una escuela extranjera o de la instrucción en familia, la ficha F21304 también prevé un examen, cuyo contenido fija el *Dasen*. Lo organiza el director del centro de destino o los servicios departamentales (Service-public, ficha F21304, verificada el 5 de agosto de 2026).\n\nLa oficina indicada es la **DSDEN** (*direction des services départementaux de l’Éducation nationale*, la oficina departamental de Educación Nacional) del departamento donde el niño va a vivir. Que los padres vivan en el extranjero no puede ser un motivo para negar la inscripción. El niño se inscribe en una comuna donde la familia tiene una residencia, o en la del domicilio de la persona que lo cuida (Service-public, ficha F2322, verificada el 20 de marzo de 2026).',
           },
         },
         {
@@ -248,8 +248,8 @@ export const GUIDE_ENTRER_EN_SIXIEME: Guide = {
                 es: '*Classe complète réglementée*',
               },
               {
-                fr: 'L’année précédente passée dans une école publique ou sous contrat en France, un établissement homologué ou le CNED réglementé, avec un avis d’orientation pour la 6e et les bulletins. L’avis du conseiller culturel de l’ambassade est demandé pour les classes d’entrée comme la 6e. Formule pensée pour les familles sans établissement homologué près de chez elles.',
-                es: 'Haber cursado el año anterior en una escuela pública o con contrato en Francia, un centro homologado o el CNED reglamentado, con un dictamen de orientación para 6e y los boletines. Se pide el dictamen del consejero cultural de la embajada para los grados de entrada como 6e. Fórmula pensada para las familias sin un centro homologado cerca de su casa.',
+                fr: 'L’année précédente passée dans une école publique ou sous contrat en France, un établissement homologué ou le CNED réglementé, avec un avis d’orientation pour la 6e et les bulletins. L’avis favorable du conseiller culturel de l’ambassade est demandé pour une première inscription et pour l’entrée dans certaines classes, dont la 6e. Formule pensée pour les familles sans établissement homologué près de chez elles.',
+                es: 'Haber cursado el año anterior en una escuela pública o con contrato en Francia, un centro homologado o el CNED reglamentado, con un dictamen de orientación para 6e y los boletines. Se pide el dictamen favorable del consejero cultural de la embajada para una primera inscripción y para el ingreso a ciertos grados, entre ellos 6e. Fórmula pensada para las familias sin un centro homologado cerca de su casa.',
               },
               {
                 fr: 'Certificat de scolarité, bulletins, avis d’orientation en fin d’année, statut de candidat scolaire aux examens.',
@@ -277,8 +277,8 @@ export const GUIDE_ENTRER_EN_SIXIEME: Guide = {
             es: 'Un niño instruido en casa en CM2',
           },
           body: {
-            fr: 'D’après la page du CNED du 1er juin 2026, la classe réglementée suivie depuis l’étranger demande une année précédente passée dans le système français. Un enfant instruit à la maison, ou inscrit dans un cours hors contrat, ne remplit donc pas cette condition, à la lecture de cette page. Demandez au CNED et au conseiller culturel de l’ambassade s’il existe une autre voie pour votre enfant.',
-            es: 'Según la página del CNED del 1 de junio de 2026, la *classe réglementée* cursada desde el extranjero exige haber pasado el año anterior en el sistema francés. Un niño instruido en casa, o inscrito en un curso sin contrato, no cumple entonces esa condición, según se lee en esa página. Pregunte al CNED y al consejero cultural de la embajada si existe otra vía para su hijo.',
+            fr: 'D’après la page du CNED du 1er juin 2026, la classe réglementée suivie depuis l’étranger demande une année précédente passée dans le système français. Un enfant instruit à la maison, ou inscrit dans un cours hors contrat, ne remplit donc pas cette condition, à la lecture de cette page. La même page précise que l’inscription en classe complète libre reste possible. Demandez au CNED et au conseiller culturel de l’ambassade s’il existe une autre voie pour votre enfant.',
+            es: 'Según la página del CNED del 1 de junio de 2026, la *classe réglementée* cursada desde el extranjero exige haber pasado el año anterior en el sistema francés. Un niño instruido en casa, o inscrito en un curso sin contrato, no cumple entonces esa condición, según se lee en esa página. La misma página precisa que la inscripción en *classe complète libre* sigue siendo posible. Pregunte al CNED y al consejero cultural de la embajada si existe otra vía para su hijo.',
           },
         },
       ],
@@ -312,8 +312,8 @@ export const GUIDE_ENTRER_EN_SIXIEME: Guide = {
             },
             {
               text: {
-                fr: 'Au collège de secteur : « Quelles pièces demandez-vous pour l’inscription en 6e, et peut-on la faire en ligne ? » La fiche officielle cite le formulaire, les pièces d’identité, le livret de famille, un justificatif de domicile et des photos ; l’inscription se fait souvent en ligne avec EduConnect (Service-public, fiche F2322).',
-                es: 'Al *collège* del sector: «¿Qué documentos piden para la inscripción en 6e, y se puede hacer en línea?» La ficha oficial menciona el formulario, los documentos de identidad, el *livret de famille* (libreta de familia), un comprobante de domicilio y fotos; la inscripción suele hacerse en línea con EduConnect (Service-public, ficha F2322).',
+                fr: 'Au collège de secteur : « Quelles pièces demandez-vous pour l’inscription en 6e, et peut-on la faire en ligne ? » La fiche officielle cite le formulaire, les pièces d’identité, le livret de famille, un justificatif de domicile et des photos ; certains établissements proposent aussi l’inscription en ligne, avec EduConnect (Service-public, fiche F2322).',
+                es: 'Al *collège* del sector: «¿Qué documentos piden para la inscripción en 6e, y se puede hacer en línea?» La ficha oficial menciona el formulario, los documentos de identidad, el *livret de famille* (libreta de familia), un comprobante de domicilio y fotos; algunos centros ofrecen también la inscripción en línea, con EduConnect (Service-public, ficha F2322).',
               },
             },
             {
@@ -363,8 +363,8 @@ export const GUIDE_ENTRER_EN_SIXIEME: Guide = {
         {
           kind: 'text',
           body: {
-            fr: 'L’instruction à la maison et la classe libre du CNED ne produisent pas de décision de passage (CNED, 7 septembre 2026). L’entrée dans un établissement reposera alors sur un examen ou un test, et sur ce que vous pourrez montrer du travail de l’année.',
-            es: 'La instrucción en casa y la *classe libre* del CNED no producen una decisión de paso (CNED, 7 de septiembre de 2026). El ingreso a un centro dependerá entonces de un examen o de una prueba, y de lo que usted pueda mostrar del trabajo del año.',
+            fr: 'L’instruction à la maison et la classe libre du CNED ne produisent pas de décision de passage (CNED, 4 novembre 2026). L’entrée dans un établissement reposera alors sur un examen ou un test, et sur ce que vous pourrez montrer du travail de l’année.',
+            es: 'La instrucción en casa y la *classe libre* del CNED no producen una decisión de paso (CNED, 4 de noviembre de 2026). El ingreso a un centro dependerá entonces de un examen o de una prueba, y de lo que usted pueda mostrar del trabajo del año.',
           },
         },
         {
@@ -434,8 +434,8 @@ export const GUIDE_ENTRER_EN_SIXIEME: Guide = {
             [
               'Professeur principal',
               {
-                fr: 'Il présente le bilan de la classe au conseil de classe et organise l’élection des délégués.',
-                es: 'Presenta el balance de la clase ante el *conseil de classe* y organiza la elección de los delegados.',
+                fr: 'Il présente le bilan de la classe au conseil de classe. Il organise l’élection des délégués, sauf si le chef d’établissement désigne un autre professeur.',
+                es: 'Presenta el balance de la clase ante el *conseil de classe*. Organiza la elección de los delegados, salvo si el director del centro designa a otro profesor.',
               },
             ],
             [
@@ -455,8 +455,8 @@ export const GUIDE_ENTRER_EN_SIXIEME: Guide = {
             [
               'Règlement intérieur',
               {
-                fr: 'Il dit comment s’appliquent les droits et les devoirs, contient une charte de civilité et liste les punitions et les sanctions.',
-                es: 'El reglamento interno: dice cómo se aplican los derechos y los deberes, contiene una carta de civismo y enumera los castigos y las sanciones.',
+                fr: 'Il dit comment s’appliquent les droits et les devoirs et contient une charte de civilité. Un manquement aux devoirs peut entraîner une punition ou une sanction prévue par ce règlement.',
+                es: 'El reglamento interno: dice cómo se aplican los derechos y los deberes y contiene una carta de civismo. No cumplir con los deberes puede llevar a un castigo o a una sanción previstos por ese reglamento.',
               },
             ],
             [
@@ -476,15 +476,15 @@ export const GUIDE_ENTRER_EN_SIXIEME: Guide = {
             [
               'Conseil de classe',
               {
-                fr: 'Il se réunit au moins trois fois par an et rédige l’appréciation générale du bulletin. Ce n’est pas une instance disciplinaire. Le redoublement doit rester exceptionnel, et les parents peuvent faire appel.',
-                es: 'Se reúne al menos tres veces al año y redacta la valoración general del boletín. No es un órgano disciplinario. La repetición de año debe seguir siendo excepcional, y los padres pueden apelar.',
+                fr: 'Il se réunit au moins trois fois par an et arrête l’appréciation générale du bilan périodique. Ce n’est pas une instance disciplinaire. Le redoublement doit rester exceptionnel, et les parents peuvent contester une décision de redoublement devant une commission d’appel.',
+                es: 'Se reúne al menos tres veces al año y fija la valoración general del *bilan périodique* (informe periódico). No es un órgano disciplinario. La repetición de año debe seguir siendo excepcional, y los padres pueden impugnar una decisión de repetición ante una comisión de apelación.',
               },
             ],
             [
               { fr: 'Programme Phare', es: 'Programa Phare' },
               {
-                fr: 'Le programme contre le harcèlement, présent dans tous les collèges. Le numéro d’aide est le 3018.',
-                es: 'El programa contra el acoso escolar, presente en todos los *collèges*. El número de ayuda es el 3018.',
+                fr: 'Le programme de lutte contre le harcèlement : tous les collèges y sont engagés. Le 3018 est le numéro unique contre le harcèlement, joignable 7 jours sur 7, de 9 h à 23 h. Le dépliant ne dit pas s’il peut être appelé depuis l’étranger.',
+                es: 'El programa de lucha contra el acoso escolar: todos los *collèges* participan en él. El 3018 es el número único contra el acoso, disponible los 7 días de la semana, de 9 h a 23 h. El folleto no dice si se puede llamar desde el extranjero.',
               },
             ],
           ],
@@ -535,8 +535,8 @@ export const GUIDE_ENTRER_EN_SIXIEME: Guide = {
         {
           kind: 'text',
           body: {
-            fr: 'Le **diplôme national du brevet** (DNB) se passe à la fin de la 3e. Il comprend quatre épreuves écrites (français, mathématiques, sciences, histoire-géographie et EMC) et un oral. Depuis la session 2026, les épreuves finales comptent pour 60 % et le contrôle continu pour 40 % ; le contrôle continu est la moyenne annuelle des notes de toutes les matières. Le résultat est une moyenne sur 20. L’épreuve de mathématiques commence par 20 minutes d’automatismes sans calculatrice, et la qualité du français écrit compte dans toutes les matières (Bulletin officiel n° 13 du 27 mars 2026 ; Service-public, actualité du 27 mars 2026).\n\nPour la session 2027, les épreuves écrites ont lieu les 24, 25 et 28 juin ; les candidats individuels passent en plus une épreuve écrite de langue vivante le 29 juin (Bulletin officiel spécial n° 2 du 25 août 2026). Un élève du CNED en classe libre passe les examens en candidat individuel ; en classe réglementée, il a le statut de candidat scolaire (CNED, 4 novembre 2026).',
-            es: 'El **diplôme national du brevet** (DNB, diploma nacional del *brevet*) se presenta al final de 3e. Tiene cuatro pruebas escritas (francés, matemáticas, ciencias, historia-geografía y EMC) y una oral. Desde la convocatoria de 2026, las pruebas finales cuentan un 60 % y la evaluación continua un 40 %; la evaluación continua es el promedio anual de las notas de todas las materias. El resultado es un promedio sobre 20. La prueba de matemáticas empieza con 20 minutos de automatismos sin calculadora, y la calidad del francés escrito cuenta en todas las materias (Bulletin officiel n.º 13 del 27 de marzo de 2026; Service-public, noticia del 27 de marzo de 2026).\n\nPara la convocatoria de 2027, las pruebas escritas son el 24, el 25 y el 28 de junio; los candidatos individuales presentan además una prueba escrita de lengua viva el 29 de junio (Bulletin officiel especial n.º 2 del 25 de agosto de 2026). Un alumno del CNED en *classe libre* presenta los exámenes como candidato individual; en *classe réglementée*, tiene la condición de candidato escolar (CNED, 4 de noviembre de 2026).',
+            fr: 'Le **diplôme national du brevet** (DNB) se passe à la fin de la 3e. Il comprend quatre épreuves écrites (français, mathématiques, sciences, histoire-géographie et EMC) et un oral. Depuis la session 2026, les épreuves finales comptent pour 60 % et le contrôle continu pour 40 % ; le contrôle continu prend en compte la moyenne annuelle des notes de toutes les matières. Le résultat est une moyenne sur 20. L’épreuve de mathématiques commence par 20 minutes d’automatismes sans calculatrice, et la qualité de la rédaction (orthographe, syntaxe, clarté) compte dans la note des épreuves (Bulletin officiel n° 13 du 27 mars 2026 ; Service-public, actualité du 27 mars 2026).\n\nPour la session 2027, en métropole et dans les départements et régions d’outre-mer, les épreuves écrites ont lieu les 24, 25 et 28 juin ; les candidats individuels passent en plus une épreuve écrite de langue vivante le 29 juin (Bulletin officiel spécial n° 2 du 25 août 2026). Ce texte ne donne pas de dates pour les centres d’examen à l’étranger : demandez-les à l’établissement ou au centre où l’enfant passera l’examen. Un élève du CNED en classe libre passe les examens en candidat individuel ; en classe réglementée, il a le statut de candidat scolaire (CNED, 4 novembre 2026).',
+            es: 'El **diplôme national du brevet** (DNB, diploma nacional del *brevet*) se presenta al final de 3e. Tiene cuatro pruebas escritas (francés, matemáticas, ciencias, historia-geografía y EMC) y una oral. Desde la convocatoria de 2026, las pruebas finales cuentan un 60 % y la evaluación continua un 40 %; la evaluación continua toma en cuenta el promedio anual de las notas de todas las materias. El resultado es un promedio sobre 20. La prueba de matemáticas empieza con 20 minutos de automatismos sin calculadora, y la calidad de la redacción (ortografía, sintaxis, claridad) cuenta en la nota de las pruebas (Bulletin officiel n.º 13 del 27 de marzo de 2026; Service-public, noticia del 27 de marzo de 2026).\n\nPara la convocatoria de 2027, en la Francia metropolitana y en los departamentos y regiones de ultramar, las pruebas escritas son el 24, el 25 y el 28 de junio; los candidatos individuales presentan además una prueba escrita de lengua viva el 29 de junio (Bulletin officiel especial n.º 2 del 25 de agosto de 2026). Ese texto no da fechas para los centros de examen en el extranjero: pídalas al centro educativo o al centro donde el niño presentará el examen. Un alumno del CNED en *classe libre* presenta los exámenes como candidato individual; en *classe réglementée*, tiene la condición de candidato escolar (CNED, 4 de noviembre de 2026).',
           },
         },
         {

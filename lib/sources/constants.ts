@@ -16,7 +16,7 @@ export const SOURCES: Source[] = [
       'Ministère de l’Éducation nationale, BO n° 16 du 17 avril 2025, annexe 2',
     url: 'https://www.education.gouv.fr/sites/default/files/ensel620_annexe2-v2.pdf',
     published: '2025-04-16',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'programmes',
     note: {
       fr: 'S’applique en 6e depuis la rentrée 2025 et en CM2 depuis la rentrée 2026.',
@@ -31,7 +31,7 @@ export const SOURCES: Source[] = [
       'Ministère de l’Éducation nationale, BO n° 16 du 17 avril 2025, annexe 1',
     url: 'https://www.education.gouv.fr/sites/default/files/ensel620_annexe1.pdf',
     published: '2025-04-15',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'programmes',
     note: {
       fr: 'S’applique en 6e depuis la rentrée 2025 et en CM2 depuis la rentrée 2026.',
@@ -46,7 +46,7 @@ export const SOURCES: Source[] = [
       'Éduscol, d’après le BOEN n° 31 du 30 juillet 2020 et le BOEN n° 25 du 22 juin 2023',
     url: 'https://eduscol.education.gouv.fr/sites/default/files/document/programme-d-enseignement-du-cycle-3-2023-100806.pdf',
     published: '2023-06-20',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'programmes',
     note: {
       fr: 'Texte suivi en 2026-2027 pour l’histoire-géographie, les sciences et technologie et les langues vivantes en CM2 et en 6e.',
@@ -71,7 +71,7 @@ export const SOURCES: Source[] = [
       'Ministère de l’Éducation nationale, BO n° 22 du 29 mai 2025, annexe 3',
     url: 'https://www.education.gouv.fr/sites/default/files/ensel621_annexe3.pdf',
     published: '2025-05-29',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'programmes',
   },
   {
@@ -81,7 +81,7 @@ export const SOURCES: Source[] = [
     publisher: 'Ministère de l’Éducation nationale, BO n° 22 du 28 mai 2026',
     url: 'https://www.education.gouv.fr/sites/default/files/document/boenjs22pdf-516809.pdf',
     published: '2026-05-28',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'programmes',
     note: {
       fr: 'S’applique en CM2 et en 6e à partir de la rentrée 2027.',
@@ -96,7 +96,7 @@ export const SOURCES: Source[] = [
       'Ministère de l’Éducation nationale, BO n° 24 du 11 juin 2026, annexe 2',
     url: 'https://www.education.gouv.fr/sites/default/files/document/annexe-2-programme-de-sciences-et-technologie-du-cycle-3-519023.pdf',
     published: '2026-06-11',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'programmes',
     note: {
       fr: 'S’applique en CM2 et en 6e à partir de la rentrée 2027.',
@@ -110,7 +110,7 @@ export const SOURCES: Source[] = [
     publisher: 'Éduscol',
     url: 'https://eduscol.education.gouv.fr/sites/default/files/document/calendriernouveauxprogrammes-129025.pdf',
     published: '2026-07',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'programmes',
   },
 ]

@@ -9,7 +9,7 @@ export const FRAMEWORK_SOURCES: Source[] = [
     publisher: 'Service-public.gouv.fr, fiche F1870',
     url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F1870',
     published: '2025-10-20',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'cadre',
     note: {
       fr: 'Fiche vérifiée par le site le 20 octobre 2025. Lue pour le dossier d’inscription remis en CM2, la décision de passage et l’affectation au collège de secteur.',
@@ -23,7 +23,7 @@ export const FRAMEWORK_SOURCES: Source[] = [
     publisher: 'Service-public.gouv.fr, fiche F2322',
     url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F2322',
     published: '2026-03-20',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'cadre',
     note: {
       fr: 'Fiche vérifiée par le site le 20 mars 2026. Lue pour les pièces d’inscription, la dérogation demandée à la DSDEN, le cas d’une famille qui vit à l’étranger et l’examen demandé aux élèves du privé hors contrat.',
@@ -38,11 +38,11 @@ export const FRAMEWORK_SOURCES: Source[] = [
     publisher: 'Service-public.gouv.fr, fiche F1410',
     url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F1410',
     published: '2026-03-10',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'cadre',
     note: {
-      fr: 'Fiche vérifiée par le site le 10 mars 2026. Lue pour l’examen d’admission demandé aux élèves du privé hors contrat ; elle renvoie à la note de service n° 81-173 du 16 avril 1981. Le titre donné ici décrit la fiche : son intitulé exact n’a pas été relevé.',
-      es: 'Ficha verificada por el sitio el 10 de marzo de 2026. Leída para el examen de admisión que se pide a los alumnos de escuelas privadas sin contrato; remite a la nota de servicio n.º 81-173 del 16 de abril de 1981. El título que aparece aquí describe la ficha: no se anotó su título exacto.',
+      fr: 'Fiche vérifiée par le site le 10 mars 2026, relue le 13 décembre 2026. Son intitulé exact est « Primaire et secondaire : comment s’effectue le passage du privé au public ? ». Lue pour l’examen d’admission demandé aux élèves du privé hors contrat ; elle renvoie à la note de service n° 81-173 du 16 avril 1981. Elle ne traite pas de l’instruction dans la famille.',
+      es: 'Ficha verificada por el sitio el 10 de marzo de 2026, releída el 13 de diciembre de 2026. Su título exacto es «Primaire et secondaire : comment s’effectue le passage du privé au public ?». Leída para el examen de admisión que se pide a los alumnos de escuelas privadas sin contrato; remite a la nota de servicio n.º 81-173 del 16 de abril de 1981. No trata de la instrucción en familia.',
     },
   },
   {
@@ -53,7 +53,7 @@ export const FRAMEWORK_SOURCES: Source[] = [
     publisher: 'Service-public.gouv.fr, fiche F21304',
     url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F21304',
     published: '2026-08-05',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'cadre',
     note: {
       fr: 'Fiche vérifiée par le site le 5 août 2026. Lue pour les quatre cas : établissement français à l’étranger, école non française, CNED, instruction dans la famille.',
@@ -68,11 +68,11 @@ export const FRAMEWORK_SOURCES: Source[] = [
     publisher: 'Service-public.gouv.fr, fiche F1866',
     url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F1866',
     published: '2026-06-19',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'cadre',
     note: {
-      fr: 'Fiche vérifiée par le site le 19 juin 2026. Lue pour l’inscription à l’école élémentaire d’un enfant qui arrive de l’étranger : décision d’un établissement français, avis du CNED, instruction dans la famille ou école non française. Le titre donné ici décrit la fiche : son intitulé exact n’a pas été relevé.',
-      es: 'Ficha verificada por el sitio el 19 de junio de 2026. Leída para la inscripción en la primaria de un niño que llega del extranjero: decisión de un centro francés, dictamen del CNED, instrucción en familia o escuela no francesa. El título que aparece aquí describe la ficha: no se anotó su título exacto.',
+      fr: 'Fiche vérifiée par le site le 19 juin 2026. Lue pour l’inscription à l’école élémentaire d’un enfant qui arrive de l’étranger : décision d’un établissement français, avis du CNED, instruction dans la famille ou école non française. Son intitulé exact, relevé le 13 décembre 2026, est « École primaire (maternelle ou élémentaire) pour un élève venant de l’étranger ».',
+      es: 'Ficha verificada por el sitio el 19 de junio de 2026. Leída para la inscripción en la primaria de un niño que llega del extranjero: decisión de un centro francés, dictamen del CNED, instrucción en familia o escuela no francesa. Su título exacto, anotado el 13 de diciembre de 2026, es «École primaire (maternelle ou élémentaire) pour un élève venant de l’étranger».',
     },
   },
   {
@@ -82,7 +82,7 @@ export const FRAMEWORK_SOURCES: Source[] = [
     publisher: 'Service-public.gouv.fr, fiche F32800',
     url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F32800',
     published: '2026-10-14',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'cadre',
     note: {
       fr: 'Fiche vérifiée par le site le 14 octobre 2026. Lue pour les trois voies proposées aux familles qui vivent hors de l’Espace économique européen et pour les conditions des bourses.',
@@ -96,7 +96,7 @@ export const FRAMEWORK_SOURCES: Source[] = [
     publisher: 'Service-public.gouv.fr, fiche F23429',
     url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F23429',
     published: '2026-01-30',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'cadre',
     note: {
       fr: 'Fiche vérifiée par le site le 30 janvier 2026. Lue pour le régime d’autorisation en France et pour la phrase sur l’enfant français qui vit à l’étranger. Les articles du code de l’éducation qu’elle cite n’ont pas pu être relus sur Légifrance.',
@@ -110,7 +110,7 @@ export const FRAMEWORK_SOURCES: Source[] = [
     publisher: 'Service-public.gouv.fr, fiche F1394',
     url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F1394',
     published: '2026-01-09',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'cadre',
     note: {
       fr: 'Fiche vérifiée par le site le 9 janvier 2026.',
@@ -124,7 +124,7 @@ export const FRAMEWORK_SOURCES: Source[] = [
     publisher: 'Service-public.gouv.fr, fiche F1363',
     url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F1363',
     published: '2025-08-07',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'cadre',
     note: {
       fr: 'Fiche vérifiée par le site le 7 août 2025. Lue pour le carnet de correspondance, le règlement intérieur et le téléphone portable.',
@@ -138,7 +138,7 @@ export const FRAMEWORK_SOURCES: Source[] = [
     publisher: 'Service-public.gouv.fr, fiche F1370',
     url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F1370',
     published: '2025-10-09',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'cadre',
     note: {
       fr: 'Fiche vérifiée par le site le 9 octobre 2025.',
@@ -152,7 +152,7 @@ export const FRAMEWORK_SOURCES: Source[] = [
     publisher: 'Service-public.gouv.fr, actualité A18437',
     url: 'https://www.service-public.gouv.fr/particuliers/actualites/A18437',
     published: '2026-03-27',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'cadre',
   },
   {
@@ -163,7 +163,7 @@ export const FRAMEWORK_SOURCES: Source[] = [
       'Ministère de l’Éducation nationale, note de service du 26 mars 2026 (NOR MENE2607843N)',
     url: 'https://www.education.gouv.fr/sites/default/files/document/Bulletin%20officiel%20n%C2%B0%2013%20du%2027%20mars%202026-508043.pdf',
     published: '2026-03-27',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'cadre',
     note: {
       fr: 'Lu pour la préparation du diplôme national du brevet à partir de la session 2026. Les coefficients de chaque épreuve n’y ont pas été relevés.',
@@ -178,7 +178,7 @@ export const FRAMEWORK_SOURCES: Source[] = [
       'Ministère de l’Éducation nationale, circulaire du 24 août 2026 (NOR MENE2622686N)',
     url: 'https://www.education.gouv.fr/sites/default/files/document/bulletin-officiel-special-ndeg-2-du-25-aout-2026-519862.pdf',
     published: '2026-08-25',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'cadre',
     note: {
       fr: 'Lu pour le calendrier des examens de 2027 et pour l’épreuve écrite supplémentaire des candidats individuels au brevet.',
@@ -193,11 +193,11 @@ export const FRAMEWORK_SOURCES: Source[] = [
       'Ministère de l’Éducation nationale, dépliant pour les familles, année scolaire 2024-2025',
     url: 'https://www.education.gouv.fr/sites/default/files/document/Bien%20pr%C3%A9parer%20sa%20rentr%C3%A9e%20en%206e-401775.pdf',
     published: '2024-09',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'cadre',
     note: {
-      fr: 'Édition 2024-2025 : c’est la seule grille horaire officielle de 6e qui a pu être lue. L’édition 2026-2027 n’a pas été ouverte.',
-      es: 'Edición 2024-2025: es la única tabla oficial de horas de 6e que se pudo leer. La edición 2026-2027 no se abrió.',
+      fr: 'Édition 2024-2025 : c’est la seule grille horaire officielle de 6e qui a pu être lue. Lue aussi pour « Devoirs faits », le programme Phare de lutte contre le harcèlement et le 3018 (numéro unique, 7 jours sur 7, de 9 h à 23 h). L’édition 2026-2027 n’a pas été ouverte.',
+      es: 'Edición 2024-2025: es la única tabla oficial de horas de 6e que se pudo leer. Leída también para *Devoirs faits*, el programa Phare de lucha contra el acoso escolar y el 3018 (número único, los 7 días de la semana, de 9 h a 23 h). La edición 2026-2027 no se abrió.',
     },
   },
   {
@@ -207,7 +207,7 @@ export const FRAMEWORK_SOURCES: Source[] = [
     publisher: 'Ministère de l’Éducation nationale, dossier de presse',
     url: 'https://www.education.gouv.fr/sites/default/files/document/rentree-scolaire-2026-2027-l-ecole-au-coeur-519805.pdf',
     published: '2026-08-24',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'cadre',
     note: {
       fr: 'Lu pour le calendrier des nouveaux programmes à l’école primaire et pour le retour des évaluations nationales aux familles.',
@@ -222,7 +222,7 @@ export const FRAMEWORK_SOURCES: Source[] = [
       'Éduscol, fiche pour les directeurs d’école et les professeurs des écoles',
     url: 'https://eduscol.education.gouv.fr/sites/default/files/document/fichetechlsudirpe630051pdf-74706.pdf',
     published: '2016-09-26',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'cadre',
     note: {
       fr: 'Fiche de 2016. Les pages actuelles sur le livret scolaire n’ont pas pu être ouvertes : les deux échelles à quatre niveaux n’ont pas été revérifiées pour 2026-2027.',
@@ -236,7 +236,7 @@ export const FRAMEWORK_SOURCES: Source[] = [
     publisher: 'Éduscol, ministère de l’Éducation nationale (code 26CM2P)',
     url: 'https://eduscol.education.gouv.fr/sites/default/files/document/26cm2p-128953.pdf',
     published: '2026-02',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'cadre',
     note: {
       fr: 'Lu pour les dates, le déroulement et les compétences évaluées en septembre 2026. Les seuils et le nombre de questions n’ont pas été relevés.',
@@ -250,7 +250,7 @@ export const FRAMEWORK_SOURCES: Source[] = [
     publisher: 'DEPP, document de travail n° 2026-E23',
     url: 'https://www.education.gouv.fr/sites/default/files/document/-valuations-2026---rep-res-cm2-523248.pdf',
     published: '2026-11',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'donnees',
   },
   {
@@ -260,7 +260,7 @@ export const FRAMEWORK_SOURCES: Source[] = [
     publisher: 'Éduscol et DEPP, présentation',
     url: 'https://eduscol.education.gouv.fr/sites/default/files/document/2026presentationeva6-129052.pdf',
     published: '2026-08-21',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'cadre',
   },
   {
@@ -270,7 +270,7 @@ export const FRAMEWORK_SOURCES: Source[] = [
     publisher: 'DEPP, document de travail n° 2026-E24',
     url: 'https://www.education.gouv.fr/sites/default/files/document/-valuations-nationales-de-d-but-de-sixi-me-523281.pdf',
     published: '2026-11',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'donnees',
   },
   {
@@ -280,7 +280,7 @@ export const FRAMEWORK_SOURCES: Source[] = [
     publisher: 'Commission européenne, Eurydice',
     url: 'https://eurydice.eacea.ec.europa.eu/fr/eurypedia/france/enseignement-et-apprentissage-au-niveau-primaire',
     published: '2026-02-27',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'cadre',
     note: {
       fr: 'Page mise à jour le 27 février 2026. Elle attribue la grille horaire du CM1 et du CM2 à l’arrêté du 9 novembre 2015, qui n’a pas pu être ouvert. Ce n’est pas un site du gouvernement français.',
@@ -294,7 +294,7 @@ export const FRAMEWORK_SOURCES: Source[] = [
     publisher: 'Commission européenne, Eurydice',
     url: 'https://eurydice.eacea.ec.europa.eu/fr/eurypedia/france/organisation-de-lenseignement-primaire',
     published: '2023-12-14',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'cadre',
     note: {
       fr: 'Page mise à jour le 14 décembre 2023. Lue pour la durée de l’année, de la semaine et de la journée d’école.',
@@ -309,7 +309,7 @@ export const FRAMEWORK_SOURCES: Source[] = [
     publisher: 'CNED',
     url: 'https://www.cned.fr/eleve/l-ecole-primaire-le-college-et-le-lycee-au-cned-le-mode-d-emploi',
     published: '2026-09-07',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'cadre',
     note: {
       fr: 'Lu pour la différence entre la classe complète réglementée et la classe complète libre.',
@@ -324,11 +324,11 @@ export const FRAMEWORK_SOURCES: Source[] = [
     publisher: 'CNED',
     url: 'https://www.cned.fr/l-actualite-de-la-formation/ecole-primaire-college-et-lycee-a-l-international-au-cned-le-mode-d-emploi',
     published: '2026-11-04',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'cadre',
     note: {
-      fr: 'Lu pour les quatre formules ouvertes aux élèves qui vivent hors de France. Les tarifs n’y figurent pas.',
-      es: 'Leído para las cuatro fórmulas abiertas a los alumnos que viven fuera de Francia. No incluye las tarifas.',
+      fr: 'Lu pour les formules ouvertes aux élèves qui vivent hors de France : classe complète (réglementée ou libre), cours à la carte (réglementés ou libres) et scolarité complémentaire internationale. La page ne les compte pas. Les tarifs n’y figurent pas.',
+      es: 'Leído para las fórmulas abiertas a los alumnos que viven fuera de Francia: *classe complète* (reglamentada o libre), *cours à la carte* (reglamentados o libres) y *scolarité complémentaire internationale*. La página no las enumera con un número. No incluye las tarifas.',
     },
   },
   {
@@ -339,7 +339,7 @@ export const FRAMEWORK_SOURCES: Source[] = [
     publisher: 'CNED',
     url: 'https://www.cned.fr/l-actualite-de-la-formation/linscription-en-classe-complete-reglementee-a-linternational-les-nouveautes',
     published: '2026-06-01',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'cadre',
     note: {
       fr: 'Lu pour les conditions d’inscription depuis l’étranger et pour l’avis du conseiller culturel de l’ambassade.',
@@ -353,7 +353,7 @@ export const FRAMEWORK_SOURCES: Source[] = [
     publisher: 'CNED',
     url: 'https://www.cned.fr/inscription/4410WDIX',
     published: '2026',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'cadre',
     note: {
       fr: 'Page sans date (© 2026). Les tarifs ne s’affichent qu’après la création d’un compte et n’ont pas été lus. Le titre donné ici décrit la page.',
@@ -382,7 +382,7 @@ export const FRAMEWORK_SOURCES: Source[] = [
     publisher: 'Académie de Nancy-Metz',
     url: 'https://sites.ac-nancy-metz.fr/lio/lio-docs/saio/circulaires/affectation_2026/guide/c/c_passage_prive_public.pdf',
     published: '2026-03-27',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'cadre',
     note: {
       fr: 'Exemple d’une seule académie pour la rentrée 2026. Les dates et les matières de l’examen changent d’un département à l’autre.',
@@ -397,7 +397,7 @@ export const FRAMEWORK_SOURCES: Source[] = [
       'France Diplomatie, site du ministère français des Affaires étrangères',
     url: 'https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/relations-bilaterales',
     published: '2026-10-22',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'cadre',
     note: {
       fr: 'Page mise à jour le 22 octobre 2026. Lue pour l’établissement français homologué du pays. Son statut n’a pas été confirmé sur une page de l’AEFE.',
@@ -412,7 +412,7 @@ export const FRAMEWORK_SOURCES: Source[] = [
     publisher: 'Colypro, colegio profesional de docentes de Costa Rica',
     url: 'https://www.colypro.com/wp-content/uploads/2022/05/Inf.-Homeschool.pdf',
     published: '2019',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'cadre',
     note: {
       fr: 'Rapport de 2019 d’un ordre professionnel d’enseignants (pages 3 et 13 à 15). Il reproduit une lettre du service juridique du ministère de l’éducation du Costa Rica, datée du 14 mars 2019. Aucune page du ministère lui-même n’a pu être ouverte.',
@@ -426,7 +426,7 @@ export const FRAMEWORK_SOURCES: Source[] = [
     publisher: 'ECIJA Costa Rica, cabinet d’avocats',
     url: 'https://www.ecija.com/cr/en/not-all-private-schools-in-costa-rica-are-legally-recognized/',
     published: '2026-11-06',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'cadre',
     note: {
       fr: 'Article d’un cabinet d’avocats, pas un texte officiel.',
@@ -440,7 +440,7 @@ export const FRAMEWORK_SOURCES: Source[] = [
     publisher: 'HSLDA, organisation de défense de l’instruction à domicile',
     url: 'https://hslda.org/post/costa-rica',
     published: '2024-12-06',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'cadre',
     note: {
       fr: 'Page d’une organisation militante, pas une source officielle.',
@@ -454,7 +454,7 @@ export const FRAMEWORK_SOURCES: Source[] = [
     publisher: 'France Éducation international',
     url: 'https://france-education-international.fr/sites/default/files/medias/file/2026/05/Costa-Rica_2026-05.pdf',
     published: '2026-05-22',
-    accessed: '2026-12-12',
+    accessed: '2026-12-13',
     group: 'donnees',
     note: {
       fr: 'Fiche mise à jour le 22 mai 2026. Lue pour le centre d’examen DELF-DALF et le nombre d’inscriptions de 2025.',
