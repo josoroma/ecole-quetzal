@@ -757,8 +757,8 @@ export const SIXIEME_ANGLAIS_MY_TOWN: Lesson = {
             es: 'Mirar primero a la derecha',
           },
           body: {
-            fr: "En Grande-Bretagne, les voitures roulent **à gauche**. Avant de traverser, on regarde donc d'abord à droite. À Londres, beaucoup de passages piétons portent l'inscription *LOOK RIGHT* peinte sur le sol, pour les visiteurs habitués à l'autre sens.\n\nLa rue commerçante d'une ville britannique s'appelle souvent *the high street*. On y trouve la poste, la banque, les cafés et les magasins.",
-            es: 'En Gran Bretaña, los carros circulan **por la izquierda**. Antes de cruzar, entonces, se mira primero a la derecha. En Londres, muchos pasos peatonales tienen escrito *LOOK RIGHT* en el suelo, para los visitantes acostumbrados al otro sentido.\n\nLa calle comercial de una ciudad británica suele llamarse *the high street*. Allí están el correo, el banco, las cafeterías y las tiendas.',
+            fr: "En Grande-Bretagne, les voitures roulent **à gauche**. Avant de traverser, on regarde donc d'abord à droite. À Londres, beaucoup de passages piétons portent l'inscription *LOOK RIGHT* (ou *LOOK LEFT*) peinte sur le sol. Elle rappelle de quel côté arrivent les voitures, surtout aux visiteurs habitués à l'autre sens.\n\nLa rue commerçante d'une ville britannique s'appelle souvent *the high street*. On y trouve la poste, la banque, les cafés et les magasins.",
+            es: 'En Gran Bretaña, los carros circulan **por la izquierda**. Antes de cruzar, entonces, se mira primero a la derecha. En Londres, muchos pasos peatonales tienen escrito *LOOK RIGHT* (o *LOOK LEFT*) en el suelo. Recuerda de qué lado vienen los carros, sobre todo a los visitantes acostumbrados al otro sentido.\n\nLa calle comercial de una ciudad británica suele llamarse *the high street*. Allí están el correo, el banco, las cafeterías y las tiendas.',
           },
         },
         {

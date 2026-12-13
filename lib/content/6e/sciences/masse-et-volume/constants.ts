@@ -46,7 +46,7 @@ export const SIXIEME_SCIENCES_MASSE_ET_VOLUME: Lesson = {
           kind: 'text',
           body: {
             fr: "Remplis un sac de riz et un sac de pop-corn de la même taille. Ils prennent la même place dans le placard. Pourtant, le sac de riz est bien plus dur à soulever.\n\nLa place qu'un objet occupe s'appelle son **volume**. La quantité de matière qu'il contient s'appelle sa **masse**. Ce sont deux grandeurs différentes : chacune a son instrument et ses unités.",
-            es: 'Llena una bolsa de arroz y una bolsa de palomitas de maíz del mismo tamaño. Ocupan el mismo espacio en la alacena. Sin embargo, la bolsa de arroz cuesta mucho más levantarla.\n\nEl espacio que ocupa un objeto se llama su **volumen** (*volume*). La cantidad de materia que contiene se llama su **masa** (*masse*). Son dos magnitudes diferentes: cada una tiene su instrumento y sus unidades.',
+            es: 'Llena una bolsa de arroz y una bolsa de palomitas de maíz del mismo tamaño. Ocupan el mismo espacio en la alacena. Sin embargo, levantar la bolsa de arroz cuesta mucho más.\n\nEl espacio que ocupa un objeto se llama su **volumen** (*volume*). La cantidad de materia que contiene se llama su **masa** (*masse*). Son dos magnitudes diferentes: cada una tiene su instrumento y sus unidades.',
           },
         },
         {

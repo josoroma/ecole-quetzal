@@ -65,8 +65,8 @@ export const SIXIEME_SCIENCES_CELLULE_ET_CLASSIFICATION: Lesson = {
         {
           kind: 'text',
           body: {
-            fr: 'Les cellules des animaux, des plantes et des champignons ont ces trois parties. Celles des plantes ont en plus une paroi rigide autour de la membrane. Les bactéries sont des cellules sans noyau.',
-            es: 'Las células de los animales, de las plantas y de los hongos tienen esas tres partes. Las de las plantas tienen además una pared rígida alrededor de la membrana. Las bacterias son células sin núcleo.',
+            fr: 'Les cellules des animaux, des plantes et des champignons ont ces trois parties. Celles des plantes et des champignons ont en plus une paroi rigide autour de la membrane. Les bactéries sont des cellules sans noyau.',
+            es: 'Las células de los animales, de las plantas y de los hongos tienen esas tres partes. Las de las plantas y de los hongos tienen además una pared rígida alrededor de la membrana. Las bacterias son células sin núcleo.',
           },
         },
         {
@@ -122,8 +122,8 @@ export const SIXIEME_SCIENCES_CELLULE_ET_CLASSIFICATION: Lesson = {
           tone: 'culture',
           title: { fr: 'Un mot né en 1665', es: 'Una palabra nacida en 1665' },
           body: {
-            fr: "En 1665, l'Anglais Robert Hooke regarde une lamelle de liège au microscope. Il y voit de petites cases vides et les nomme « cellules ».\n\nLa plupart des cellules mesurent entre 0,01 mm et 0,1 mm. Il en faut de dix à cent, côte à côte, pour couvrir un millimètre.",
-            es: 'En 1665, el inglés Robert Hooke mira una lámina de corcho con el microscopio. Ve pequeñas celdas vacías y las llama «células».\n\nLa mayoría de las células miden entre 0,01 mm y 0,1 mm. Hacen falta de diez a cien, una al lado de otra, para cubrir un milímetro.',
+            fr: "En 1665, l'Anglais Robert Hooke regarde une lamelle de liège au microscope. Il y voit de petites cases vides et les nomme « cellules ».\n\nLa plupart des cellules d’animaux et de plantes mesurent entre 0,01 mm et 0,1 mm. Il en faut de dix à cent, côte à côte, pour couvrir un millimètre.",
+            es: 'En 1665, el inglés Robert Hooke mira una lámina de corcho con el microscopio. Ve pequeñas celdas vacías y las llama «células».\n\nLa mayoría de las células de animales y de plantas miden entre 0,01 mm y 0,1 mm. Hacen falta de diez a cien, una al lado de otra, para cubrir un milímetro.',
           },
         },
         {
@@ -356,22 +356,22 @@ export const SIXIEME_SCIENCES_CELLULE_ET_CLASSIFICATION: Lesson = {
             [
               { fr: 'Truite', es: 'Trucha' },
               { fr: 'oui', es: 'sí' },
-              'non',
-              'non',
-              'non',
+              { fr: 'non', es: 'no' },
+              { fr: 'non', es: 'no' },
+              { fr: 'non', es: 'no' },
             ],
             [
               { fr: 'Grenouille', es: 'Rana' },
               { fr: 'oui', es: 'sí' },
               { fr: 'oui', es: 'sí' },
-              'non',
-              'non',
+              { fr: 'non', es: 'no' },
+              { fr: 'non', es: 'no' },
             ],
             [
               { fr: 'Pigeon', es: 'Paloma' },
               { fr: 'oui', es: 'sí' },
               { fr: 'oui', es: 'sí' },
-              'non',
+              { fr: 'non', es: 'no' },
               { fr: 'oui', es: 'sí' },
             ],
             [
@@ -379,14 +379,14 @@ export const SIXIEME_SCIENCES_CELLULE_ET_CLASSIFICATION: Lesson = {
               { fr: 'oui', es: 'sí' },
               { fr: 'oui', es: 'sí' },
               { fr: 'oui', es: 'sí' },
-              'non',
+              { fr: 'non', es: 'no' },
             ],
             [
               { fr: 'Chauve-souris', es: 'Murciélago' },
               { fr: 'oui', es: 'sí' },
               { fr: 'oui', es: 'sí' },
               { fr: 'oui', es: 'sí' },
-              'non',
+              { fr: 'non', es: 'no' },
             ],
           ],
         },
@@ -1031,8 +1031,16 @@ export const SIXIEME_SCIENCES_CELLULE_ET_CLASSIFICATION: Lesson = {
             { fr: 'oui', es: 'sí' },
             { fr: 'oui', es: 'sí' },
           ],
-          [{ fr: 'Araignée', es: 'Araña' }, { fr: 'oui', es: 'sí' }, 'non'],
-          [{ fr: 'Escargot', es: 'Caracol' }, 'non', 'non'],
+          [
+            { fr: 'Araignée', es: 'Araña' },
+            { fr: 'oui', es: 'sí' },
+            { fr: 'non', es: 'no' },
+          ],
+          [
+            { fr: 'Escargot', es: 'Caracol' },
+            { fr: 'non', es: 'no' },
+            { fr: 'non', es: 'no' },
+          ],
         ],
       },
       options: [
@@ -1191,8 +1199,8 @@ export const SIXIEME_SCIENCES_CELLULE_ET_CLASSIFICATION: Lesson = {
       ],
       answers: ['a', 'b', 'c'],
       explanation: {
-        fr: 'Une cellule animale a une membrane, un cytoplasme et un noyau. La paroi rigide existe chez les plantes. Les vertèbres sont des os, faits eux-mêmes de cellules.',
-        es: 'Una célula animal tiene una membrana, un citoplasma y un núcleo. La pared rígida existe en las plantas. Las vértebras son huesos, hechos a su vez de células.',
+        fr: 'Une cellule animale a une membrane, un cytoplasme et un noyau. La paroi rigide existe chez les plantes et les champignons. Les vertèbres sont des os, faits eux-mêmes de cellules.',
+        es: 'Una célula animal tiene una membrana, un citoplasma y un núcleo. La pared rígida existe en las plantas y en los hongos. Las vértebras son huesos, hechos a su vez de células.',
       },
     },
     {

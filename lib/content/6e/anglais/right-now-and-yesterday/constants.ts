@@ -520,7 +520,7 @@ export const SIXIEME_ANGLAIS_RIGHT_NOW_AND_YESTERDAY: Lesson = {
             es: '«Hace dos días» se dice two days ago',
           },
           body: {
-            fr: "Ici, « il y a » ne se traduit pas par *there is*. Pour dire depuis combien de temps une chose est passée, l'anglais met la durée d'abord et **ago** à la fin : *two days ago*, *a week ago*.\n\n« Hier soir » se dit *last night*, et non *yesterday night*.",
+            fr: "Ici, « il y a » ne se traduit pas par *there is*. Pour dire il y a combien de temps une chose s'est passée, l'anglais met la durée d'abord et **ago** à la fin : *two days ago*, *a week ago*.\n\n« Hier soir » se dit *last night*, et non *yesterday night*.",
             es: 'Aquí no aparece ningún verbo «hacer». El inglés pone primero el tiempo y **ago** al final: *two days ago*, *a week ago*.\n\nEl español tiene varias formas para el pasado de «ser» y «estar»: era, fue, estaba, estuvo. El inglés tiene una sola por persona: *It was cold* (hacía frío), *I was tired* (estaba cansada), *It was great* (fue genial).',
           },
         },
@@ -615,8 +615,8 @@ export const SIXIEME_ANGLAIS_RIGHT_NOW_AND_YESTERDAY: Lesson = {
             ],
             [
               {
-                fr: "n'a qu'une syllabe et finit par une seule voyelle + une consonne",
-                es: 'tiene una sola sílaba y termina en una sola vocal + consonante',
+                fr: "n'a qu'une syllabe et finit par une seule voyelle + une consonne (sauf w, x, y)",
+                es: 'tiene una sola sílaba y termina en una sola vocal + consonante (salvo w, x, y)',
               },
               { fr: 'on double la consonne', es: 'se duplica la consonante' },
               'stop → stopped, plan → planned',
@@ -661,7 +661,7 @@ export const SIXIEME_ANGLAIS_RIGHT_NOW_AND_YESTERDAY: Lesson = {
           },
           body: {
             fr: "En français, on raconte hier au passé composé : « J'ai regardé un film ». Ne le copie pas mot à mot. Avec *yesterday*, *last night* ou *ago*, l'anglais emploie le **prétérit** : *I watched a film yesterday*. La phrase *I have watched a film yesterday* est fausse.\n\nAutre piège : le *e* de *-ed* ne s'entend qu'après t ou d. *Watched* se dit en une seule syllabe.",
-            es: 'En español cada letra se pronuncia, por eso es tentador decir «uátch-ed» o «pléi-ed». En inglés, la *e* de *-ed* solo suena después de t o d: *wanted*. En los demás verbos, *-ed* se oye como una t o una d pegada al verbo: *watched* y *played* tienen una sola sílaba.\n\nTampoco olvides la terminación. «Ayer visité a mi abuela» es *Yesterday I visited my grandmother*, no *Yesterday I visit my grandmother*.',
+            es: 'En español casi todas las letras se pronuncian, por eso es tentador decir «uátch-ed» o «pléi-ed». En inglés, la *e* de *-ed* solo suena después de t o d: *wanted*. En los demás verbos, *-ed* se oye como una t o una d pegada al verbo: *watched* y *played* tienen una sola sílaba.\n\nTampoco olvides la terminación. «Ayer visité a mi abuela» es *Yesterday I visited my grandmother*, no *Yesterday I visit my grandmother*.',
           },
         },
         {

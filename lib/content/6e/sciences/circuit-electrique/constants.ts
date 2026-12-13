@@ -140,8 +140,8 @@ export const SIXIEME_SCIENCES_CIRCUIT_ELECTRIQUE: Lesson = {
         {
           kind: 'text',
           body: {
-            fr: 'Dessiner une pile et une ampoule avec tous leurs détails prend du temps, et chacun le fait à sa façon. Les électriciens du monde entier utilisent donc les mêmes dessins simplifiés : les **symboles normalisés**. Un **schéma** se lit de la même manière à Dakar, à Hanoï ou à San José.',
-            es: 'Dibujar una pila y una bombilla con todos sus detalles toma tiempo, y cada quien lo hace a su manera. Por eso los electricistas de todo el mundo usan los mismos dibujos simplificados: los **símbolos normalizados** (*symboles normalisés*). Un **esquema** (*schéma*) se lee de la misma manera en Dakar, en Hanói o en San José.',
+            fr: 'Dessiner une pile et une ampoule avec tous leurs détails prend du temps, et chacun le fait à sa façon. Les électriciens utilisent donc des dessins simplifiés, fixés par une norme internationale : les **symboles normalisés**. Un **schéma** se lit ainsi de la même manière à Dakar, à Hanoï ou à San José, comme dans la plupart des pays.',
+            es: 'Dibujar una pila y una bombilla con todos sus detalles toma tiempo, y cada quien lo hace a su manera. Por eso los electricistas usan dibujos simplificados, fijados por una norma internacional: los **símbolos normalizados** (*symboles normalisés*). Así, un **esquema** (*schéma*) se lee de la misma manera en Dakar, en Hanói o en San José, como en la mayoría de los países.',
           },
         },
         {
@@ -629,8 +629,8 @@ export const SIXIEME_SCIENCES_CIRCUIT_ELECTRIQUE: Lesson = {
         {
           kind: 'text',
           body: {
-            fr: "Une pile plate porte l'indication 4,5 V. Une prise de courant fournit 230 V en France et dans beaucoup de pays, environ 120 V dans d'autres, comme le Costa Rica ou le Canada.\n\nCe nombre se lit en **volts** (V). Plus il est grand, plus le générateur peut faire passer un courant fort, y compris à travers ton corps. Le nombre de volts d'une prise est 25 à 50 fois plus grand que celui d'une pile plate.",
-            es: 'Una pila plana lleva la indicación 4,5 V. Un tomacorriente entrega 230 V en Francia y en muchos países, unos 120 V en otros, como Costa Rica o Canadá.\n\nEse número se lee en **voltios** (V). Cuanto más grande es, más fuerte es la corriente que el generador puede hacer pasar, incluso a través de tu cuerpo. El número de voltios de un tomacorriente es de 25 a 50 veces mayor que el de una pila plana.',
+            fr: "Une pile plate porte l'indication 4,5 V. Une prise de courant fournit 230 V en France et dans beaucoup de pays, environ 120 V dans d'autres, comme le Costa Rica ou le Canada.\n\nCe nombre se lit en **volts** (V). Plus il est grand, plus le générateur peut faire passer un courant fort, y compris à travers ton corps. Le nombre de volts d'une prise est environ 25 à 50 fois plus grand que celui d'une pile plate.",
+            es: 'Una pila plana lleva la indicación 4,5 V. Un tomacorriente entrega 230 V en Francia y en muchos países, unos 120 V en otros, como Costa Rica o Canadá.\n\nEse número se lee en **voltios** (V). Cuanto más grande es, más fuerte es la corriente que el generador puede hacer pasar, incluso a través de tu cuerpo. El número de voltios de un tomacorriente es unas 25 a 50 veces mayor que el de una pila plana.',
           },
         },
         {
@@ -762,8 +762,8 @@ export const SIXIEME_SCIENCES_CIRCUIT_ELECTRIQUE: Lesson = {
     {
       term: { fr: 'schéma', es: 'schéma (esquema)' },
       definition: {
-        fr: "Dessin simplifié d'un circuit, fait avec des symboles que tout le monde connaît.",
-        es: 'Dibujo simplificado de un circuito, hecho con símbolos que todo el mundo conoce.',
+        fr: "Dessin simplifié d'un circuit, fait avec des symboles normalisés : les mêmes dans la plupart des pays.",
+        es: 'Dibujo simplificado de un circuito, hecho con símbolos normalizados: los mismos en la mayoría de los países.',
       },
     },
     {
@@ -892,8 +892,8 @@ export const SIXIEME_SCIENCES_CIRCUIT_ELECTRIQUE: Lesson = {
         es: 'La letra M es la primera de la palabra «motor».',
       },
       explanation: {
-        fr: 'Ces symboles sont les mêmes dans tous les pays. Sur la pile, le trait long est la borne +. Un interrupteur ouvert montre un trait levé : la boucle est coupée.',
-        es: 'Estos símbolos son los mismos en todos los países. En la pila, el trazo largo es el borne +. Un interruptor abierto muestra un trazo levantado: el lazo está cortado.',
+        fr: 'Ces symboles sont les mêmes dans la plupart des pays. Sur la pile, le trait long est la borne +. Un interrupteur ouvert montre un trait levé : la boucle est coupée.',
+        es: 'Estos símbolos son los mismos en la mayoría de los países. En la pila, el trazo largo es el borne +. Un interruptor abierto muestra un trazo levantado: el lazo está cortado.',
       },
     },
     {

@@ -266,8 +266,8 @@ export const SIXIEME_SCIENCES_MOUVEMENTS_DE_LA_TERRE: Lesson = {
           tone: 'attention',
           title: { fr: 'Le piège de la montre', es: 'La trampa del reloj' },
           body: {
-            fr: 'L’ombre la plus courte n’arrive pas toujours à 12 h à la montre. En France comme au Costa Rica, les montres donnent la même heure dans tout le pays, alors que le Soleil passe plus tôt à l’est qu’à l’ouest.\n\nAu Costa Rica, le midi solaire arrive un peu avant midi, vers 11 h 30. À Paris, il arrive vers 12 h 30 ou 13 h en hiver. En été, la France avance les montres d’une heure : il arrive alors entre 13 h 30 et 14 h.',
-            es: 'La sombra más corta no siempre llega a las 12 h en el reloj. En Francia y en Costa Rica, los relojes marcan la misma hora en todo el país, pero el Sol pasa antes por el este que por el oeste.\n\nEn Costa Rica, el mediodía solar llega un poco antes de las 12, hacia las 11:30. En París llega hacia las 12:30 o las 13 h en invierno. En verano, Francia adelanta los relojes una hora: llega entonces entre las 13:30 y las 14 h.',
+            fr: 'L’ombre la plus courte n’arrive pas toujours à 12 h à la montre. En France métropolitaine comme au Costa Rica, les montres donnent la même heure dans tout le pays, alors que le Soleil passe plus tôt à l’est qu’à l’ouest.\n\nAu Costa Rica, le midi solaire arrive un peu avant midi, vers 11 h 30. À Paris, il arrive vers 12 h 30 ou 13 h en hiver. En été, la France avance les montres d’une heure : il arrive alors entre 13 h 30 et 14 h.',
+            es: 'La sombra más corta no siempre llega a las 12 h en el reloj. En Francia metropolitana y en Costa Rica, los relojes marcan la misma hora en todo el país, pero el Sol pasa antes por el este que por el oeste.\n\nEn Costa Rica, el mediodía solar llega un poco antes de las 12, hacia las 11:30. En París llega hacia las 12:30 o las 13 h en invierno. En verano, Francia adelanta los relojes una hora: llega entonces entre las 13:30 y las 14 h.',
           },
         },
       ],
@@ -405,8 +405,8 @@ export const SIXIEME_SCIENCES_MOUVEMENTS_DE_LA_TERRE: Lesson = {
             ],
           },
           caption: {
-            fr: 'Vers le 21 de chaque mois, au midi solaire. Valeurs arrondies, calculées pour un bâton droit sur un sol plat. En décembre, l’ombre est plus de six fois plus longue qu’en juin.',
-            es: 'Hacia el día 21 de cada mes, al mediodía solar. Valores redondeados, calculados para un palo derecho en un suelo plano. En diciembre, la sombra es más de seis veces más larga que en junio.',
+            fr: 'Au midi solaire, au début de chaque saison : vers le 20 mars, le 21 juin, le 22 septembre et le 21 décembre. Valeurs arrondies, calculées pour un bâton droit sur un sol plat. En décembre, l’ombre est plus de six fois plus longue qu’en juin.',
+            es: 'Al mediodía solar, al inicio de cada estación: hacia el 20 de marzo, el 21 de junio, el 22 de septiembre y el 21 de diciembre. Valores redondeados, calculados para un palo derecho en un suelo plano. En diciembre, la sombra es más de seis veces más larga que en junio.',
           },
         },
         {
