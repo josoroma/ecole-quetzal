@@ -75,4 +75,80 @@ export const MATHS_NUMBER_GALLERY: LabGalleryItem[] = [
     subject: 'mathematiques',
     levels: ['cm2'],
   },
+  {
+    spec: {
+      id: 'number-line',
+      min: 0,
+      max: 2,
+      step: 0.1,
+      labelEvery: 10,
+      targets: [0.5, 1.3, 0.9, 1.8],
+    },
+    title: {
+      fr: 'Place les décimaux sur la droite',
+      es: 'Coloca los decimales en la recta',
+    },
+    summary: {
+      fr: 'Compte les graduations et pose le repère sur le nombre demandé.',
+      es: 'Cuenta las marcas y pon la marca en el número pedido.',
+    },
+    subject: 'mathematiques',
+    levels: ['cm2'],
+  },
+  {
+    spec: {
+      id: 'number-line',
+      min: 0,
+      max: 3,
+      step: 0.25,
+      labelEvery: 4,
+      targets: [0.75, 1.5, 2.25, 1.25, 2.75],
+    },
+    title: {
+      fr: 'Les quarts sur la droite graduée',
+      es: 'Los cuartos en la recta numérica',
+    },
+    summary: {
+      fr: 'Chaque graduation vaut un quart : place les fractions et leurs écritures décimales.',
+      es: 'Cada marca vale un cuarto: coloca las fracciones y sus escrituras decimales.',
+    },
+    subject: 'mathematiques',
+    levels: ['6e'],
+  },
+  {
+    spec: { id: 'number-line', min: 0, max: 1, step: 0.1 },
+    title: { fr: 'Zoome entre deux nombres', es: 'Haz zoom entre dos números' },
+    summary: {
+      fr: 'Coupe un intervalle en dix, encore et encore : il y a toujours un nombre entre deux nombres.',
+      es: 'Corta un intervalo en diez, una y otra vez: siempre hay un número entre dos números.',
+    },
+    subject: 'mathematiques',
+    levels: ['cm2', '6e'],
+  },
+  {
+    spec: { id: 'decimal-grid', mode: 'decimal' },
+    title: {
+      fr: 'Le carré des centièmes',
+      es: 'El cuadrado de los centésimos',
+    },
+    summary: {
+      fr: 'Colorie des cases et lis la fraction, les dixièmes, les centièmes et le nombre décimal.',
+      es: 'Colorea casillas y lee la fracción, los décimos, los centésimos y el número decimal.',
+    },
+    subject: 'mathematiques',
+    levels: ['cm2', '6e'],
+  },
+  {
+    spec: { id: 'decimal-grid', mode: 'pourcentage' },
+    title: {
+      fr: 'Les pourcentages en cases',
+      es: 'Los porcentajes en casillas',
+    },
+    summary: {
+      fr: 'Un pourcentage, c’est un nombre de cases sur 100 : colorie et lis-le de trois façons.',
+      es: 'Un porcentaje es un número de casillas de 100: colorea y léelo de tres maneras.',
+    },
+    subject: 'mathematiques',
+    levels: ['6e'],
+  },
 ]
