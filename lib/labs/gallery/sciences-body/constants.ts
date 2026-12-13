@@ -1,4 +1,4 @@
 import type { LabGalleryItem } from '@/lib/labs/types'
 
 /** The labs of this group as they appear on the laboratory page. A lab listed here counts as built. */
-export const SCIENCES_SPACE_GALLERY: LabGalleryItem[] = []
+export const SCIENCES_BODY_GALLERY: LabGalleryItem[] = []
