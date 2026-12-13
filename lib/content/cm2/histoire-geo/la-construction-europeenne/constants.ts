@@ -310,8 +310,11 @@ export const CM2_HISTOIRE_GEO_LA_CONSTRUCTION_EUROPEENNE: Lesson = {
           ],
           rows: [
             [
-              '1957',
-              { fr: 'Les six fondateurs', es: 'Los seis fundadores' },
+              '1958',
+              {
+                fr: 'Les six fondateurs : la CEE naît (traités signés en 1957)',
+                es: 'Los seis fundadores: nace la CEE (tratados firmados en 1957)',
+              },
               '6',
             ],
             [

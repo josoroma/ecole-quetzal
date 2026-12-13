@@ -9,6 +9,8 @@ export type EuropeCountry = {
   code: string
   name: L10n
   capital: L10n
+  /** The name and capital the country had before `until`, when they changed. */
+  before?: { until: number; name: L10n; capital: L10n }
   /** Year of entry into the Union. */
   entry: number
   /** Year the country left, when it did. */

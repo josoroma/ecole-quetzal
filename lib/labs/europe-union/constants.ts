@@ -9,14 +9,14 @@ export const MIN_YEAR = 1957
 export const MAX_YEAR = 2026
 /** Years that changed the Union: one button each, because the slider has seventy steps. */
 export const KEY_YEARS = [
-  1957, 1973, 1981, 1986, 1995, 2004, 2007, 2013, 2020, 2026,
+  1958, 1973, 1981, 1986, 1990, 1995, 2004, 2007, 2013, 2020, 2026,
 ]
 export const TILE_SIZE = 40
 export const TILE_PITCH = 44
 export const TILE_ORIGIN = 4
 export const EUROPE_VIEWBOX = '0 0 360 360'
 
-/** The 27 members as of 2026, then the United Kingdom, a member from 1973 to 2020. Tiles sit roughly where the countries are. */
+/** The 27 members as of 2026, then the United Kingdom, a member from 1973 to 2020. A year of entry is the year the treaty took effect: the founders signed in 1957 and are members from 1 January 1958. Tiles sit roughly where the countries are. */
 export const COUNTRIES: EuropeCountry[] = [
   {
     id: 'se',
@@ -84,7 +84,7 @@ export const COUNTRIES: EuropeCountry[] = [
     code: 'NL',
     name: { fr: 'Pays-Bas', es: 'Países Bajos' },
     capital: { fr: 'Amsterdam', es: 'Ámsterdam' },
-    entry: 1957,
+    entry: 1958,
     euro: 1999,
     col: 2,
     row: 2,
@@ -94,7 +94,12 @@ export const COUNTRIES: EuropeCountry[] = [
     code: 'DE',
     name: { fr: 'Allemagne', es: 'Alemania' },
     capital: { fr: 'Berlin', es: 'Berlín' },
-    entry: 1957,
+    before: {
+      until: 1990,
+      name: { fr: 'Allemagne de l’Ouest', es: 'Alemania Occidental' },
+      capital: { fr: 'Bonn', es: 'Bonn' },
+    },
+    entry: 1958,
     euro: 1999,
     col: 3,
     row: 2,
@@ -124,7 +129,7 @@ export const COUNTRIES: EuropeCountry[] = [
     code: 'BE',
     name: { fr: 'Belgique', es: 'Bélgica' },
     capital: { fr: 'Bruxelles', es: 'Bruselas' },
-    entry: 1957,
+    entry: 1958,
     euro: 1999,
     col: 2,
     row: 3,
@@ -134,7 +139,7 @@ export const COUNTRIES: EuropeCountry[] = [
     code: 'LU',
     name: { fr: 'Luxembourg', es: 'Luxemburgo' },
     capital: { fr: 'Luxembourg', es: 'Luxemburgo' },
-    entry: 1957,
+    entry: 1958,
     euro: 1999,
     col: 3,
     row: 3,
@@ -164,7 +169,7 @@ export const COUNTRIES: EuropeCountry[] = [
     code: 'FR',
     name: { fr: 'France', es: 'Francia' },
     capital: { fr: 'Paris', es: 'París' },
-    entry: 1957,
+    entry: 1958,
     euro: 1999,
     col: 2,
     row: 4,
@@ -214,7 +219,7 @@ export const COUNTRIES: EuropeCountry[] = [
     code: 'IT',
     name: { fr: 'Italie', es: 'Italia' },
     capital: { fr: 'Rome', es: 'Roma' },
-    entry: 1957,
+    entry: 1958,
     euro: 1999,
     col: 3,
     row: 5,
@@ -306,8 +311,15 @@ export const EVENTS: { year: number; text: L10n }[] = [
   {
     year: 1957,
     text: {
-      fr: 'En 1957, six pays signent le traité de Rome : la Belgique, la France, l’Allemagne de l’Ouest, l’Italie, le Luxembourg et les Pays-Bas.',
-      es: 'En 1957, seis países firman el Tratado de Roma: Bélgica, Francia, Alemania Occidental, Italia, Luxemburgo y los Países Bajos.',
+      fr: 'En 1957, six pays signent les traités de Rome : la Belgique, la France, l’Allemagne de l’Ouest, l’Italie, le Luxembourg et les Pays-Bas. Les traités entrent en vigueur le 1er janvier 1958.',
+      es: 'En 1957, seis países firman los tratados de Roma: Bélgica, Francia, Alemania Occidental, Italia, Luxemburgo y los Países Bajos. Los tratados entran en vigor el 1 de enero de 1958.',
+    },
+  },
+  {
+    year: 1958,
+    text: {
+      fr: 'Le 1er janvier 1958, la CEE naît avec les six pays fondateurs. Elle prendra le nom d’Union européenne en 1992, avec le traité de Maastricht.',
+      es: 'El 1 de enero de 1958 nace la CEE con los seis países fundadores. Tomará el nombre de Unión Europea en 1992, con el tratado de Maastricht.',
     },
   },
   {
@@ -329,6 +341,13 @@ export const EVENTS: { year: number; text: L10n }[] = [
     text: {
       fr: 'En 1986, l’Espagne et le Portugal arrivent : ils sont douze.',
       es: 'En 1986, llegan España y Portugal: son doce.',
+    },
+  },
+  {
+    year: 1990,
+    text: {
+      fr: 'En 1990, l’Allemagne se réunifie. L’ancienne Allemagne de l’Est entre avec elle dans la Communauté européenne, et Berlin devient la capitale de l’Allemagne réunifiée. Avant, la capitale de l’Allemagne de l’Ouest était Bonn.',
+      es: 'En 1990, Alemania se reunifica. La antigua Alemania Oriental entra con ella en la Comunidad Europea, y Berlín pasa a ser la capital de la Alemania reunificada. Antes, la capital de Alemania Occidental era Bonn.',
     },
   },
   {
@@ -406,8 +425,8 @@ export const EUROPE_MISSIONS: EuropeMission[] = [
     kind: 'find',
     id: 'de',
     clue: {
-      fr: 'l’Allemagne, l’un des six pays fondateurs.',
-      es: 'Alemania, uno de los seis países fundadores.',
+      fr: 'l’Allemagne, l’un des six pays fondateurs. Jusqu’en 1990, on dit l’Allemagne de l’Ouest.',
+      es: 'Alemania, uno de los seis países fundadores. Hasta 1990 se llama Alemania Occidental.',
     },
   },
   { kind: 'count', target: 9 },
@@ -479,12 +498,12 @@ export const EUROPE_TEXT = {
     es: 'Sí: en {year}, la Unión tiene {count} miembros.',
   },
   findWrong: {
-    fr: 'Tu as touché {name} : capitale {capital}, entrée en {entry}. Relis l’indice et essaie un autre pays.',
-    es: 'Tocaste {name}: capital {capital}, entró en {entry}. Vuelve a leer la pista y prueba otro país.',
+    fr: 'Case touchée : {name}, capitale {capital}, entrée en {entry}. Relis l’indice et essaie un autre pays.',
+    es: 'Casilla tocada: {name}, capital {capital}, entrada en {entry}. Vuelve a leer la pista y prueba otro país.',
   },
   findDone: {
-    fr: 'Oui, c’est {name}. Sa capitale est {capital}.',
-    es: 'Sí, es {name}. Su capital es {capital}.',
+    fr: 'Oui, bonne case : {name}. En {year}, sa capitale est {capital}.',
+    es: 'Sí, casilla correcta: {name}. En {year}, su capital es {capital}.',
   },
   next: { fr: 'Suivant', es: 'Siguiente' },
   skip: { fr: 'Passer', es: 'Saltar' },

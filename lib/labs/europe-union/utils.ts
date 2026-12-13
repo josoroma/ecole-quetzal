@@ -86,6 +86,12 @@ export const latestEvent = <Item extends { year: number }>(
     undefined,
   )
 
+/** The country's name and capital in `year`: West Germany and Bonn before 1990. */
+export const namesIn = (country: EuropeCountry, year: number) =>
+  country.before && year < country.before.until
+    ? { name: country.before.name, capital: country.before.capital }
+    : { name: country.name, capital: country.capital }
+
 export const missionOf = (index: number): EuropeMission =>
   EUROPE_MISSIONS[index % EUROPE_MISSIONS.length]
 
@@ -127,7 +133,10 @@ export const buildEurope = (
   const text = (key: keyof typeof EUROPE_TEXT) => tx(EUROPE_TEXT[key], locale)
   const mission = missionOf(state.mission)
   const picked = COUNTRIES.find((country) => country.id === state.selected)
-  const nameOf = (country: EuropeCountry) => tx(country.name, locale)
+  const nameOf = (country: EuropeCountry) =>
+    tx(namesIn(country, state.year).name, locale)
+  const capitalOf = (country: EuropeCountry) =>
+    tx(namesIn(country, state.year).capital, locale)
   const members = memberCount(state.year)
   const setYear = (year: number) =>
     update((current) => ({ ...current, year: clampYear(year), moved: true }))
@@ -189,8 +198,9 @@ export const buildEurope = (
     const isDone = state.selected === mission.id
     const names = (country: EuropeCountry | undefined) => ({
       name: country ? nameOf(country) : '',
-      capital: country ? tx(country.capital, locale) : '',
+      capital: country ? capitalOf(country) : '',
       entry: country?.entry ?? '',
+      year: state.year,
     })
     return {
       ...base,
@@ -240,7 +250,7 @@ export const buildEurope = (
       ? {
           title: `${nameOf(picked)} (${picked.code})`,
           facts: [
-            { label: text('capital'), value: tx(picked.capital, locale) },
+            { label: text('capital'), value: capitalOf(picked) },
             {
               label: text('entry'),
               value:

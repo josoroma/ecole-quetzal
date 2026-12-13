@@ -17,6 +17,7 @@ import {
   isFormer,
   isMember,
   latestEvent,
+  namesIn,
   memberCount,
   tilePosition,
   tileStatus,
@@ -47,7 +48,8 @@ describe('Europe data', () => {
 
   it('counts the members the way the history goes', () => {
     const counts: Record<number, number> = {
-      1957: 6,
+      1957: 0,
+      1958: 6,
       1973: 9,
       1981: 10,
       1986: 12,
@@ -111,7 +113,8 @@ describe('Europe data', () => {
 describe('Europe lab rules', () => {
   it('colours a tile by its status', () => {
     expect(tileStatus(find('fr'), 1950, 'membres')).toBe('future')
-    expect(tileStatus(find('fr'), 1957, 'membres')).toBe('member')
+    expect(tileStatus(find('fr'), 1957, 'membres')).toBe('future')
+    expect(tileStatus(find('fr'), 1958, 'membres')).toBe('member')
     expect(tileStatus(find('fr'), 2000, 'euro')).toBe('euro')
     expect(tileStatus(find('pl'), 2010, 'euro')).toBe('other')
     expect(tileStatus(find('gb'), 2019, 'membres')).toBe('member')
@@ -139,6 +142,17 @@ describe('Europe lab rules', () => {
     ])
     const uk = build({ ...initialEurope(), selected: 'gb', year: 2026 }).model
     expect(uk.panel?.facts[3].value).toContain('1973–2020')
+  })
+
+  it('names West Germany and Bonn before 1990, Germany and Berlin after', () => {
+    const before = build({ ...initialEurope(), selected: 'de', year: 1975 })
+    expect(before.model.panel?.title).toContain('Allemagne de l’Ouest')
+    expect(before.model.panel?.facts[0].value).toBe('Bonn')
+    expect(before.model.mission.doneText).toContain('Bonn')
+    const after = build({ ...initialEurope(), selected: 'de', year: 1990 })
+    expect(after.model.panel?.title).toBe('Allemagne (DE)')
+    expect(after.model.panel?.facts[0].value).toBe('Berlin')
+    expect(namesIn(find('fr'), 1960).capital).toEqual(find('fr').capital)
   })
 
   it('completes a find challenge only on the right tile and says what is touched otherwise', () => {
