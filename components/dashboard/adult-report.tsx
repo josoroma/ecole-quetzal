@@ -114,7 +114,7 @@ export const AdultReport = ({ report, locale, onPrint }: AdultReportProps) => (
     <p className='mt-3 text-sm font-medium'>
       {tx(DASHBOARD_TEXT.adultSources, locale)}
     </p>
-    <ul className='text-sm text-muted-foreground'>
+    <ul className='text-sm wrap-anywhere text-muted-foreground'>
       {report.sources.map((source) => (
         <li key={source.url}>
           {source.label} ({source.url})

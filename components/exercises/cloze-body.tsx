@@ -14,7 +14,7 @@ export const ClozeBody = ({ view }: ClozeBodyProps) => (
           disabled={segment.gap.isDisabled}
           onChange={segment.gap.onChange}
           className={cn(
-            'mx-1 h-10 rounded-xl px-2 align-middle text-[1.02rem] ring-1 outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-100',
+            'mx-1 h-10 max-w-[calc(100%-0.5rem)] rounded-xl px-2 align-middle text-[1.02rem] ring-1 outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-100',
             ITEM_STYLES[segment.gap.state],
           )}
         >
