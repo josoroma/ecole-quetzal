@@ -53,7 +53,7 @@ export const DICTATION_POINTS: Record<DictationPoint, L10n> = {
   },
   present: { fr: 'Présent', es: 'Presente' },
   imparfait: { fr: 'Imparfait', es: 'Imperfecto' },
-  'passe-simple': { fr: 'Passé simple', es: 'Pretérito simple' },
+  'passe-simple': { fr: 'Passé simple', es: 'Pretérito perfecto simple' },
   'participes-passes': { fr: 'Participes passés', es: 'Participios pasados' },
   'infinitif-participe': {
     fr: 'Infinitif en -er ou participe en -é',

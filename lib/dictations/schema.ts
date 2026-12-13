@@ -64,6 +64,13 @@ export const DictationSchema = z.strictObject({
   rule: DictationRuleSchema,
   /** The text cut into the short groups of words a teacher would dictate. */
   groups: z.array(z.string().min(1)).min(6).max(40),
+  /**
+   * Other correct spellings of a word of the text (1990 spelling, two
+   * dictionary forms): the key is the word as the text writes it.
+   */
+  variants: z
+    .record(z.string().min(1), z.array(z.string().min(1)).min(1).max(4))
+    .optional(),
 })
 
 export type Dictation = z.infer<typeof DictationSchema>

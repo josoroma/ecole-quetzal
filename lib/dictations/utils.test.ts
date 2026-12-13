@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest'
 import { DICTATIONS, SPOKEN_MARKS } from '@/lib/dictations/constants'
 import { DictationSchema } from '@/lib/dictations/schema'
 import {
+  acceptVariants,
   alignDictation,
   alignTokens,
   buildDictationLevels,
@@ -24,6 +25,22 @@ import { EMPTY_PROGRESS } from '@/lib/progress/constants'
 
 const align = (model: string, written: string) =>
   alignTokens(tokenize(model), tokenize(written))
+
+describe('acceptVariants', () => {
+  it('counts another correct spelling as the word of the text', () => {
+    const variants = { sandwichs: ['sandwiches'] }
+    expect(acceptVariants(['les', 'sandwiches', '.'], variants)).toEqual([
+      'les',
+      'sandwichs',
+      '.',
+    ])
+    const ops = alignDictation(['les sandwichs.'], 'les sandwiches.', variants)
+    expect(gradeOps(ops).mark).toBe(20)
+    expect(
+      gradeOps(alignDictation(['les sandwichs.'], 'les sandwiches.')).mark,
+    ).toBeLessThan(20)
+  })
+})
 
 describe('tokenize', () => {
   it('keeps apostrophes and hyphens inside a word and splits marks', () => {
@@ -188,6 +205,15 @@ describe('the dictations', () => {
       }
       const ops = alignDictation(item.groups, item.groups.join(' '))
       expect(gradeOps(ops).mark).toBe(20)
+      for (const [word, others] of Object.entries(item.variants ?? {})) {
+        expect(tokens, `${item.slug}: variant of ${word}`).toContain(word)
+        const swapped = others.reduce(
+          (text, other) => text.replace(word, other),
+          item.groups.join(' '),
+        )
+        const full = alignDictation(item.groups, swapped, item.variants)
+        expect(gradeOps(full).mark, `${item.slug}: ${others}`).toBe(20)
+      }
     }
   })
 

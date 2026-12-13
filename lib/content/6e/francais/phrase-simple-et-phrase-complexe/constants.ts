@@ -421,12 +421,12 @@ export const SIXIEME_FRANCAIS_PHRASE_SIMPLE_ET_PHRASE_COMPLEXE: Lesson = {
               {
                 tokens: [
                   { text: 'Je' },
-                  { text: 'voulais', tag: 'verbe' },
-                  { text: 'sortir,' },
+                  { text: 'cherchais', tag: 'verbe' },
+                  { text: 'mon parapluie,' },
                   { text: 'mais', tag: 'conjonction' },
                   { text: 'il' },
                   { text: 'pleuvait', tag: 'verbe' },
-                  { text: 'trop fort.' },
+                  { text: 'déjà.' },
                 ],
               },
               {

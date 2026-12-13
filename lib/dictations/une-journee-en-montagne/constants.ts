@@ -80,4 +80,5 @@ export const UNE_JOURNEE_EN_MONTAGNE: Dictation = {
     'nous avons atteint le sommet',
     'avant midi.',
   ],
+  variants: { sandwichs: ['sandwiches'] },
 }

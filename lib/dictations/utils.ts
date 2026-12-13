@@ -99,9 +99,29 @@ export const alignTokens = (model: string[], written: string[]): DiffOp[] => {
   return ops
 }
 
+/** A written word that is another correct spelling counts as the text's word. */
+export const acceptVariants = (
+  written: string[],
+  variants: Record<string, string[]> = {},
+) => {
+  const canonical = new Map(
+    Object.entries(variants).flatMap(([word, others]) =>
+      others.map((other) => [normalizeTypography(other), word] as const),
+    ),
+  )
+  return written.map((token) => canonical.get(token) ?? token)
+}
+
 /** Aligns the pupil's text with the dictation's groups. */
-export const alignDictation = (groups: string[], text: string) =>
-  alignTokens(tokenize(groups.join(' ')), tokenize(text))
+export const alignDictation = (
+  groups: string[],
+  text: string,
+  variants?: Record<string, string[]>,
+) =>
+  alignTokens(
+    tokenize(groups.join(' ')),
+    acceptVariants(tokenize(text), variants),
+  )
 
 export const countOps = (ops: DiffOp[]) => ({
   wrong: ops.filter((op) => op.kind === 'wrong').length,

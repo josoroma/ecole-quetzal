@@ -84,4 +84,5 @@ export const UNE_NUIT_SOUS_LES_ETOILES: Dictation = {
     'Nous avons crié ensemble',
     'pour faire un vœu.',
   ],
+  variants: { hululait: ['ululait'] },
 }

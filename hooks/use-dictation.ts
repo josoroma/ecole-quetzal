@@ -60,7 +60,9 @@ export const useDictation = ({
 
   const { groups } = dictation
   const ops =
-    phase === 'correct' || phase === 'done' ? alignDictation(groups, text) : []
+    phase === 'correct' || phase === 'done'
+      ? alignDictation(groups, text, dictation.variants)
+      : []
   const counts = countOps(ops)
   const targets = retypeTargets(ops)
 
@@ -92,7 +94,7 @@ export const useDictation = ({
   }
 
   const onFinishCorrection = () => {
-    const grade = gradeOps(alignDictation(groups, text))
+    const grade = gradeOps(alignDictation(groups, text, dictation.variants))
     const day = readToday()
     setSaved({
       ...grade,

@@ -184,11 +184,11 @@ export const FRANCAIS_GALLERY: LabGalleryItem[] = [
               text: 'Je',
             },
             {
-              text: 'voulais',
+              text: 'cherchais',
               tag: 'verbe',
             },
             {
-              text: 'sortir,',
+              text: 'mon parapluie,',
             },
             {
               text: 'mais',
@@ -202,7 +202,7 @@ export const FRANCAIS_GALLERY: LabGalleryItem[] = [
               tag: 'verbe',
             },
             {
-              text: 'trop fort.',
+              text: 'déjà.',
             },
           ],
         },

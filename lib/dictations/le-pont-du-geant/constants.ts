@@ -80,4 +80,5 @@ export const LE_PONT_DU_GEANT: Dictation = {
     'mais n’oubliez pas',
     'de me prévenir ! »',
   ],
+  variants: { protégerais: ['protègerais'] },
 }
