@@ -160,8 +160,8 @@ export const CM2_MATHS_DUREES: Lesson = {
         {
           kind: 'text',
           body: {
-            fr: 'La petite aiguille fait deux tours de cadran par jour. Le même dessin montre donc 8 h 15 le matin et 20 h 15 le soir.\n\nPour l’après-midi et le soir, on ajoute 12 à l’heure lue : 3 heures de l’après-midi, c’est 15 h.',
-            es: 'La aguja pequeña da dos vueltas a la carátula cada día. El mismo dibujo muestra entonces las 8:15 de la mañana y las 20:15 de la noche.\n\nPara la tarde y la noche se suma 12 a la hora leída: las 3 de la tarde son las 15:00.',
+            fr: 'La petite aiguille fait deux tours de cadran par jour. Le même dessin montre donc 8 h 15 le matin et 20 h 15 le soir.\n\nPour l’après-midi et le soir, on ajoute 12 à l’heure lue : 3 heures de l’après-midi, c’est 15 h. Entre midi et 13 h, l’heure lue est déjà 12 : on n’ajoute rien.',
+            es: 'La aguja pequeña da dos vueltas a la carátula cada día. El mismo dibujo muestra entonces las 8:15 de la mañana y las 20:15 de la noche.\n\nPara la tarde y la noche se suma 12 a la hora leída: las 3 de la tarde son las 15:00. Entre el mediodía y la 1 de la tarde, la hora leída ya es 12: no se suma nada.',
           },
         },
         {

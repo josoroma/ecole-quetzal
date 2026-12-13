@@ -551,8 +551,8 @@ export const CM2_MATHS_PERIMETRES_ET_AIRES: Lesson = {
             grid: true,
           },
           caption: {
-            fr: 'Ses 12 carreaux sont alignés. Presque tous leurs côtés sont sur le bord : le périmètre est grand, 26 cm.',
-            es: 'Sus 12 cuadritos están en fila. Casi todos sus lados quedan en el borde: el perímetro es grande, 26 cm.',
+            fr: 'Ses 12 carreaux sont alignés. Chaque carreau a au moins deux côtés sur le bord : le périmètre est grand, 26 cm.',
+            es: 'Sus 12 cuadritos están en fila. Cada cuadrito tiene al menos dos lados en el borde: el perímetro es grande, 26 cm.',
           },
         },
         {

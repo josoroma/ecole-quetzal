@@ -135,15 +135,16 @@ export const CM2_MATHS_NOMBRES_DECIMAUX: Lesson = {
           },
           headers: [
             { fr: 'Nombre', es: 'Número' },
+            { fr: 'dizaines', es: 'decenas' },
             { fr: 'unités', es: 'unidades' },
             { fr: 'dixièmes', es: 'décimas' },
             { fr: 'centièmes', es: 'centésimas' },
             { fr: 'millièmes', es: 'milésimas' },
           ],
           rows: [
-            ['3,7', '3', '7', '0', '0'],
-            ['12,05', '12', '0', '5', '0'],
-            ['0,248', '0', '2', '4', '8'],
+            ['3,7', ' ', '3', '7', '0', '0'],
+            ['12,05', '1', '2', '0', '5', '0'],
+            ['0,248', ' ', '0', '2', '4', '8'],
           ],
         },
         {

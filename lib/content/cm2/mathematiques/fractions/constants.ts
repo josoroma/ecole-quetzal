@@ -443,6 +443,10 @@ export const CM2_MATHS_FRACTIONS: Lesson = {
           right: { fr: 'trois dixièmes', es: 'tres décimos' },
         },
       ],
+      hint: {
+        fr: 'Relis l’encadré « Les deux nombres » : lequel est en haut, lequel est en bas ?',
+        es: 'Vuelve a leer el recuadro «Los dos números»: ¿cuál está arriba y cuál está abajo?',
+      },
       explanation: {
         fr: 'Le 3 est en haut : c’est le numérateur. Le 10 est en bas : c’est le dénominateur. On lit « trois dixièmes ».',
         es: 'El 3 está arriba: es el numerador. El 10 está abajo: es el denominador. En francés se lee « trois dixièmes ».',

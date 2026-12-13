@@ -185,8 +185,8 @@ export const CM2_MATHS_GRANDS_NOMBRES: Lesson = {
           tone: 'astuce',
           title: { fr: 'En lettres', es: 'Con letras' },
           body: {
-            fr: '**Mille** ne prend jamais de s : trois mille. **Million** est un nom, il prend un s au pluriel : trois millions.\n\nL’orthographe recommandée depuis 1990 relie tous les mots d’un nombre par des traits d’union : quatre-cent-huit-mille. L’écriture traditionnelle n’en met qu’entre les dizaines et les unités : quatre cent huit mille. Les deux sont correctes. Ici, les nombres sont écrits de la seconde façon.',
-            es: 'En francés, *mille* nunca lleva s: « trois mille ». *Million* es un sustantivo y lleva s en plural: « trois millions ».\n\nLa ortografía recomendada desde 1990 une con guiones todas las palabras de un número: « quatre-cent-huit-mille ». La escritura tradicional solo los pone entre las decenas y las unidades: « quatre cent huit mille ». Las dos son correctas. Aquí los números están escritos de la segunda manera.',
+            fr: '**Mille** ne prend jamais de s : trois mille. **Million** est un nom, il prend un s au pluriel : trois millions.\n\nL’orthographe recommandée depuis 1990 relie par des traits d’union les mots d’un nombre : quatre-cent-huit-mille. Million reste à part, car c’est un nom : vingt-cinq millions quatre-cent-huit-mille. L’écriture traditionnelle ne met de traits d’union qu’entre les dizaines et les unités : quatre cent huit mille. Les deux sont correctes. Ici, les nombres sont écrits de la seconde façon.',
+            es: 'En francés, *mille* nunca lleva s: « trois mille ». *Million* es un sustantivo y lleva s en plural: « trois millions ».\n\nLa ortografía recomendada desde 1990 une con guiones las palabras de un número: « quatre-cent-huit-mille ». *Million* queda aparte, porque es un sustantivo: « vingt-cinq millions quatre-cent-huit-mille ». La escritura tradicional solo pone guiones entre las decenas y las unidades: « quatre cent huit mille ». Las dos son correctas. Aquí los números están escritos de la segunda manera.',
           },
         },
         {

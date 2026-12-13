@@ -641,7 +641,7 @@ export const CM2_MATHS_ANGLES_ET_FIGURES: Lesson = {
                 fr: 'Relie A, C, B et D dans cet ordre. Vérifie avec l’équerre et le compas : le quadrilatère ACBD a quatre angles droits et quatre côtés égaux. C’est un **carré**.',
                 es: 'Une A, C, B y D en ese orden. Comprueba con la escuadra y el compás: el cuadrilátero ACBD tiene cuatro ángulos rectos y cuatro lados iguales. Es un **cuadrado**.',
               },
-              visual: { kind: 'polygon', shape: 'losange' },
+              visual: { kind: 'polygon', shape: 'carre' },
             },
           ],
         },

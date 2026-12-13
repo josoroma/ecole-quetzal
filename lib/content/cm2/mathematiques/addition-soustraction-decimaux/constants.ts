@@ -776,7 +776,7 @@ export const CM2_MATHS_ADDITION_SOUSTRACTION_DECIMAUX: Lesson = {
       kind: 'input',
       mode: 'number',
       prompt: {
-        fr: 'Ibrahim court 2,75 km le matin et 3,5 km l’après-midi. Quelle distance a-t-il courue dans la journée ?',
+        fr: 'Ibrahim court 2,75 km le matin et 3,5 km l’après-midi. Quelle distance a-t-il parcourue dans la journée ?',
         es: 'Ibrahim corre 2,75 km por la mañana y 3,5 km por la tarde. ¿Qué distancia corrió en el día?',
       },
       answers: ['6,25'],

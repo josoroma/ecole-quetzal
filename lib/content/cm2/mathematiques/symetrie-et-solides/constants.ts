@@ -847,7 +847,10 @@ export const CM2_MATHS_SYMETRIE_ET_SOLIDES: Lesson = {
         },
         {
           id: 'sucre',
-          text: { fr: 'Un morceau de sucre', es: 'Un terrón de azúcar' },
+          text: {
+            fr: 'Un cube en bois d’un jeu de construction',
+            es: 'Un cubo de madera de un juego de construcción',
+          },
           category: 'cube',
         },
         {
@@ -890,8 +893,8 @@ export const CM2_MATHS_SYMETRIE_ET_SOLIDES: Lesson = {
         es: 'Mira la forma de las caras: ¿cuadrados, rectángulos o triángulos?',
       },
       explanation: {
-        fr: 'Le dé et le sucre ont 6 faces carrées : des cubes. La boîte et la brique ont des faces rectangulaires : des pavés. La tente a deux triangles reliés par des rectangles : un prisme. Le reste se termine en pointe : des pyramides.',
-        es: 'El dado y el terrón tienen 6 caras cuadradas: cubos. La caja y el ladrillo tienen caras rectangulares: prismas rectangulares. La tienda tiene dos triángulos unidos por rectángulos: un prisma triangular. Lo demás termina en punta: pirámides.',
+        fr: 'Le dé et le cube en bois ont 6 faces carrées : des cubes. La boîte et la brique ont des faces rectangulaires : des pavés. La tente a deux triangles reliés par des rectangles : un prisme. Le reste se termine en pointe : des pyramides.',
+        es: 'El dado y el cubo de madera tienen 6 caras cuadradas: cubos. La caja y el ladrillo tienen caras rectangulares: prismas rectangulares. La tienda tiene dos triángulos unidos por rectángulos: un prisma triangular. Lo demás termina en punta: pirámides.',
       },
     },
     {
