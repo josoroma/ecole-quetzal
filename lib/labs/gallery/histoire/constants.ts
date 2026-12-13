@@ -279,4 +279,43 @@ export const HISTOIRE_GALLERY: LabGalleryItem[] = [
     subject: 'histoire-geo',
     levels: ['6e'],
   },
+  {
+    spec: { id: 'republic', view: 'symboles' },
+    title: {
+      fr: 'Les symboles de la République',
+      es: 'Los símbolos de la República',
+    },
+    summary: {
+      fr: 'Touche le drapeau, Marianne, la devise, la Marseillaise, le 14 juillet et le coq.',
+      es: 'Toca la bandera, Marianne, el lema, la Marsellesa, el 14 de julio y el gallo.',
+    },
+    subject: 'histoire-geo',
+    levels: ['cm2'],
+  },
+  {
+    spec: { id: 'republic', view: 'institutions' },
+    title: {
+      fr: 'Qui élit qui dans la République',
+      es: 'Quién elige a quién en la República',
+    },
+    summary: {
+      fr: 'Suis les flèches des citoyens vers le président, les députés, les sénateurs et le maire.',
+      es: 'Sigue las flechas de los ciudadanos hacia el presidente, los diputados, los senadores y el alcalde.',
+    },
+    subject: 'histoire-geo',
+    levels: ['cm2'],
+  },
+  {
+    spec: { id: 'europe-union' },
+    title: {
+      fr: 'L’Union européenne de 1957 à aujourd’hui',
+      es: 'La Unión Europea de 1957 a hoy',
+    },
+    summary: {
+      fr: 'Fais glisser les années et regarde les pays entrer dans l’Union, puis adopter l’euro.',
+      es: 'Desliza los años y mira cómo los países entran en la Unión y luego adoptan el euro.',
+    },
+    subject: 'histoire-geo',
+    levels: ['cm2', '6e'],
+  },
 ]
