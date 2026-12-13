@@ -1,0 +1,383 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-heading: var(--font-display);
+  --font-sans: var(--font-sans);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+
+  /* Course tokens. */
+  --color-signal: var(--signal);
+  --color-good: var(--good);
+  --color-bad: var(--bad);
+  --color-warn: var(--warn);
+  --color-maths: var(--maths);
+  --color-francais: var(--francais);
+  --color-histoire: var(--histoire);
+  --color-sciences: var(--sciences);
+  --color-anglais: var(--anglais);
+  --color-methodo: var(--methodo);
+
+  /* Illustration inks: every SVG in the course draws with these names. */
+  --color-sky: var(--sky);
+  --color-water: var(--water);
+  --color-sun: var(--sun);
+  --color-leaf: var(--leaf);
+  --color-soil: var(--soil);
+  --color-fire: var(--fire);
+  --color-stone: var(--stone);
+  --color-snow: var(--snow);
+  --color-night: var(--night);
+  --color-ruby: var(--ruby);
+  --color-jade: var(--jade);
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  --background: oklch(0.992 0.004 150);
+  --foreground: oklch(0.2 0.02 165);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.2 0.02 165);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.2 0.02 165);
+  --primary: oklch(0.5 0.12 165);
+  --primary-foreground: oklch(0.985 0.02 165);
+  --secondary: oklch(0.96 0.012 165);
+  --secondary-foreground: oklch(0.25 0.03 165);
+  --muted: oklch(0.965 0.006 165);
+  --muted-foreground: oklch(0.47 0.02 165);
+  --accent: oklch(0.955 0.014 165);
+  --accent-foreground: oklch(0.22 0.03 165);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.915 0.008 165);
+  --input: oklch(0.915 0.008 165);
+  --ring: oklch(0.7 0.06 165);
+  --chart-1: oklch(0.845 0.143 164.978);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.596 0.145 163.225);
+  --chart-4: oklch(0.508 0.118 165.612);
+  --chart-5: oklch(0.432 0.095 166.913);
+  --radius: 0.75rem;
+  --sidebar: oklch(0.978 0.008 165);
+  --sidebar-foreground: oklch(0.2 0.02 165);
+  --sidebar-primary: oklch(0.5 0.12 165);
+  --sidebar-primary-foreground: oklch(0.985 0.02 165);
+  --sidebar-accent: oklch(0.94 0.018 165);
+  --sidebar-accent-foreground: oklch(0.22 0.03 165);
+  --sidebar-border: oklch(0.915 0.008 165);
+  --sidebar-ring: oklch(0.7 0.06 165);
+
+  --signal: var(--primary);
+  --good: oklch(0.56 0.15 152);
+  --bad: oklch(0.58 0.2 25);
+  --warn: oklch(0.66 0.15 70);
+  --maths: oklch(0.53 0.19 257);
+  --francais: oklch(0.56 0.2 8);
+  --histoire: oklch(0.6 0.15 58);
+  --sciences: oklch(0.54 0.14 150);
+  --anglais: oklch(0.52 0.2 296);
+  --methodo: oklch(0.55 0.1 212);
+
+  --sky: oklch(0.86 0.07 232);
+  --water: oklch(0.66 0.13 238);
+  --sun: oklch(0.85 0.16 88);
+  --leaf: oklch(0.66 0.17 148);
+  --soil: oklch(0.52 0.08 55);
+  --fire: oklch(0.68 0.2 42);
+  --stone: oklch(0.7 0.015 250);
+  --snow: oklch(0.97 0.01 240);
+  --night: oklch(0.3 0.07 270);
+  --ruby: oklch(0.56 0.21 22);
+  --jade: oklch(0.6 0.14 168);
+}
+
+.dark {
+  --background: oklch(0.17 0.012 165);
+  --foreground: oklch(0.96 0.01 165);
+  --card: oklch(0.215 0.014 165);
+  --card-foreground: oklch(0.96 0.01 165);
+  --popover: oklch(0.215 0.014 165);
+  --popover-foreground: oklch(0.96 0.01 165);
+  --primary: oklch(0.74 0.15 163);
+  --primary-foreground: oklch(0.18 0.03 165);
+  --secondary: oklch(0.275 0.016 165);
+  --secondary-foreground: oklch(0.96 0.01 165);
+  --muted: oklch(0.265 0.012 165);
+  --muted-foreground: oklch(0.73 0.02 165);
+  --accent: oklch(0.275 0.018 165);
+  --accent-foreground: oklch(0.96 0.01 165);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 11%);
+  --input: oklch(1 0 0 / 16%);
+  --ring: oklch(0.6 0.06 165);
+  --chart-1: oklch(0.845 0.143 164.978);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.596 0.145 163.225);
+  --chart-4: oklch(0.508 0.118 165.612);
+  --chart-5: oklch(0.432 0.095 166.913);
+  --sidebar: oklch(0.195 0.013 165);
+  --sidebar-foreground: oklch(0.96 0.01 165);
+  --sidebar-primary: oklch(0.74 0.15 163);
+  --sidebar-primary-foreground: oklch(0.18 0.03 165);
+  --sidebar-accent: oklch(0.275 0.018 165);
+  --sidebar-accent-foreground: oklch(0.96 0.01 165);
+  --sidebar-border: oklch(1 0 0 / 11%);
+  --sidebar-ring: oklch(0.6 0.06 165);
+
+  --signal: var(--primary);
+  --good: oklch(0.76 0.17 152);
+  --bad: oklch(0.73 0.17 25);
+  --warn: oklch(0.8 0.14 78);
+  --maths: oklch(0.74 0.14 252);
+  --francais: oklch(0.76 0.14 8);
+  --histoire: oklch(0.8 0.13 70);
+  --sciences: oklch(0.77 0.16 150);
+  --anglais: oklch(0.76 0.13 296);
+  --methodo: oklch(0.78 0.1 212);
+
+  --sky: oklch(0.42 0.08 240);
+  --water: oklch(0.62 0.13 238);
+  --sun: oklch(0.86 0.15 88);
+  --leaf: oklch(0.7 0.17 148);
+  --soil: oklch(0.5 0.07 55);
+  --fire: oklch(0.72 0.19 42);
+  --stone: oklch(0.6 0.015 250);
+  --snow: oklch(0.93 0.01 240);
+  --night: oklch(0.25 0.06 270);
+  --ruby: oklch(0.66 0.2 22);
+  --jade: oklch(0.7 0.14 168);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+  ::selection {
+    background: color-mix(in oklch, var(--signal) 30%, transparent);
+  }
+}
+
+@layer components {
+  /* Long-form text inside lessons and guides. */
+  .prose-lesson {
+    @apply max-w-[66ch] text-[1.02rem] leading-8 text-foreground/90;
+  }
+  .prose-lesson > * + * {
+    @apply mt-4;
+  }
+  .prose-lesson strong {
+    @apply font-semibold text-foreground;
+  }
+  .prose-lesson em {
+    @apply text-foreground;
+  }
+  .prose-lesson ul {
+    @apply list-disc space-y-1.5 pl-5 marker:text-muted-foreground;
+  }
+  .prose-lesson ol {
+    @apply list-decimal space-y-1.5 pl-5 marker:text-muted-foreground;
+  }
+  .prose-lesson a {
+    @apply text-signal underline underline-offset-4;
+  }
+
+  /*
+   * Entrances used by <Reveal>. CSS only, so content is in place before
+   * JavaScript loads. Readers who ask for reduced motion, and browsers without
+   * scroll-driven animations, see everything in place from the start.
+   */
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal-on-load {
+      animation: reveal-up 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    @supports (animation-timeline: view()) {
+      .reveal-on-scroll {
+        animation: reveal-up 1ms linear both;
+        animation-timeline: view();
+        animation-range: entry 0% entry 70%;
+      }
+    }
+
+    /* Looping decoration for illustrations. Each stops under reduced motion. */
+    .anim-float {
+      animation: float-y 5s ease-in-out infinite;
+    }
+    .anim-sway {
+      animation: sway 4s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: 50% 0%;
+    }
+    .anim-spin-slow {
+      animation: spin-around 24s linear infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .anim-pulse-soft {
+      animation: pulse-soft 2.4s ease-in-out infinite;
+    }
+    .anim-dash {
+      animation: dash-flow 1.6s linear infinite;
+    }
+    .anim-blink {
+      animation: blink 5.5s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .anim-rise {
+      animation: rise 3.2s ease-in infinite;
+    }
+    .anim-fall {
+      animation: fall 1.4s linear infinite;
+    }
+  }
+}
+
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    translate: 0 1rem;
+  }
+}
+
+@keyframes float-y {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -6px;
+  }
+}
+
+@keyframes sway {
+  0%,
+  100% {
+    rotate: -4deg;
+  }
+  50% {
+    rotate: 4deg;
+  }
+}
+
+@keyframes spin-around {
+  to {
+    rotate: 360deg;
+  }
+}
+
+@keyframes pulse-soft {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+@keyframes dash-flow {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+@keyframes blink {
+  0%,
+  94%,
+  100% {
+    scale: 1 1;
+  }
+  97% {
+    scale: 1 0.1;
+  }
+}
+
+@keyframes rise {
+  0% {
+    translate: 0 0;
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.9;
+  }
+  100% {
+    translate: 0 -46px;
+    opacity: 0;
+  }
+}
+
+@keyframes fall {
+  0% {
+    translate: 0 0;
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  100% {
+    translate: 0 40px;
+    opacity: 0;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: white;
+  }
+}
