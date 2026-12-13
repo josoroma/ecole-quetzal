@@ -39,6 +39,12 @@ describe('fractions', () => {
     expect(fractionWords({ numerator: 1, denominator: 2 }, 'es')).toBe(
       'un medio',
     )
+    expect(fractionWords({ numerator: 0, denominator: 4 }, 'es')).toBe(
+      'cero cuartos',
+    )
+    expect(fractionWords({ numerator: 0, denominator: 4 }, 'fr')).toBe(
+      'zéro quart',
+    )
   })
 
   it('writes fractions larger than one as a whole plus a fraction', () => {

@@ -61,7 +61,9 @@ export const fractionWords = (
   const names = PART_NAMES[locale][denominator]
   const count = NUMBER_WORDS[locale][numerator]
   if (!names || count === undefined) return `${numerator}/${denominator}`
-  return `${count} ${numerator > 1 ? names[1] : names[0]}`
+  // Spanish counts zero in the plural ("cero cuartos"); French does not.
+  const isPlural = numerator > 1 || (locale === 'es' && numerator === 0)
+  return `${count} ${isPlural ? names[1] : names[0]}`
 }
 
 /** 7/4 → "1 + 3/4"; 8/4 → "2"; 3/4 → "3/4". */

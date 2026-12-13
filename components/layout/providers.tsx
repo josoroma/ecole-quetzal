@@ -3,6 +3,7 @@
 import { MotionConfig } from 'motion/react'
 import { ThemeProvider } from 'next-themes'
 
+import { OfflineCache } from '@/components/layout/offline-cache'
 import type { ChildrenProps } from '@/lib/course/types'
 
 export const Providers = ({ children }: ChildrenProps) => (
@@ -13,5 +14,6 @@ export const Providers = ({ children }: ChildrenProps) => (
     disableTransitionOnChange
   >
     <MotionConfig reducedMotion='user'>{children}</MotionConfig>
+    <OfflineCache />
   </ThemeProvider>
 )
