@@ -1,6 +1,6 @@
 // Serves the static export in out/ the way GitHub Pages does: under an
 // optional base path, index.html for folders, 404.html for everything else.
-// Usage: node scripts/serve-static.mjs [-p 3230] [--base /plata-con-cabeza]
+// Usage: node scripts/serve-static.mjs [-p 3230] [--base /ecole-quetzal]
 import { createReadStream, existsSync, statSync } from 'node:fs'
 import { createServer } from 'node:http'
 import { extname, join, resolve, sep } from 'node:path'
