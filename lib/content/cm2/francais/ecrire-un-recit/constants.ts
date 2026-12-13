@@ -204,7 +204,7 @@ export const CM2_FRANCAIS_ECRIRE_UN_RECIT: Lesson = {
               },
               {
                 id: 'souriant',
-                text: 'Monsieur Ramos les regardait en souriant.',
+                text: 'Monsieur Ramos le regardait en souriant.',
               },
             ],
             answer: 'ficelle',
@@ -668,8 +668,8 @@ export const CM2_FRANCAIS_ECRIRE_UN_RECIT: Lesson = {
             [
               { fr: 'les temps', es: 'los tiempos' },
               {
-                fr: 'Je garde le même temps : passé simple pour les actions, imparfait pour le décor.',
-                es: 'Mantengo el mismo tiempo: *passé simple* para las acciones, *imparfait* para el escenario.',
+                fr: 'Je reste au passé : passé simple pour les actions, imparfait pour le décor.',
+                es: 'Me quedo en pasado: *passé simple* para las acciones, *imparfait* para el escenario.',
               },
             ],
             [

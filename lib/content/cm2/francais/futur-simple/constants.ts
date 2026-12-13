@@ -85,8 +85,8 @@ export const CM2_FRANCAIS_FUTUR_SIMPLE: Lesson = {
           kind: 'list',
           items: [
             {
-              fr: 'Verbes en **-er** et en **-ir** : infinitif entier + terminaison. Je chanterai, tu finiras, elle partira.',
-              es: 'Verbos en **-er** y en **-ir**: infinitivo completo + terminación. Je chanterai, tu finiras, elle partira.',
+              fr: 'La plupart des verbes en **-er** et en **-ir** : infinitif entier + terminaison. Je chanterai, tu finiras, elle partira.',
+              es: 'La mayoría de los verbos en **-er** y en **-ir**: infinitivo completo + terminación. Je chanterai, tu finiras, elle partira.',
             },
             {
               fr: 'Verbes en **-re** : le e final tombe. Prendre donne « je prendrai », dire donne « je dirai », mettre donne « je mettrai ».',
@@ -482,12 +482,12 @@ export const CM2_FRANCAIS_FUTUR_SIMPLE: Lesson = {
           kind: 'callout',
           tone: 'attention',
           title: {
-            fr: 'Aucun mot entre aller et l’infinitif',
-            es: 'Ninguna palabra entre aller y el infinitivo',
+            fr: 'Pas de « à » entre aller et l’infinitif',
+            es: 'Ninguna « à » entre aller y el infinitivo',
           },
           body: {
-            fr: 'L’infinitif suit directement le verbe aller : je vais partir, nous allons jouer.\n\nSi tu parles espagnol, « voy a salir » se dit « je vais partir », sans « à ».',
-            es: 'El infinitivo va justo después del verbo aller: je vais partir, nous allons jouer.\n\nEn español se dice « voy **a** salir ». En francés esa « a » no existe: « je vais partir ».',
+            fr: 'L’infinitif suit le verbe aller sans préposition : je vais partir, nous allons jouer.\n\nSi tu parles espagnol, « voy a salir » se dit « je vais partir », sans « à ».',
+            es: 'El infinitivo va después del verbo aller sin preposición: je vais partir, nous allons jouer.\n\nEn español se dice « voy **a** salir ». En francés esa « a » no existe: « je vais partir ».',
           },
         },
         {
@@ -553,8 +553,8 @@ export const CM2_FRANCAIS_FUTUR_SIMPLE: Lesson = {
       es: 'En *futur simple*, todos los verbos tienen las mismas terminaciones: **-ai, -as, -a, -ons, -ez, -ont**, siempre después de una r.',
     },
     {
-      fr: 'Pour les verbes en -er et en -ir, le radical est l’**infinitif** : je chanterai, je finirai. Les verbes en -re perdent leur e : je prendrai.',
-      es: 'Para los verbos en -er y en -ir, la raíz es el **infinitivo**: je chanterai, je finirai. Los verbos en -re pierden su e: je prendrai.',
+      fr: 'Pour la plupart des verbes en -er et en -ir, le radical est l’**infinitif** : je chanterai, je finirai. Les verbes en -re perdent leur e : je prendrai.',
+      es: 'Para la mayoría de los verbos en -er y en -ir, la raíz es el **infinitivo**: je chanterai, je finirai. Los verbos en -re pierden su e: je prendrai.',
     },
     {
       fr: 'Le e de l’infinitif s’écrit même quand on ne l’entend pas : **je jouerai**, **nous crierons**, **il nettoiera**.',
@@ -997,8 +997,8 @@ export const CM2_FRANCAIS_FUTUR_SIMPLE: Lesson = {
       ],
       answer: 'c',
       explanation: {
-        fr: 'Futur proche : aller au présent + infinitif, sans mot entre les deux. Nous allons partir.',
-        es: 'Futur proche: aller en presente + infinitivo, sin ninguna palabra entre los dos. Nous allons partir.',
+        fr: 'Futur proche : aller au présent + infinitif, sans « à » entre les deux. Nous allons partir.',
+        es: 'Futur proche: aller en presente + infinitivo, sin « à » entre los dos. Nous allons partir.',
       },
     },
   ],

@@ -374,7 +374,7 @@ export const CM2_FRANCAIS_COMPRENDRE_UN_RECIT: Lesson = {
           },
           paragraphs: [
             'Teo resta immobile jusqu’à ce que la dernière tortue disparaisse dans l’écume. Sur le chemin du retour, il posa une question, puis dix. Combien d’œufs y avait-il ? Pourquoi les tortues sortaient-elles la nuit ?',
-            'Sa grand-mère riait. « Elles suivent la lumière de la lune sur l’eau, expliqua-t-elle. Voilà pourquoi on reste dans le noir. »',
+            'Sa grand-mère riait. « Elles suivent la lumière de la lune et des étoiles sur l’eau, expliqua-t-elle. Voilà pourquoi on reste dans le noir. »',
             'Le lendemain, Teo se leva avant tout le monde. Il ouvrit un cahier neuf et dessina une petite tortue sur la première page. En dessous, il écrivit : « Nuit 1 ». Quand sa grand-mère entra dans la cuisine, il leva la tête. « On y retourne ce soir ? Il reste encore treize nuits. »',
           ],
           glossary: [
@@ -408,8 +408,8 @@ export const CM2_FRANCAIS_COMPRENDRE_UN_RECIT: Lesson = {
               {
                 id: 'lumiere',
                 text: {
-                  fr: 'Pour que les tortues suivent la lune sur la mer et non la lampe.',
-                  es: 'Para que las tortugas sigan la luna sobre el mar y no la linterna.',
+                  fr: 'Pour que les tortues suivent la lumière du ciel sur la mer, et non la lampe.',
+                  es: 'Para que las tortugas sigan la luz del cielo sobre el mar, y no la linterna.',
                 },
               },
               {
@@ -440,8 +440,8 @@ export const CM2_FRANCAIS_COMPRENDRE_UN_RECIT: Lesson = {
               es: 'Vuelve a leer lo que explica la abuela en el camino de regreso y luego el final de la segunda parte.',
             },
             explanation: {
-              fr: 'Deux indices se rejoignent. Les tortues vont « vers les vagues qui brillaient sous la lune ». Elles « suivent la lumière de la lune sur l’eau ». Une lampe allumée pourrait les attirer du mauvais côté.',
-              es: 'Dos pistas se juntan: las tortugas van « vers les vagues qui brillaient sous la lune » (hacia las olas que brillaban bajo la luna) y « suivent la lumière de la lune sur l’eau » (siguen la luz de la luna sobre el agua). Una linterna encendida podría atraerlas hacia el lado equivocado.',
+              fr: 'Deux indices se rejoignent. Les tortues vont « vers les vagues qui brillaient sous la lune ». Elles « suivent la lumière de la lune et des étoiles sur l’eau ». Une lampe allumée pourrait les attirer du mauvais côté.',
+              es: 'Dos pistas se juntan: las tortugas van « vers les vagues qui brillaient sous la lune » (hacia las olas que brillaban bajo la luna) y « suivent la lumière de la lune et des étoiles sur l’eau » (siguen la luz de la luna y de las estrellas sobre el agua). Una linterna encendida podría atraerlas hacia el lado equivocado.',
             },
           },
         },
@@ -913,8 +913,8 @@ export const CM2_FRANCAIS_COMPRENDRE_UN_RECIT: Lesson = {
         es: 'Quédate solo con las oraciones que dicen algo de su estado de ánimo.',
       },
       explanation: {
-        fr: 'Répondre à peine, repousser son plat et soupirer sur la durée du séjour montrent un garçon qui n’a pas envie d’être là. Poser son sac et la couleur de la maison ne disent rien de ce qu’il ressent.',
-        es: 'Responder apenas, apartar el plato y quejarse de la duración de la estancia muestran a un niño que no tiene ganas de estar ahí. Dejar su mochila y el color de la casa no dicen nada de lo que siente.',
+        fr: 'Répondre à peine, repousser son plat et murmurer « Deux semaines ici… » montrent un garçon qui n’a pas envie d’être là. Poser son sac et la couleur de la maison ne disent rien de ce qu’il ressent.',
+        es: 'Responder apenas, apartar el plato y murmurar « Deux semaines ici… » muestran a un niño que no tiene ganas de estar ahí. Dejar su mochila y el color de la casa no dicen nada de lo que siente.',
       },
     },
     {
@@ -957,8 +957,8 @@ export const CM2_FRANCAIS_COMPRENDRE_UN_RECIT: Lesson = {
         {
           id: 'lune',
           text: {
-            fr: 'Les tortues suivent la lumière de la lune.',
-            es: 'Las tortugas siguen la luz de la luna.',
+            fr: 'Les tortues suivent la lumière de la lune et des étoiles sur l’eau.',
+            es: 'Las tortugas siguen la luz de la luna y de las estrellas sobre el agua.',
           },
           category: 'ecrit',
         },

@@ -392,8 +392,8 @@ export const CM2_FRANCAIS_FAMILLES_DE_MOTS: Lesson = {
           tone: 'attention',
           title: { fr: 'Un faux préfixe', es: 'Un falso prefijo' },
           body: {
-            fr: 'Toutes les syllabes du début ne sont pas des préfixes. Enlève *re* à *renard* : il reste « nard », qui ne veut rien dire. Enlève *dé* à *décembre* : il reste « cembre ». Un vrai préfixe se détache d’un mot qui existe : *re* + *lire*, *dé* + *faire*.',
-            es: 'No todas las sílabas del principio son prefijos. Quítale *re* a *renard* (zorro): queda « nard », que no significa nada. Quítale *dé* a *décembre*: queda « cembre ». Un prefijo de verdad se separa de una palabra que existe: *re* + *lire*, *dé* + *faire*.',
+            fr: 'Toutes les syllabes du début ne sont pas des préfixes. Enlève *re* à *requin* : il reste « quin », qui ne veut rien dire. Enlève *dé* à *décembre* : il reste « cembre ». Un vrai préfixe se détache d’un mot qui existe : *re* + *lire*, *dé* + *faire*.',
+            es: 'No todas las sílabas del principio son prefijos. Quítale *re* a *requin* (tiburón): queda « quin », que no significa nada. Quítale *dé* a *décembre*: queda « cembre ». Un prefijo de verdad se separa de una palabra que existe: *re* + *lire*, *dé* + *faire*.',
           },
         },
         {
@@ -919,8 +919,8 @@ export const CM2_FRANCAIS_FAMILLES_DE_MOTS: Lesson = {
             es: 'Palabras sin ayuda, y una trampa',
           },
           body: {
-            fr: 'Quelques mots n’ont pas de famille pour t’aider : *toujours*, *jamais*, *souris*. Ceux-là s’apprennent par cœur.\n\nLa famille joue parfois un tour : on dit *abriter*, mais *abri* s’écrit sans t. Dans le doute, ouvre le dictionnaire.',
-            es: 'Algunas palabras no tienen familia que te ayude: *toujours*, *jamais*, *souris*. Esas se aprenden de memoria.\n\nA veces la familia engaña: se dice *abriter*, pero *abri* (refugio) se escribe sin t. Si dudas, abre el diccionario.',
+            fr: 'Quelques mots n’ont pas de famille pour t’aider : *toujours*, *jamais*, *repas*. Ceux-là s’apprennent par cœur.\n\nLa famille joue parfois un tour : on dit *abriter*, mais *abri* s’écrit sans t. Dans le doute, ouvre le dictionnaire.',
+            es: 'Algunas palabras no tienen familia que te ayude: *toujours*, *jamais*, *repas*. Esas se aprenden de memoria.\n\nA veces la familia engaña: se dice *abriter*, pero *abri* (refugio) se escribe sin t. Si dudas, abre el diccionario.',
           },
         },
         {
@@ -1114,7 +1114,7 @@ export const CM2_FRANCAIS_FAMILLES_DE_MOTS: Lesson = {
         { id: 'jardinier', text: 'jardinier', category: 'nom' },
         { id: 'grandir', text: 'grandir', category: 'verbe' },
         { id: 'courageux', text: 'courageux', category: 'adjectif' },
-        { id: 'joueur', text: 'joueur', category: 'nom' },
+        { id: 'pliage', text: 'pliage', category: 'nom' },
         { id: 'plier', text: 'plier', category: 'verbe' },
       ],
       hint: {
@@ -1122,8 +1122,8 @@ export const CM2_FRANCAIS_FAMILLES_DE_MOTS: Lesson = {
         es: 'Pon « le » o « un » delante de la palabra para reconocer un sustantivo, « il faut » para un verbo.',
       },
       explanation: {
-        fr: '-age, -ier et -eur fabriquent des noms. -er et -ir terminent des verbes à l’infinitif. -able et -eux fabriquent des adjectifs.',
-        es: '-age, -ier y -eur fabrican sustantivos. -er e -ir terminan verbos en infinitivo. -able y -eux fabrican adjetivos.',
+        fr: '-age et -ier fabriquent des noms. -er et -ir terminent des verbes à l’infinitif. -able et -eux fabriquent des adjectifs.',
+        es: '-age e -ier fabrican sustantivos. -er e -ir terminan verbos en infinitivo. -able y -eux fabrican adjetivos.',
       },
     },
     {
