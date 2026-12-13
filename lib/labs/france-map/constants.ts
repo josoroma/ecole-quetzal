@@ -639,8 +639,8 @@ export const FRANCE_NEIGHBOURS: FranceNeighbour[] = [
     id: 'royaume-uni',
     name: { fr: 'Royaume-Uni', es: 'Reino Unido' },
     fact: {
-      fr: 'Au nord de la Manche, sur une île. Sa capitale est Londres.',
-      es: 'Al norte del Canal de la Mancha, en una isla. Su capital es Londres.',
+      fr: 'Au nord de la Manche, sur des îles. Sa capitale est Londres.',
+      es: 'Al norte del Canal de la Mancha, en unas islas. Su capital es Londres.',
     },
     at: [-2.5, 51.2],
     align: 'middle',
@@ -831,8 +831,8 @@ export const FRANCE_MAP_TEXT = {
     es: 'Las montañas suelen estar en la frontera: los Alpes, el Jura, los Pirineos. Las zonas de color están dibujadas de forma aproximada.',
   },
   readVoisins: {
-    fr: 'La France touche plusieurs pays par la terre et trois étendues d’eau la bordent : la Manche, l’océan Atlantique et la Méditerranée.',
-    es: 'Francia toca varios países por tierra y la bordean tres aguas: el Canal de la Mancha, el océano Atlántico y el Mediterráneo.',
+    fr: 'La France touche plusieurs pays par la terre. Quatre mers ou océans la bordent : la mer du Nord, tout au nord, puis la Manche, l’océan Atlantique et la Méditerranée.',
+    es: 'Francia toca varios países por tierra. La bordean cuatro mares u océanos: el mar del Norte, muy al norte, y luego el Canal de la Mancha, el océano Atlántico y el Mediterráneo.',
   },
   readFind: {
     fr: 'Le lieu le plus proche de ton doigt décide.',

@@ -221,8 +221,8 @@ export const INSTITUTIONS: RepublicPart[] = [
       es: 'los concejales del municipio, que eligen al alcalde',
     },
     detail: {
-      fr: 'Les habitants élisent les conseillers municipaux pour six ans. Le conseil municipal vote le budget de la commune et élit le maire.',
-      es: 'Los habitantes eligen a los concejales por seis años. El consejo municipal vota el presupuesto del municipio y elige al alcalde.',
+      fr: 'Les électeurs de la commune élisent les conseillers municipaux pour six ans. Le conseil municipal vote le budget de la commune et élit le maire.',
+      es: 'Los electores del municipio eligen a los concejales por seis años. El consejo municipal vota el presupuesto del municipio y elige al alcalde.',
     },
   },
   {

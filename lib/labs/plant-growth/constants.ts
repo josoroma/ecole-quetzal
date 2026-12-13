@@ -230,8 +230,8 @@ export const PLANT_MISSIONS: PlantMission[] = [
       es: 'Pon el tiesto A a 40 °C. No cambia nada más. Ve hasta el día 6.',
     },
     done: {
-      fr: 'Trop chaud, la graine meurt avant de germer. Le haricot a besoin d’une température douce, ni froide ni brûlante.',
-      es: 'Con demasiado calor, la semilla muere antes de germinar. El frijol necesita una temperatura suave, ni fría ni ardiente.',
+      fr: 'Trop chaud : la graine germe mal, ou pas du tout. Le haricot a besoin d’une température douce, ni froide ni brûlante.',
+      es: 'Con demasiado calor, la semilla germina mal o no germina. El frijol necesita una temperatura suave, ni fría ni ardiente.',
     },
   },
   {
@@ -280,8 +280,8 @@ export const FATE_TEXT: Record<Fate, L10n> = {
     es: 'Tiesto A: la tierra está encharcada. A la semilla le falta aire y se pudre.',
   },
   burnt: {
-    fr: 'Pot A : il fait trop chaud. La graine meurt avant de germer.',
-    es: 'Tiesto A: hace demasiado calor. La semilla muere antes de germinar.',
+    fr: 'Pot A : il fait trop chaud. La graine germe mal, ou pas du tout : ici, elle ne germe pas.',
+    es: 'Tiesto A: hace demasiado calor. La semilla germina mal o no germina: aquí no germina.',
   },
   green: {
     fr: 'Pot A : le haricot a germé. Sa tige est verte et il porte des feuilles.',

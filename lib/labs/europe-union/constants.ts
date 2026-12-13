@@ -306,8 +306,8 @@ export const EVENTS: { year: number; text: L10n }[] = [
   {
     year: 1957,
     text: {
-      fr: 'En 1957, six pays signent le traité de Rome : la Belgique, la France, l’Allemagne, l’Italie, le Luxembourg et les Pays-Bas.',
-      es: 'En 1957, seis países firman el Tratado de Roma: Bélgica, Francia, Alemania, Italia, Luxemburgo y los Países Bajos.',
+      fr: 'En 1957, six pays signent le traité de Rome : la Belgique, la France, l’Allemagne de l’Ouest, l’Italie, le Luxembourg et les Pays-Bas.',
+      es: 'En 1957, seis países firman el Tratado de Roma: Bélgica, Francia, Alemania Occidental, Italia, Luxemburgo y los Países Bajos.',
     },
   },
   {

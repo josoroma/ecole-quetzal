@@ -58,8 +58,8 @@ export const DIALOGUE_TEXT = {
     es: 'Es el turno de {speaker}. Lee su frase y toca el botón.',
   },
   roleSay: {
-    fr: 'À toi, {speaker} ! Dis ta phrase à voix haute, puis touche « Montrer » pour la vérifier.',
-    es: '¡Te toca, {speaker}! Di tu frase en voz alta y toca «Mostrar» para comprobarla.',
+    fr: 'À toi, {speaker}. Dis ta phrase à voix haute, puis touche « Montrer » pour la vérifier.',
+    es: 'Te toca, {speaker}. Di tu frase en voz alta y toca «Mostrar» para comprobarla.',
   },
   roleDone: {
     fr: 'Dialogue terminé : tu as dit toutes les phrases de {speaker}.',
@@ -110,8 +110,8 @@ export const DIALOGUE_TEXT = {
     es: 'Cada burbuja es una frase. Las traducciones están ocultas: intenta entender antes de abrirlas.',
   },
   roleReading: {
-    fr: 'Dire une phrase avant de la lire, c’est la façon la plus sûre de la retenir.',
-    es: 'Decir una frase antes de leerla es la manera más segura de recordarla.',
+    fr: 'Dire une phrase de mémoire avant de la relire aide à la retenir.',
+    es: 'Decir una frase de memoria antes de volver a leerla ayuda a recordarla.',
   },
   orderReading: {
     fr: 'Dans un dialogue, une réponse suit toujours la question ou la phrase qui l’appelle.',
