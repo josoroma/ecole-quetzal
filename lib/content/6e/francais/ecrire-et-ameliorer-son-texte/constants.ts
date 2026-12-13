@@ -268,8 +268,8 @@ export const SIXIEME_FRANCAIS_ECRIRE_ET_AMELIORER_SON_TEXTE: Lesson = {
               {
                 id: 'b',
                 text: {
-                  fr: '« Le chien » est répété trois fois.',
-                  es: '« Le chien » (el perro) se repite tres veces.',
+                  fr: 'Le mot « chien » est répété trois fois.',
+                  es: 'La palabra « chien » (perro) se repite tres veces.',
                 },
               },
               {
@@ -293,8 +293,8 @@ export const SIXIEME_FRANCAIS_ECRIRE_ET_AMELIORER_SON_TEXTE: Lesson = {
               es: 'Recorre las preguntas de la lista una por una.',
             },
             explanation: {
-              fr: 'Un prénom prend une majuscule, une phrase finit par un point, et « le chien » revient trois fois. « Le chien a mangé » est bien accordé : un seul chien, donc « a ».',
-              es: 'Un nombre propio lleva mayúscula, una frase termina con punto y « le chien » aparece tres veces. « Le chien a mangé » está bien: un solo perro, así que « a ».',
+              fr: 'Un prénom prend une majuscule, une phrase finit par un point, et le mot « chien » revient trois fois. « Le chien a mangé » est bien accordé : un seul chien, donc « a ».',
+              es: 'Un nombre propio lleva mayúscula, una frase termina con punto y la palabra « chien » aparece tres veces. « Le chien a mangé » está bien: un solo perro, así que « a ».',
             },
           },
         },
@@ -562,7 +562,7 @@ export const SIXIEME_FRANCAIS_ECRIRE_ET_AMELIORER_SON_TEXTE: Lesson = {
             },
             {
               fr: 'Le verbe de parole peut se glisser dans la réplique : c’est une **incise**. Le sujet passe alors après le verbe : « dit-elle », « a répondu Noa ».',
-              es: 'El verbo que dice quién habla puede ir dentro de la frase dicha: es un *incise* (**inciso**). El sujeto va entonces después del verbo: « dit-elle », « a répondu Noa ».',
+              es: 'El verbo que dice quién habla puede ir dentro de la frase dicha: es una *incise* (**inciso**). El sujeto va entonces después del verbo: « dit-elle », « a répondu Noa ».',
             },
             {
               fr: 'Un verbe de parole précis dit comment on parle : murmurer, s’écrier, supplier, répondre.',
@@ -583,7 +583,7 @@ export const SIXIEME_FRANCAIS_ECRIRE_ET_AMELIORER_SON_TEXTE: Lesson = {
           kind: 'text',
           body: {
             fr: 'Un **paragraphe** regroupe les phrases qui parlent d’un même moment, d’un même lieu ou d’une même idée. Tu changes de paragraphe quand l’histoire passe à un autre moment ou à un autre lieu, ou quand un dialogue commence.\n\nChaque paragraphe commence à la ligne, avec un petit retrait : l’**alinéa**.',
-            es: 'Un **párrafo** (*paragraphe*) reúne las frases que hablan de un mismo momento, de un mismo lugar o de una misma idea. Cambias de párrafo cuando la historia pasa a otro momento o a otro lugar, o cuando empieza un diálogo.\n\nCada párrafo empieza en una línea nueva, con un pequeño espacio al comienzo: la *alinéa* (**sangría**).',
+            es: 'Un **párrafo** (*paragraphe*) reúne las frases que hablan de un mismo momento, de un mismo lugar o de una misma idea. Cambias de párrafo cuando la historia pasa a otro momento o a otro lugar, o cuando empieza un diálogo.\n\nCada párrafo empieza en una línea nueva, con un pequeño espacio al comienzo: el *alinéa* (**sangría**).',
           },
         },
         {
@@ -1111,8 +1111,8 @@ export const SIXIEME_FRANCAIS_ECRIRE_ET_AMELIORER_SON_TEXTE: Lesson = {
         { id: 'parce-que', text: 'parce que', category: 'cause' },
       ],
       hint: {
-        fr: 'Essaie chaque mot dans une phrase : « Il pleuvait, ___ il est sorti. »',
-        es: 'Prueba cada palabra en una frase: « Il pleuvait, ___ il est sorti. » (Llovía, ___ salió.)',
+        fr: 'Pour chaque mot, demande-toi : dit-il quand, oppose-t-il deux idées, ou donne-t-il une raison ?',
+        es: 'Para cada palabra, pregúntate: ¿dice cuándo, opone dos ideas o da una razón?',
       },
       explanation: {
         fr: '« D’abord », « le lendemain » et « soudain » situent dans le temps. « Mais » et « pourtant » opposent deux idées. « Car » et « parce que » donnent une cause.',

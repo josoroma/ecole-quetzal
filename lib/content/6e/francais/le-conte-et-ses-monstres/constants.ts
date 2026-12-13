@@ -216,8 +216,8 @@ export const SIXIEME_FRANCAIS_LE_CONTE_ET_SES_MONSTRES: Lesson = {
             es: 'Palabras que señalan las etapas',
           },
           body: {
-            fr: '« Il était une fois » ouvre la situation initiale. « Un jour », « un matin » ou « soudain » annoncent souvent l’élément déclencheur. « Depuis ce jour » ou « enfin » annoncent la situation finale.\n\nRegarde aussi les verbes. Au début, ils décrivent ce qui dure : « il était », « ils avaient élevé ». À partir de « Un jour », ils racontent des actions : « attaquèrent », « emportèrent ».',
-            es: '« Il était une fois » (había una vez) abre la situación inicial. « Un jour », « un matin » o « soudain » suelen anunciar el hecho desencadenante. « Depuis ce jour » o « enfin » anuncian la situación final.\n\nFíjate también en los verbos. Al principio describen lo que dura: « il était », « ils avaient élevé ». A partir de « Un jour » cuentan acciones: « attaquèrent », « emportèrent ».',
+            fr: '« Il était une fois » ouvre la situation initiale. « Un jour », « un matin » ou « soudain » annoncent souvent l’élément déclencheur. « Depuis ce jour » ou « enfin » annoncent la situation finale.\n\nRegarde aussi les verbes. Au début, ils décrivent ce qui dure ou ce qui s’est passé avant : « il était », « ils avaient élevé ». À partir de « Un jour », ils racontent des actions : « attaquèrent », « emportèrent ».',
+            es: '« Il était une fois » (había una vez) abre la situación inicial. « Un jour », « un matin » o « soudain » suelen anunciar el hecho desencadenante. « Depuis ce jour » o « enfin » anuncian la situación final.\n\nFíjate también en los verbos. Al principio describen lo que dura o lo que pasó antes: « il était », « ils avaient élevé ». A partir de « Un jour » cuentan acciones: « attaquèrent », « emportèrent ».',
           },
         },
         {
@@ -384,8 +384,8 @@ export const SIXIEME_FRANCAIS_LE_CONTE_ET_SES_MONSTRES: Lesson = {
         {
           kind: 'text',
           body: {
-            fr: 'Les oni sont des monstres à combattre. Voici un autre monstre, né en France au XVIIIe siècle, il y a plus de 250 ans. Il fait peur lui aussi. Lis bien comment il se conduit.',
-            es: 'Los oni son monstruos contra los que hay que luchar. Este es otro monstruo, nacido en Francia en el siglo XVIII, hace más de 250 años. También da miedo. Fíjate bien en cómo se comporta.',
+            fr: 'Les oni sont des monstres à combattre. Voici un autre monstre, celui d’un conte écrit en français au XVIIIe siècle, il y a plus de 250 ans. Il fait peur lui aussi. Lis bien comment il se conduit.',
+            es: 'Los oni son monstruos contra los que hay que luchar. Este es otro monstruo, el de un cuento escrito en francés en el siglo XVIII, hace más de 250 años. También da miedo. Fíjate bien en cómo se comporta.',
           },
         },
         {
@@ -393,8 +393,8 @@ export const SIXIEME_FRANCAIS_LE_CONTE_ET_SES_MONSTRES: Lesson = {
           language: 'fr',
           title: 'La Belle et la Bête',
           credit: {
-            fr: 'D’après le conte de Jeanne-Marie Leprince de Beaumont (XVIIIe siècle), raconté pour ce cours.',
-            es: 'Según el cuento de Jeanne-Marie Leprince de Beaumont (siglo XVIII), contado para este curso.',
+            fr: 'D’après le conte de Jeanne-Marie Leprince de Beaumont (1756), raconté pour ce cours.',
+            es: 'Según el cuento de Jeanne-Marie Leprince de Beaumont (1756), contado para este curso.',
           },
           paragraphs: [
             'Il était une fois un marchand qui avait trois filles. La plus jeune était si douce qu’on l’appelait la Belle. Avant un long voyage, il demanda à chacune ce qu’elle voulait. Les deux aînées réclamèrent des robes. La Belle ne voulut qu’une rose.',
@@ -1115,7 +1115,14 @@ export const SIXIEME_FRANCAIS_LE_CONTE_ET_SES_MONSTRES: Lesson = {
         fr: 'Quel mot français désigne ce que le héros part chercher ou accomplir ?',
         es: '¿Qué palabra francesa designa lo que el héroe sale a buscar o a lograr?',
       },
-      answers: ['quête', 'la quête', 'une quête', 'sa quête'],
+      answers: [
+        'quête',
+        'la quête',
+        'une quête',
+        'sa quête',
+        'quete',
+        'la quete',
+      ],
       hint: {
         fr: 'Ce mot figure dans le tableau des rôles.',
         es: 'Esa palabra aparece en la tabla de los papeles.',
@@ -1491,7 +1498,13 @@ export const SIXIEME_FRANCAIS_LE_CONTE_ET_SES_MONSTRES: Lesson = {
         fr: 'Comment appelle-t-on l’étape où le problème du conte est réglé ?',
         es: '¿Cómo se llama en francés la etapa en que se resuelve el problema del cuento?',
       },
-      answers: ['dénouement', 'le dénouement', 'un dénouement', 'denouement'],
+      answers: [
+        'dénouement',
+        'le dénouement',
+        'un dénouement',
+        'denouement',
+        'le denouement',
+      ],
       explanation: {
         fr: 'C’est le dénouement. Dans « Momotarō », le chef des oni se rend et rend le trésor.',
         es: 'Es el *dénouement* (desenlace). En « Momotarō », el jefe de los oni se rinde y devuelve el tesoro.',

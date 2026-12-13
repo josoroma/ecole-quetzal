@@ -638,7 +638,7 @@ export const SIXIEME_FRANCAIS_ACCORDS_ET_ORTHOGRAPHE: Lesson = {
               fr: 'Choisis le bon mot dans chaque trou.',
               es: 'Elige la palabra correcta en cada espacio.',
             },
-            text: 'Mes cousins {1} partis avec {2} chien. {3} les attend {4} midi.',
+            text: 'Mes cousins {1} partis avec Omar et {2} chien. {3} les attend {4} midi.',
             gaps: [
               { id: '1', options: ['son', 'sont'], answer: 1 },
               { id: '2', options: ['son', 'sont'], answer: 0 },
@@ -650,8 +650,8 @@ export const SIXIEME_FRANCAIS_ACCORDS_ET_ORTHOGRAPHE: Lesson = {
               es: 'Reemplaza cada palabra por su prueba: étaient, mon, il, avait.',
             },
             explanation: {
-              fr: '*Mes cousins étaient partis* : verbe, donc *sont*. *Avec mon chien* : déterminant, donc *son*. *Il les attend* : pronom, donc *On*. « Avait midi » ne veut rien dire : préposition, donc *à*.',
-              es: '*Mes cousins étaient partis*: verbo, entonces *sont*. *Avec mon chien*: determinante, entonces *son*. *Il les attend*: pronombre, entonces *On*. « Avait midi » no tiene sentido: preposición, entonces *à*.',
+              fr: '*Mes cousins étaient partis* : verbe, donc *sont*. *Omar et mon chien* : déterminant, donc *son* (le chien d’Omar). *Il les attend* : pronom, donc *On*. « Avait midi » ne veut rien dire : préposition, donc *à*.',
+              es: '*Mes cousins étaient partis*: verbo, entonces *sont*. *Omar et mon chien*: determinante, entonces *son* (el perro de Omar). *Il les attend*: pronombre, entonces *On*. « Avait midi » no tiene sentido: preposición, entonces *à*.',
             },
           },
         },
@@ -1243,7 +1243,7 @@ export const SIXIEME_FRANCAIS_ACCORDS_ET_ORTHOGRAPHE: Lesson = {
       id: 'participe-etre',
       front: {
         fr: 'Avec être, le participe passé s’accorde avec… ?',
-        es: 'Con être, el participio pasado concuerda con… ?',
+        es: 'Con être, ¿con qué concuerda el participio pasado?',
       },
       back: {
         fr: 'Le sujet : elles sont venues.',

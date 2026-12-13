@@ -50,8 +50,8 @@ export const SIXIEME_FRANCAIS_LA_FABLE: Lesson = {
           language: 'fr',
           title: 'Le Corbeau et le Renard (vers 1 à 9)',
           credit: {
-            fr: 'Jean de La Fontaine, « Fables », livre I, 1668.',
-            es: 'Jean de La Fontaine, « Fables », libro I, 1668.',
+            fr: 'Jean de La Fontaine, « Fables », livre I, fable 2, 1668.',
+            es: 'Jean de La Fontaine, « Fables », libro I, fábula 2, 1668.',
           },
           paragraphs: [
             'Maître Corbeau, sur un arbre perché,',
@@ -128,8 +128,8 @@ export const SIXIEME_FRANCAIS_LA_FABLE: Lesson = {
           language: 'fr',
           title: 'Le Corbeau et le Renard (vers 10 à 18)',
           credit: {
-            fr: 'Jean de La Fontaine, « Fables », livre I, 1668.',
-            es: 'Jean de La Fontaine, « Fables », libro I, 1668.',
+            fr: 'Jean de La Fontaine, « Fables », livre I, fable 2, 1668.',
+            es: 'Jean de La Fontaine, « Fables », libro I, fábula 2, 1668.',
           },
           paragraphs: [
             'À ces mots le Corbeau ne se sent pas de joie ;',
@@ -790,12 +790,12 @@ export const SIXIEME_FRANCAIS_LA_FABLE: Lesson = {
           kind: 'callout',
           tone: 'idee',
           title: {
-            fr: 'Le Corbeau ne dit pas un mot',
-            es: 'El Cuervo no dice ni una palabra',
+            fr: 'Le Corbeau ne parle jamais entre guillemets',
+            es: 'El Cuervo nunca habla entre comillas',
           },
           body: {
-            fr: 'Cherche une parole du Corbeau entre guillemets : il n’y en a aucune. Dans toute la fable, il ne fait qu’ouvrir le bec. Si tu joues la scène avec quelqu’un, celui qui fait le Corbeau montre tout par ses gestes : la fierté, puis la honte.',
-            es: 'Busca una frase del Cuervo entre comillas: no hay ninguna. En toda la fábula, lo único que hace es abrir el pico. Si representas la escena con alguien, quien hace de Cuervo lo muestra todo con sus gestos: el orgullo y después la vergüenza.',
+            fr: 'Cherche une parole du Corbeau entre guillemets : il n’y en a aucune. Il ouvre le bec pour chanter, et même son serment de la fin, c’est le narrateur qui le raconte. Si tu joues la scène avec quelqu’un, celui qui fait le Corbeau montre tout par ses gestes : la fierté, puis la honte.',
+            es: 'Busca una frase del Cuervo entre comillas: no hay ninguna. Abre el pico para cantar, y hasta su juramento del final lo cuenta el narrador. Si representas la escena con alguien, quien hace de Cuervo lo muestra todo con sus gestos: el orgullo y después la vergüenza.',
           },
         },
         {

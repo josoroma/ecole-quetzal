@@ -725,8 +725,8 @@ export const SIXIEME_FRANCAIS_LE_RECIT_D_AVENTURES: Lesson = {
               es: '« Viaje al centro de la Tierra », de Jules Verne (1864): un científico, su sobrino y un guía bajan por un volcán apagado de Islandia.',
             },
             {
-              fr: '« L’Île au trésor », de Robert Louis Stevenson (1883) : un jeune garçon part en bateau chercher le trésor caché d’un pirate.',
-              es: '« La isla del tesoro », de Robert Louis Stevenson (1883): un muchacho sale en barco a buscar el tesoro escondido de un pirata.',
+              fr: '« L’Île au trésor », de Robert Louis Stevenson (1883) : un jeune garçon part en bateau chercher le trésor caché d’un pirate. Avant de devenir un livre, le roman avait paru par épisodes dans un journal pour la jeunesse, en 1881 et 1882.',
+              es: '« La isla del tesoro », de Robert Louis Stevenson (1883): un muchacho sale en barco a buscar el tesoro escondido de un pirata. Antes de salir como libro, la novela se publicó por entregas en una revista juvenil, en 1881 y 1882.',
             },
           ],
         },

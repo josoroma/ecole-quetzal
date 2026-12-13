@@ -209,8 +209,8 @@ export const SIXIEME_FRANCAIS_LES_TEMPS_DU_RECIT: Lesson = {
         {
           kind: 'text',
           body: {
-            fr: 'Tu as appris le passé simple en CM2. Il sert surtout à l’écrit, dans les contes, les romans et les récits d’histoire. En 6e, tu l’écris à toutes les personnes.\n\nUne même voyelle revient dans les terminaisons d’un verbe : **a** pour les verbes en -er, **i** pour finir et beaucoup de verbes du 3e groupe, **u** pour être, avoir, pouvoir et vouloir, **in** pour venir.',
-            es: 'Aprendiste el *passé simple* en CM2 (último año de primaria). Se usa sobre todo por escrito, en los cuentos, las novelas y los relatos de historia. En la *sixième* (primer año de colegio), lo escribes en todas las personas.\n\nUna misma vocal vuelve en las terminaciones de un verbo: **a** para los verbos en -er, **i** para finir y muchos verbos del 3.er grupo, **u** para être, avoir, pouvoir y vouloir, **in** para venir.',
+            fr: 'Tu as appris le passé simple en CM2. Il sert surtout à l’écrit, dans les contes, les romans et les récits d’histoire. En 6e, tu le revois à toutes les personnes.\n\nUne même voyelle revient dans les terminaisons d’un verbe : **a** pour les verbes en -er, **i** pour finir et beaucoup de verbes du 3e groupe, **u** pour être, avoir, pouvoir et vouloir, **in** pour venir.',
+            es: 'Aprendiste el *passé simple* en CM2 (último año de primaria). Se usa sobre todo por escrito, en los cuentos, las novelas y los relatos de historia. En la *sixième* (primer año de colegio), lo repasas en todas las personas.\n\nUna misma vocal vuelve en las terminaciones de un verbo: **a** para los verbos en -er, **i** para finir y muchos verbos del 3.er grupo, **u** para être, avoir, pouvoir y vouloir, **in** para venir.',
           },
         },
         {
@@ -780,8 +780,8 @@ export const SIXIEME_FRANCAIS_LES_TEMPS_DU_RECIT: Lesson = {
         { id: 'cri', text: 'elle poussa un cri', category: 'evenement' },
       ],
       hint: {
-        fr: 'Regarde la terminaison de chaque verbe : -ait ou -aient, ou bien -a ?',
-        es: 'Mira la terminación de cada verbo: ¿-ait o -aient, o bien -a?',
+        fr: 'Regarde la terminaison de chaque verbe : -ait ou -aient (imparfait), ou bien -a ou -it (passé simple) ?',
+        es: 'Mira la terminación de cada verbo: ¿-ait o -aient (imparfait), o bien -a o -it (passé simple)?',
       },
       explanation: {
         fr: 'La chaleur, le vent et les enfants qui dorment forment le décor, à l’imparfait. Ana ouvre, l’oiseau entre, elle crie : trois événements au passé simple.',
