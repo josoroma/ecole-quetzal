@@ -104,8 +104,8 @@ export const CM2_METHODOLOGIE_MEMORISER_POUR_LONGTEMPS: Lesson = {
               es: '¿Qué pasó con esa tabla entre el lunes y el viernes?',
             },
             explanation: {
-              fr: 'Tomás savait sa table lundi : il est donc capable de l’apprendre. Elle s’est effacée parce qu’il ne s’en est pas servi pendant quatre jours. Une courte révision la fera revenir.',
-              es: 'Tomás se sabía la tabla el lunes: entonces es capaz de aprenderla. Se borró porque no la usó durante cuatro días. Un repaso corto la hará volver.',
+              fr: 'Tomás savait sa table lundi : il est donc capable de l’apprendre. Elle s’est en partie effacée parce qu’il ne s’en est pas servi pendant quatre jours. Une courte révision l’aidera à revenir.',
+              es: 'Tomás se sabía la tabla el lunes: entonces es capaz de aprenderla. Se borró en parte porque no la usó durante cuatro días. Un repaso corto la ayudará a volver.',
             },
           },
         },
@@ -133,8 +133,8 @@ export const CM2_METHODOLOGIE_MEMORISER_POUR_LONGTEMPS: Lesson = {
             es: 'Un experimento de 2006',
           },
           body: {
-            fr: 'En 2006, deux chercheurs américains, Henry Roediger et Jeffrey Karpicke, ont fait lire un texte à des étudiants. Un groupe l’a ensuite relu. L’autre a essayé de le rappeler sans le regarder.\n\nCinq minutes plus tard, le groupe qui avait relu réussissait mieux. Deux jours plus tard, puis une semaine plus tard, c’était l’inverse : ceux qui s’étaient testés se souvenaient de plus de choses. Ceux qui avaient relu étaient pourtant les plus sûrs d’eux.',
-            es: 'En 2006, dos investigadores estadounidenses, Henry Roediger y Jeffrey Karpicke, pidieron a unos estudiantes que leyeran un texto. Luego un grupo lo releyó. El otro trató de recordarlo sin mirarlo.\n\nCinco minutos después, al grupo que había releído le iba mejor. Dos días después, y luego una semana después, fue al revés: los que se habían puesto a prueba recordaban más cosas. Sin embargo, los que habían releído eran los más seguros de sí mismos.',
+            fr: 'En 2006, deux chercheurs américains, Henry Roediger et Jeffrey Karpicke, ont fait lire un texte à des étudiants. Un groupe l’a ensuite relu. L’autre a essayé de le rappeler sans le regarder.\n\nCinq minutes plus tard, le groupe qui avait relu réussissait mieux. Deux jours plus tard, puis une semaine plus tard, c’était l’inverse : ceux qui s’étaient testés se souvenaient de plus de choses. Dans une seconde expérience, ceux qui avaient seulement relu étaient pourtant les plus sûrs de bien se souvenir.',
+            es: 'En 2006, dos investigadores estadounidenses, Henry Roediger y Jeffrey Karpicke, pidieron a unos estudiantes que leyeran un texto. Luego un grupo lo releyó. El otro trató de recordarlo sin mirarlo.\n\nCinco minutos después, al grupo que había releído le iba mejor. Dos días después, y luego una semana después, fue al revés: los que se habían puesto a prueba recordaban más cosas. Sin embargo, en un segundo experimento, los que solo habían releído eran los más seguros de que iban a recordar.',
           },
         },
         {
@@ -173,8 +173,8 @@ export const CM2_METHODOLOGIE_MEMORISER_POUR_LONGTEMPS: Lesson = {
         {
           kind: 'table',
           caption: {
-            fr: 'Sept des dix techniques d’étude classées en 2013 par John Dunlosky et quatre autres chercheurs',
-            es: 'Siete de las diez técnicas de estudio clasificadas en 2013 por John Dunlosky y otros cuatro investigadores',
+            fr: 'Quelques-unes des dix techniques d’étude classées en 2013 par John Dunlosky et quatre autres chercheurs',
+            es: 'Algunas de las diez técnicas de estudio clasificadas en 2013 por John Dunlosky y otros cuatro investigadores',
           },
           headers: [
             { fr: 'Technique', es: 'Técnica' },
@@ -1184,8 +1184,8 @@ export const CM2_METHODOLOGIE_MEMORISER_POUR_LONGTEMPS: Lesson = {
       id: 'quiz-surs',
       kind: 'choice',
       prompt: {
-        fr: 'Dans l’expérience de Roediger et Karpicke, quel groupe était le plus sûr de lui ?',
-        es: 'En el experimento de Roediger y Karpicke, ¿qué grupo estaba más seguro de sí mismo?',
+        fr: 'Dans l’étude de Roediger et Karpicke, quel groupe était le plus sûr de lui ?',
+        es: 'En el estudio de Roediger y Karpicke, ¿qué grupo estaba más seguro de sí mismo?',
       },
       options: [
         {

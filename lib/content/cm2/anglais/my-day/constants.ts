@@ -641,7 +641,7 @@ export const CM2_ANGLAIS_MY_DAY: Lesson = {
               },
               {
                 speaker: 'Ben',
-                text: 'I get up at half past six. My school is far.',
+                text: 'I get up at half past six. My school is far away.',
                 translation: {
                   fr: 'Je me lève à six heures et demie. Mon école est loin.',
                   es: 'Me levanto a las seis y media. Mi escuela queda lejos.',

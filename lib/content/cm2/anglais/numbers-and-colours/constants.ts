@@ -348,7 +348,7 @@ export const CM2_ANGLAIS_NUMBERS_AND_COLOURS: Lesson = {
           kind: 'text',
           body: {
             fr: 'Pour compter des objets, tu demandes **How many…?** suivi du nom au pluriel : « How many pencils? » La réponse donne le nombre : « Three pencils. »\n\nLe pluriel se forme en ajoutant **-s** au nom : « one pen », « two pens ». En français, le -s du pluriel est muet. En anglais, il se prononce.',
-            es: 'Para contar objetos preguntas **How many…?** seguido del sustantivo en plural: « How many pencils? » La respuesta da el número: « Three pencils. »\n\nEl plural se forma añadiendo **-s** al sustantivo: « one pen », « two pens ». Después de una consonante también se añade solo -s: « pencils », y no « penciles ».',
+            es: 'Para contar objetos preguntas **How many…?** seguido del sustantivo en plural: « How many pencils? » La respuesta da el número: « Three pencils. »\n\nEl plural se forma añadiendo **-s** al sustantivo: « one pen », « two pens ». Después de la mayoría de las consonantes también se añade solo -s: « pencils », y no « penciles ».',
           },
         },
         {

@@ -374,8 +374,8 @@ export const CM2_ANGLAIS_FOOD_AND_LIKES: Lesson = {
             es: 'Tu turno: una encuesta en casa',
           },
           body: {
-            fr: 'Choisis trois aliments. Pose la question à trois personnes de ta maison, en anglais : « Do you like fish? » Si elles ne parlent pas anglais, apprends-leur d’abord à répondre « Yes, I do » ou « No, I don’t ».\n\nNote leurs réponses dans un tableau. Raconte ensuite les résultats à voix haute avec **likes** : « My sister likes rice. »',
-            es: 'Elige tres alimentos. Hazles la pregunta en inglés a tres personas de tu casa: « Do you like fish? » Si no hablan inglés, enséñales primero a responder « Yes, I do » o « No, I don’t ».\n\nAnota sus respuestas en una tabla. Después cuenta los resultados en voz alta con **likes**: « My sister likes rice. »',
+            fr: 'Choisis trois aliments. Pose la question à trois personnes de ta maison, en anglais : « Do you like fish? » Si elles ne parlent pas anglais, apprends-leur d’abord à répondre « Yes, I do » ou « No, I don’t ».\n\nNote leurs réponses dans un tableau. Raconte ensuite les résultats à voix haute. Quand tu parles d’une autre personne (he, she, ta sœur), « like » prend un -s : **likes**. « My sister likes rice. »',
+            es: 'Elige tres alimentos. Hazles la pregunta en inglés a tres personas de tu casa: « Do you like fish? » Si no hablan inglés, enséñales primero a responder « Yes, I do » o « No, I don’t ».\n\nAnota sus respuestas en una tabla. Después cuenta los resultados en voz alta. Cuando hablas de otra persona (he, she, tu hermana), « like » lleva -s: **likes**. « My sister likes rice. »',
           },
         },
         {
@@ -873,8 +873,8 @@ export const CM2_ANGLAIS_FOOD_AND_LIKES: Lesson = {
       },
       answer: false,
       hint: {
-        fr: 'Regarde l’encadré « attention » de la section sur « I like ».',
-        es: 'Mira el recuadro de « cuidado » en la sección de « I like ».',
+        fr: 'Relis l’encadré qui parle de « the », dans la section sur « I like ».',
+        es: 'Vuelve a leer el recuadro que habla de « the », en la sección de « I like ».',
       },
       explanation: {
         fr: 'Faux. Pour parler des bananes en général, pas de « the » : « I like bananas ».',

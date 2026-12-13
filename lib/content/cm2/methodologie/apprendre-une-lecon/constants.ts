@@ -450,7 +450,7 @@ export const CM2_METHODOLOGIE_APPRENDRE_UNE_LECON: Lesson = {
           },
           body: {
             fr: 'En 2006, Nicholas Cepeda et quatre autres chercheurs ont rassemblé 317 expériences. Des révisions espacées dans le temps y font retenir plus longtemps que des révisions groupées en une fois.',
-            es: 'En 2006, Nicholas Cepeda y otros cuatro investigadores reunieron 317 experimentos. Ahí, los repasos espaciados en el tiempo hacen recordar más que los repasos agrupados en una sola vez.',
+            es: 'En 2006, Nicholas Cepeda y otros cuatro investigadores reunieron 317 experimentos. Ahí, los repasos espaciados en el tiempo hacen recordar más tiempo que los repasos agrupados en una sola vez.',
           },
         },
         {
@@ -503,8 +503,8 @@ export const CM2_METHODOLOGIE_APPRENDRE_UNE_LECON: Lesson = {
               es: 'Busca el plan en el que los regresos son cortos y están separados por días.',
             },
             explanation: {
-              fr: 'Trois retours courts, espacés d’un à trois jours, font tenir la leçon jusqu’au lundi. Sans retour, elle s’efface. Une heure la veille groupe tout sur un seul moment.',
-              es: 'Tres regresos cortos, separados por uno a tres días, hacen durar la lección hasta el lunes. Sin regresos, se borra. Una hora la víspera agrupa todo en un solo momento.',
+              fr: 'Trois retours courts, espacés d’un à trois jours, aident la leçon à tenir jusqu’au lundi. Sans retour, une partie s’efface. Une heure la veille groupe tout sur un seul moment.',
+              es: 'Tres regresos cortos, separados por uno a tres días, ayudan a que la lección dure hasta el lunes. Sin regresos, una parte se borra. Una hora la víspera agrupa todo en un solo momento.',
             },
           },
         },
@@ -1282,8 +1282,8 @@ export const CM2_METHODOLOGIE_APPRENDRE_UNE_LECON: Lesson = {
         es: 'Busca el plan que avanza por trozos pequeños y vuelve cada día a lo que ya se sabe.',
       },
       explanation: {
-        fr: 'De lundi à jeudi, 4 jours × 2 vers = 8 vers. Chaque jour, Inès récite d’abord ce qu’elle sait : elle se teste et elle espace. Les autres plans relisent ou recopient une seule fois.',
-        es: 'De lunes a jueves, 4 días × 2 versos = 8 versos. Cada día, Inès recita primero lo que sabe: se pone a prueba y espacia. Los otros planes releen o copian una sola vez.',
+        fr: 'De lundi à jeudi, 4 jours × 2 vers = 8 vers. Chaque jour, Inès récite d’abord ce qu’elle sait : elle se teste et elle espace. Les autres plans groupent tout en un soir, s’arrêtent dès lundi ou n’apprennent qu’une partie du poème.',
+        es: 'De lunes a jueves, 4 días × 2 versos = 8 versos. Cada día, Inès recita primero lo que sabe: se pone a prueba y espacia. Los otros planes juntan todo en una sola noche, se detienen el lunes o aprenden solo una parte del poema.',
       },
     },
     {
@@ -1452,8 +1452,8 @@ export const CM2_METHODOLOGIE_APPRENDRE_UNE_LECON: Lesson = {
       ],
       answer: 'trois-dates',
       explanation: {
-        fr: 'Trois retours courts et espacés font tenir la leçon. Sans retour, elle s’efface. La veille seulement, tout est groupé sur un seul moment.',
-        es: 'Tres regresos cortos y espaciados hacen durar la lección. Sin regresos, se borra. Solo la víspera, todo queda agrupado en un solo momento.',
+        fr: 'Trois retours courts et espacés aident la leçon à tenir. Sans retour, une partie s’efface. La veille seulement, tout est groupé sur un seul moment.',
+        es: 'Tres regresos cortos y espaciados ayudan a que la lección dure. Sin regresos, una parte se borra. Solo la víspera, todo queda agrupado en un solo momento.',
       },
     },
     {

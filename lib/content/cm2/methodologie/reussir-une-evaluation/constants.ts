@@ -103,8 +103,8 @@ export const CM2_METHODOLOGIE_REUSSIR_UNE_EVALUATION: Lesson = {
             es: 'La separación que conviene para una semana',
           },
           body: {
-            fr: 'En 2008, Nicholas Cepeda et son équipe ont testé plus de 1 350 personnes. Pour un contrôle passé une semaine plus tard, le meilleur écart entre deux révisions était d’un à trois jours environ. Le plan de Samuel laisse deux jours entre ses séances.',
-            es: 'En 2008, Nicholas Cepeda y su equipo pusieron a prueba a más de 1 350 personas. Para un examen hecho una semana después, la mejor separación entre dos repasos era de uno a tres días aproximadamente. El plan de Samuel deja dos días entre sus sesiones.',
+            fr: 'En 2008, Nicholas Cepeda et son équipe ont testé plus de 1 350 personnes. Pour un contrôle passé une semaine plus tard, le meilleur écart entre deux révisions était d’un à trois jours environ. Le plan de Samuel laisse un ou deux jours entre ses séances.',
+            es: 'En 2008, Nicholas Cepeda y su equipo pusieron a prueba a más de 1 350 personas. Para un examen hecho una semana después, la mejor separación entre dos repasos era de uno a tres días aproximadamente. El plan de Samuel deja uno o dos días entre sus sesiones.',
           },
         },
         {
@@ -380,8 +380,8 @@ export const CM2_METHODOLOGIE_REUSSIR_UNE_EVALUATION: Lesson = {
             es: 'Dónde se esconden los errores de ortografía',
           },
           body: {
-            fr: 'Le ministère français de l’Éducation nationale fait écrire la même dictée à des élèves de CM2 depuis 1987. En 2021, les erreurs de mots étaient rares. La difficulté principale venait des accords : le verbe avec son sujet, les mots du groupe nominal, le participe passé. Ta relecture a donc plus de chances de trouver une erreur dans les accords.',
-            es: 'El Ministerio de Educación francés hace escribir el mismo dictado a alumnos de CM2 desde 1987. En 2021, los errores en las palabras eran raros. La dificultad principal venía de las concordancias: el verbo con su sujeto, las palabras del grupo nominal, el participio pasado. Por eso tu relectura tiene más posibilidades de encontrar un error en las concordancias.',
+            fr: 'Le ministère français de l’Éducation nationale a fait écrire la même dictée à des élèves de CM2 en 1987, 2007, 2015 et 2021. En 2021, les erreurs sur l’orthographe des mots restaient les moins nombreuses. La difficulté principale venait des accords : le verbe avec son sujet, les mots du groupe nominal, le participe passé. Ta relecture a donc plus de chances de trouver une erreur dans les accords.',
+            es: 'El Ministerio de Educación francés hizo escribir el mismo dictado a alumnos de CM2 en 1987, 2007, 2015 y 2021. En 2021, los errores en la ortografía de las palabras seguían siendo los menos numerosos. La dificultad principal venía de las concordancias: el verbo con su sujeto, las palabras del grupo nominal, el participio pasado. Por eso tu relectura tiene más posibilidades de encontrar un error en las concordancias.',
           },
         },
         {

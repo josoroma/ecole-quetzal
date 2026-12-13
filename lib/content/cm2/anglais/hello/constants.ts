@@ -81,8 +81,8 @@ export const CM2_ANGLAIS_HELLO: Lesson = {
             [
               'Good night',
               {
-                fr: "le soir, avant d'aller dormir",
-                es: 'por la noche, antes de ir a dormir',
+                fr: "le soir, en partant ou avant d'aller dormir",
+                es: 'por la noche, al irte o antes de ir a dormir',
               },
               { fr: 'Bonne nuit', es: 'Buenas noches' },
             ],
@@ -101,7 +101,7 @@ export const CM2_ANGLAIS_HELLO: Lesson = {
             es: '« Buenas noches » son dos expresiones en inglés',
           },
           body: {
-            fr: "En français, « bonjour » sert du matin jusqu'à la fin de l'après-midi. En anglais, tu changes à midi : « Good morning » le matin, « Good afternoon » l'après-midi.\n\n« Good night » se dit seulement pour aller dormir, comme « bonne nuit ».",
+            fr: "En français, « bonjour » sert du matin jusqu'à la fin de l'après-midi. En anglais, tu changes à midi : « Good morning » le matin, « Good afternoon » l'après-midi.\n\n« Good night » ne sert jamais à saluer en arrivant. Il se dit en partant le soir ou avant d'aller dormir, comme « bonne nuit ».",
             es: 'En español, « buenas noches » sirve para llegar y para despedirse. En inglés hay dos expresiones: « Good evening » cuando llegas y « Good night » cuando te vas a dormir.\n\nSi saludas con « Good night », la otra persona entiende que ya te vas.',
           },
         },
@@ -305,7 +305,7 @@ export const CM2_ANGLAIS_HELLO: Lesson = {
             },
             text: "Hello, I'm Malik. I {1} in Dakar. I'm {2}, thank you.",
             gaps: [
-              { id: '1', options: ['live', 'am', 'have'], answer: 0 },
+              { id: '1', options: ['live', 'is', 'have'], answer: 0 },
               { id: '2', options: ['fine', 'live', 'name'], answer: 0 },
             ],
             hint: {
@@ -901,7 +901,7 @@ export const CM2_ANGLAIS_HELLO: Lesson = {
       gaps: [
         { id: '1', options: ['name', 'am', 'old'], answer: 0 },
         { id: '2', options: ['am', 'have', 'is'], answer: 0 },
-        { id: '3', options: ['live', 'am', 'name'], answer: 0 },
+        { id: '3', options: ['live', 'have', 'name'], answer: 0 },
       ],
       hint: {
         fr: 'Une phrase donne le nom, une autre l’âge, la dernière la ville.',
