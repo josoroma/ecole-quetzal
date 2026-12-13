@@ -275,8 +275,8 @@ export const SIXIEME_HISTOIRE_GEO_PALEOLITHIQUE_NEOLITHIQUE: Lesson = {
             es: 'Los neandertales, otros humanos',
           },
           body: {
-            fr: 'Les **Néandertaliens** vivaient en Europe et dans l’ouest de l’Asie. Ils taillaient des outils, maîtrisaient le feu et enterraient certains de leurs morts. Ils ont rencontré des *Homo sapiens* et ont parfois eu des enfants avec eux : les chercheurs le lisent dans l’ADN conservé dans des os.\n\nIls disparaissent il y a environ 40 000 ans. Personne ne sait exactement pourquoi.',
-            es: 'Los **neandertales** (*Néandertaliens*) vivían en Europa y en el oeste de Asia. Tallaban herramientas, dominaban el fuego y enterraban a algunos de sus muertos. Se encontraron con *Homo sapiens* y a veces tuvieron hijos con ellos: los investigadores lo leen en el ADN conservado en algunos huesos.\n\nDesaparecen hace unos 40 000 años. Nadie sabe exactamente por qué.',
+            fr: 'Les **Néandertaliens** vivaient en Europe et dans une partie de l’Asie. Ils taillaient des outils, maîtrisaient le feu et enterraient certains de leurs morts. Ils ont rencontré des *Homo sapiens* et ont parfois eu des enfants avec eux : les chercheurs le lisent dans l’ADN conservé dans des os.\n\nIls disparaissent il y a environ 40 000 ans. Personne ne sait exactement pourquoi.',
+            es: 'Los **neandertales** (*Néandertaliens*) vivían en Europa y en una parte de Asia. Tallaban herramientas, dominaban el fuego y enterraban a algunos de sus muertos. Se encontraron con *Homo sapiens* y a veces tuvieron hijos con ellos: los investigadores lo leen en el ADN conservado en algunos huesos.\n\nDesaparecen hace unos 40 000 años. Nadie sabe exactamente por qué.',
           },
         },
         {
@@ -295,8 +295,8 @@ export const SIXIEME_HISTOIRE_GEO_PALEOLITHIQUE_NEOLITHIQUE: Lesson = {
               es: '**Australia**: algunos grupos llegan por mar hace al menos 50 000 años.',
             },
             {
-              fr: '**Europe** : *Homo sapiens* y est présent il y a environ 45 000 ans.',
-              es: '**Europa**: *Homo sapiens* está presente allí hace unos 45 000 años.',
+              fr: '**Europe** : *Homo sapiens* y est présent il y a au moins 45 000 ans.',
+              es: '**Europa**: *Homo sapiens* está presente allí hace al menos 45 000 años.',
             },
             {
               fr: '**Amérique** : c’est le dernier continent peuplé, il y a au moins 15 000 ans. Les chercheurs discutent encore de la date.',
@@ -499,8 +499,8 @@ export const SIXIEME_HISTOIRE_GEO_PALEOLITHIQUE_NEOLITHIQUE: Lesson = {
         {
           kind: 'text',
           body: {
-            fr: 'Il y a environ 12 000 ans, le climat de la Terre se réchauffe. Au **Proche-Orient**, une région d’Asie située à l’est de la mer Méditerranée, des groupes commencent à semer les graines qu’ils récoltaient. Puis ils gardent près d’eux des animaux qu’ils chassaient.\n\nPeu à peu, les plantes et les animaux changent : les humains choisissent les épis les plus gros, les bêtes les plus calmes. C’est la **domestication**. Elle prend des centaines d’années. Avec elle commence le **Néolithique**, mot qui veut dire « pierre nouvelle ».',
-            es: 'Hace unos 12 000 años, el clima de la Tierra se vuelve más cálido. En el **Cercano Oriente** (*Proche-Orient*), una región de Asia situada al este del mar Mediterráneo, algunos grupos empiezan a sembrar las semillas que recogían. Después mantienen cerca de ellos a animales que antes cazaban.\n\nPoco a poco, las plantas y los animales cambian: los humanos eligen las espigas más grandes, los animales más mansos. Es la **domesticación**. Toma cientos de años. Con ella empieza el **Neolítico** (*Néolithique*), palabra que quiere decir «piedra nueva».',
+            fr: 'Il y a environ 12 000 ans, le climat de la Terre se réchauffe. Au **Proche-Orient**, une région d’Asie située à l’est de la mer Méditerranée, des groupes commencent à semer les graines qu’ils récoltaient. Puis ils gardent près d’eux des animaux qu’ils chassaient.\n\nPeu à peu, les plantes et les animaux changent : les humains choisissent les épis les plus gros, les bêtes les plus calmes. C’est la **domestication**. Elle prend des milliers d’années. Avec elle commence le **Néolithique**, mot qui veut dire « pierre nouvelle ».',
+            es: 'Hace unos 12 000 años, el clima de la Tierra se vuelve más cálido. En el **Cercano Oriente** (*Proche-Orient*), una región de Asia situada al este del mar Mediterráneo, algunos grupos empiezan a sembrar las semillas que recogían. Después mantienen cerca de ellos a animales que antes cazaban.\n\nPoco a poco, las plantas y los animales cambian: los humanos eligen las espigas más grandes, los animales más mansos. Es la **domesticación**. Toma miles de años. Con ella empieza el **Neolítico** (*Néolithique*), palabra que quiere decir «piedra nueva».',
           },
         },
         {
@@ -676,8 +676,8 @@ export const SIXIEME_HISTOIRE_GEO_PALEOLITHIQUE_NEOLITHIQUE: Lesson = {
         {
           kind: 'text',
           body: {
-            fr: 'Les villageois du Néolithique construisent aussi les premiers grands monuments. En Europe de l’Ouest, ils dressent d’énormes pierres, les **mégalithes**. Un menhir est une pierre dressée ; un dolmen est une tombe faite de grandes dalles.\n\nÀ Carnac, en Bretagne, des milliers de menhirs sont alignés depuis plus de 6 000 ans. Déplacer de tels blocs demandait le travail de tout un groupe, bien organisé.',
-            es: 'Los aldeanos del Neolítico también construyen los primeros grandes monumentos. En Europa occidental levantan piedras enormes, los **megalitos** (*mégalithes*). Un menhir es una piedra puesta de pie; un dolmen es una tumba hecha con grandes losas.\n\nEn Carnac, en Bretaña, miles de menhires están alineados desde hace más de 6 000 años. Mover esos bloques exigía el trabajo de todo un grupo, bien organizado.',
+            fr: 'Les villageois du Néolithique construisent aussi les premiers grands monuments. En Europe de l’Ouest, ils dressent d’énormes pierres, les **mégalithes**. Un menhir est une pierre dressée ; un dolmen est une tombe faite de grandes dalles.\n\nÀ Carnac, en Bretagne, des milliers de menhirs sont alignés depuis plus de 5 000 ans. Déplacer de tels blocs demandait le travail de tout un groupe, bien organisé.',
+            es: 'Los aldeanos del Neolítico también construyen los primeros grandes monumentos. En Europa occidental levantan piedras enormes, los **megalitos** (*mégalithes*). Un menhir es una piedra puesta de pie; un dolmen es una tumba hecha con grandes losas.\n\nEn Carnac, en Bretaña, miles de menhires están alineados desde hace más de 5 000 años. Mover esos bloques exigía el trabajo de todo un grupo, bien organizado.',
           },
         },
         {
@@ -732,8 +732,8 @@ export const SIXIEME_HISTOIRE_GEO_PALEOLITHIQUE_NEOLITHIQUE: Lesson = {
                   es: 'Menhires de Carnac',
                 },
                 detail: {
-                  fr: 'Dressés il y a plus de 6 000 ans, en Bretagne.',
-                  es: 'Levantados hace más de 6 000 años, en Bretaña.',
+                  fr: 'En Bretagne. Les plus anciens sont dressés vers 4500 avant J.-C.',
+                  es: 'En Bretaña. Los más antiguos se levantan hacia 4500 a. C.',
                 },
               },
               {
@@ -1379,8 +1379,8 @@ export const SIXIEME_HISTOIRE_GEO_PALEOLITHIQUE_NEOLITHIQUE: Lesson = {
       },
       answer: false,
       explanation: {
-        fr: 'Faux. Homo sapiens apparaît en Afrique il y a environ 300 000 ans. Il n’arrive en Europe que bien plus tard, il y a environ 45 000 ans.',
-        es: 'Falso. Homo sapiens aparece en África hace unos 300 000 años. Llega a Europa mucho más tarde, hace unos 45 000 años.',
+        fr: 'Faux. Homo sapiens apparaît en Afrique il y a environ 300 000 ans. Il n’arrive en Europe que bien plus tard, il y a au moins 45 000 ans.',
+        es: 'Falso. Homo sapiens aparece en África hace unos 300 000 años. Llega a Europa mucho más tarde, hace al menos 45 000 años.',
       },
     },
     {
@@ -1394,8 +1394,8 @@ export const SIXIEME_HISTOIRE_GEO_PALEOLITHIQUE_NEOLITHIQUE: Lesson = {
         {
           id: 'espece',
           text: {
-            fr: 'Une autre espèce humaine, qui vivait en Europe et dans l’ouest de l’Asie',
-            es: 'Otra especie humana, que vivía en Europa y en el oeste de Asia',
+            fr: 'Une autre espèce humaine, qui vivait en Europe et dans une partie de l’Asie',
+            es: 'Otra especie humana, que vivía en Europa y en una parte de Asia',
           },
         },
         {

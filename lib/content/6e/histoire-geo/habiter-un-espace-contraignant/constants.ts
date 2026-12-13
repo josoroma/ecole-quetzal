@@ -266,20 +266,20 @@ export const SIXIEME_HISTOIRE_GEO_HABITER_UN_ESPACE_CONTRAIGNANT: Lesson = {
             },
             unit: { fr: 'mm par an', es: 'mm al año' },
             data: [
-              { label: 'Tamanrasset (Sahara)', value: 50 },
+              { label: 'Tamanrasset (Sahara)', value: 60 },
               {
                 label: { fr: 'Paris (France)', es: 'París (Francia)' },
-                value: 650,
+                value: 630,
               },
               {
                 label: { fr: 'Manaus (Amazonie)', es: 'Manaos (Amazonia)' },
-                value: 2300,
+                value: 2400,
               },
             ],
           },
           caption: {
-            fr: 'Un millimètre de pluie, c’est un litre d’eau tombé sur un mètre carré. Manaus reçoit plus de 40 fois plus de pluie que Tamanrasset.',
-            es: 'Un milímetro de lluvia es un litro de agua caído sobre un metro cuadrado. Manaos recibe más de 40 veces más lluvia que Tamanrasset.',
+            fr: 'Un millimètre de pluie, c’est un litre d’eau tombé sur un mètre carré. Manaus reçoit environ 40 fois plus de pluie que Tamanrasset.',
+            es: 'Un milímetro de lluvia es un litro de agua caído sobre un metro cuadrado. Manaos recibe unas 40 veces más lluvia que Tamanrasset.',
           },
         },
         {
@@ -485,8 +485,8 @@ export const SIXIEME_HISTOIRE_GEO_HABITER_UN_ESPACE_CONTRAIGNANT: Lesson = {
                 es: 'islas muy bajas, que el mar puede cubrir',
               },
               {
-                fr: 'un quart du pays sous le niveau de la mer',
-                es: 'una cuarta parte del país bajo el nivel del mar',
+                fr: 'environ un quart du pays sous le niveau de la mer',
+                es: 'cerca de una cuarta parte del país bajo el nivel del mar',
               },
             ],
             [
@@ -978,8 +978,8 @@ export const SIXIEME_HISTOIRE_GEO_HABITER_UN_ESPACE_CONTRAIGNANT: Lesson = {
         es: 'Compara las barras del gráfico de lluvia.',
       },
       explanation: {
-        fr: 'Environ 50 mm par an à Tamanrasset, 650 mm à Paris et 2 300 mm à Manaus.',
-        es: 'Unos 50 mm al año en Tamanrasset, 650 mm en París y 2 300 mm en Manaos.',
+        fr: 'Environ 60 mm par an à Tamanrasset, 630 mm à Paris et 2 400 mm à Manaus.',
+        es: 'Unos 60 mm al año en Tamanrasset, 630 mm en París y 2 400 mm en Manaos.',
       },
     },
     {

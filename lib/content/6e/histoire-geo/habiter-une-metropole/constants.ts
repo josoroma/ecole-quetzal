@@ -150,8 +150,8 @@ export const SIXIEME_HISTOIRE_GEO_HABITER_UNE_METROPOLE: Lesson = {
           lab: {
             id: 'bar-chart',
             title: {
-              fr: 'Habitants de Paris et de Mexico (nombres arrondis, recensements de 2020 et 2021)',
-              es: 'Habitantes de París y de Ciudad de México (cifras redondeadas, censos de 2020 y 2021)',
+              fr: 'Habitants de Paris et de Mexico (nombres arrondis : recensement de 2020 pour Mexico, de 2023 pour Paris)',
+              es: 'Habitantes de París y de Ciudad de México (cifras redondeadas: censo de 2020 para México y de 2023 para París)',
             },
             unit: { fr: 'millions d’habitants', es: 'millones de habitantes' },
             data: [
@@ -649,7 +649,7 @@ export const SIXIEME_HISTOIRE_GEO_HABITER_UNE_METROPOLE: Lesson = {
               { fr: 'Trouver assez d’eau', es: 'Conseguir suficiente agua' },
               {
                 fr: 'l’eau vient de rivières et de nappes sous la terre',
-                es: 'el agua viene de ríos y de mantos bajo la tierra',
+                es: 'el agua viene de ríos y del subsuelo',
               },
               {
                 fr: 'on pompe tant d’eau sous la ville que le sol s’enfonce ; une partie de l’eau vient de loin, par-dessus les montagnes',

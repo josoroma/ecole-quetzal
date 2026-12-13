@@ -164,7 +164,7 @@ export const SIXIEME_METHODOLOGIE_BIENVENUE_AU_COLLEGE: Lesson = {
             answer: false,
             hint: {
               fr: 'Relis la première ligne du tableau, colonne « En 6e ».',
-              es: 'Vuelve a leer la primera fila de la tabla, columna « En sixième ».',
+              es: 'Vuelve a leer la primera fila de la tabla, columna «En sixième».',
             },
             explanation: {
               fr: 'Faux. Chaque matière a en général son professeur, et la salle change souvent d’un cours à l’autre.',
@@ -306,10 +306,17 @@ export const SIXIEME_METHODOLOGIE_BIENVENUE_AU_COLLEGE: Lesson = {
               fr: 'D’après l’exemple, dans quelle salle Nour a-t-elle cours d’anglais le lundi ?',
               es: 'Según el ejemplo, ¿en qué aula tiene Nour la clase de inglés el lunes?',
             },
-            answers: ['A04', 'A 04', 'salle A04'],
+            answers: [
+              'A04',
+              'A 04',
+              'salle A04',
+              'la salle A04',
+              'aula A04',
+              'el aula A04',
+            ],
             hint: {
               fr: 'Cherche la ligne « Anglais », puis lis la dernière colonne.',
-              es: 'Busca la fila « Inglés » y lee la última columna.',
+              es: 'Busca la fila «Inglés» y lee la última columna.',
             },
             explanation: {
               fr: 'Le cours d’anglais commence à 10 h 15, en salle A04. Nour change de salle après la récréation.',
@@ -343,7 +350,7 @@ export const SIXIEME_METHODOLOGIE_BIENVENUE_AU_COLLEGE: Lesson = {
             {
               text: {
                 fr: 'Mardi, la professeure de maths dit : « Pour jeudi, exercices 3 et 4 page 52. »',
-                es: 'El martes, la profesora de matemáticas dice: « Para el jueves, ejercicios 3 y 4 de la página 52. »',
+                es: 'El martes, la profesora de matemáticas dice: «Para el jueves, ejercicios 3 y 4 de la página 52.»',
               },
             },
             {
@@ -355,7 +362,7 @@ export const SIXIEME_METHODOLOGIE_BIENVENUE_AU_COLLEGE: Lesson = {
             {
               text: {
                 fr: 'Tu écris la matière, puis le travail précis : « Maths : ex. 3 et 4 p. 52 ».',
-                es: 'Escribes la materia y luego el trabajo preciso: « Mate: ej. 3 y 4 p. 52 ».',
+                es: 'Escribes la materia y luego el trabajo preciso: «Mate: ej. 3 y 4 p. 52».',
               },
             },
             {
@@ -375,7 +382,7 @@ export const SIXIEME_METHODOLOGIE_BIENVENUE_AU_COLLEGE: Lesson = {
           },
           body: {
             fr: 'Si tu notes le devoir mardi à la page de mardi, tu ne le revois pas mercredi soir en préparant jeudi. C’est ainsi qu’un devoir se perd.\n\nPour un travail long, comme un exposé, écris aussi des rappels les jours d’avant : « chercher les documents », « écrire le plan ».',
-            es: 'Si anotas la tarea el martes en la página del martes, no la vuelves a ver el miércoles en la noche al preparar el jueves. Así es como se pierde una tarea.\n\nPara un trabajo largo, como una exposición, escribe también recordatorios los días anteriores: « buscar los documentos », « escribir el plan ».',
+            es: 'Si anotas la tarea el martes en la página del martes, no la vuelves a ver el miércoles en la noche al preparar el jueves. Así es como se pierde una tarea.\n\nPara un trabajo largo, como una exposición, escribe también recordatorios los días anteriores: «buscar los documentos», «escribir el plan».',
           },
         },
         {
@@ -508,8 +515,8 @@ export const SIXIEME_METHODOLOGIE_BIENVENUE_AU_COLLEGE: Lesson = {
             es: 'El cuaderno de comunicaciones y el reglamento',
           },
           body: {
-            fr: 'Le **carnet de correspondance** relie le collège et ta famille : les adultes du collège y écrivent, tes parents y signent. Tu dois l’avoir à chaque cours, avec ton matériel.\n\nLe **règlement intérieur** dit les droits et les devoirs de chacun. En France, en 2026, le téléphone portable est interdit dans l’enceinte du collège, sauf besoin de santé ou de handicap (service-public.fr).',
-            es: 'El *carnet de correspondance* une el colegio y tu familia: los adultos del colegio escriben en él y tus padres lo firman. Tienes que llevarlo a cada clase, con tu material.\n\nEl *règlement intérieur* (**reglamento interno**) dice los derechos y los deberes de cada uno. En Francia, en 2026, el celular está prohibido dentro del colegio, salvo por necesidades de salud o de discapacidad (service-public.fr).',
+            fr: 'Le **carnet de correspondance** relie le collège et ta famille : les adultes du collège y écrivent, tes parents y signent. Tu dois l’avoir à chaque cours, avec ton matériel.\n\nLe **règlement intérieur** dit les droits et les devoirs de chacun. En France, en 2026, les élèves n’ont pas le droit d’utiliser leur téléphone portable dans le collège, sauf besoin lié à la santé ou à un handicap (service-public.fr).',
+            es: 'El *carnet de correspondance* une el colegio y tu familia: los adultos del colegio escriben en él y tus padres lo firman. Tienes que llevarlo a cada clase, con tu material.\n\nEl *règlement intérieur* (**reglamento interno**) dice los derechos y los deberes de cada uno. En Francia, en 2026, los alumnos no pueden usar el celular dentro del colegio, salvo por necesidades de salud o de discapacidad (service-public.fr).',
           },
         },
         {
@@ -609,13 +616,13 @@ export const SIXIEME_METHODOLOGIE_BIENVENUE_AU_COLLEGE: Lesson = {
             {
               text: {
                 fr: 'Entoure ce qui revient dans plusieurs matières, par exemple « leçons pas assez apprises ».',
-                es: 'Encierra lo que se repite en varias materias, por ejemplo « lecciones poco estudiadas ».',
+                es: 'Encierra lo que se repite en varias materias, por ejemplo «lecciones poco estudiadas».',
               },
             },
             {
               text: {
                 fr: 'Choisis **un** objectif précis, que tu peux faire chaque semaine : « Je me teste sur ma leçon de maths le mardi et le jeudi. »',
-                es: 'Elige **un** objetivo preciso que puedas cumplir cada semana: « Me pongo a prueba con mi lección de mate el martes y el jueves. »',
+                es: 'Elige **un** objetivo preciso que puedas cumplir cada semana: «Me pongo a prueba con mi lección de mate el martes y el jueves.»',
               },
             },
             {
@@ -635,7 +642,7 @@ export const SIXIEME_METHODOLOGIE_BIENVENUE_AU_COLLEGE: Lesson = {
           },
           body: {
             fr: '« Travailler plus » ne dit pas quoi faire lundi soir. « Refaire sans modèle un exercice du cours de maths, deux soirs par semaine » le dit. À la fin de la semaine, tu sais si tu l’as fait.',
-            es: '« Estudiar más » no dice qué hacer el lunes en la noche. « Rehacer sin modelo un ejercicio de la clase de mate, dos noches por semana » sí lo dice. Al final de la semana sabes si lo hiciste.',
+            es: '«Estudiar más» no dice qué hacer el lunes en la noche. «Rehacer sin modelo un ejercicio de la clase de mate, dos noches por semana» sí lo dice. Al final de la semana sabes si lo hiciste.',
           },
         },
         {
@@ -1178,7 +1185,7 @@ export const SIXIEME_METHODOLOGIE_BIENVENUE_AU_COLLEGE: Lesson = {
       kind: 'multi',
       prompt: {
         fr: 'Le bilan de Diego dit en maths : « Des leçons pas assez apprises. » Quels objectifs sont assez précis pour être cochés chaque semaine ?',
-        es: 'El boletín de Diego dice en mate: « Lecciones poco estudiadas. » ¿Qué objetivos son lo bastante precisos para marcarlos cada semana?',
+        es: 'El boletín de Diego dice en mate: «Lecciones poco estudiadas.» ¿Qué objetivos son lo bastante precisos para marcarlos cada semana?',
       },
       options: [
         {
@@ -1215,7 +1222,7 @@ export const SIXIEME_METHODOLOGIE_BIENVENUE_AU_COLLEGE: Lesson = {
       },
       explanation: {
         fr: 'Les deux premiers disent une action et des jours. « Travailler plus », « de meilleures notes » et « plus sérieux » sont des souhaits : ils ne disent pas quoi faire.',
-        es: 'Los dos primeros dicen una acción y unos días. « Estudiar más », « mejores notas » y « más serio » son deseos: no dicen qué hacer.',
+        es: 'Los dos primeros dicen una acción y unos días. «Estudiar más», «mejores notas» y «más serio» son deseos: no dicen qué hacer.',
       },
     },
     {
@@ -1324,14 +1331,14 @@ export const SIXIEME_METHODOLOGIE_BIENVENUE_AU_COLLEGE: Lesson = {
           id: 'silence',
           text: {
             fr: 'N’en parler à personne pour ne pas « rapporter »',
-            es: 'No contárselo a nadie para no ser « chismoso »',
+            es: 'No contárselo a nadie para no ser «chismoso»',
           },
         },
       ],
       answer: 'adulte',
       hint: {
         fr: 'Relis l’encadré « Si quelqu’un s’en prend à toi ».',
-        es: 'Vuelve a leer el recuadro « Si alguien te molesta ».',
+        es: 'Vuelve a leer el recuadro «Si alguien te molesta».',
       },
       explanation: {
         fr: 'Des moqueries répétées doivent être dites à un adulte, qui peut agir. En parler protège Samuel et les autres élèves.',
@@ -1604,8 +1611,8 @@ export const SIXIEME_METHODOLOGIE_BIENVENUE_AU_COLLEGE: Lesson = {
       },
       answer: false,
       explanation: {
-        fr: 'Faux. En 2026, le téléphone portable est interdit dans l’enceinte du collège, sauf besoin de santé ou de handicap.',
-        es: 'Falso. En 2026, el celular está prohibido dentro del colegio, salvo por necesidades de salud o de discapacidad.',
+        fr: 'Faux. En 2026, les élèves n’ont pas le droit d’utiliser leur téléphone portable dans le collège, récréation comprise, sauf besoin lié à la santé ou à un handicap.',
+        es: 'Falso. En 2026, los alumnos no pueden usar el celular dentro del colegio, tampoco en el recreo, salvo por necesidades de salud o de discapacidad.',
       },
     },
     {

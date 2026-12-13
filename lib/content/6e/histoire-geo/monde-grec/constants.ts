@@ -68,8 +68,8 @@ export const SIXIEME_HISTOIRE_GEO_MONDE_GREC: Lesson = {
               es: 'Unos **dioses**: Zeus, el rey de los dioses, Atenea, Apolo, Poseidón y muchos otros. Los griegos son politeístas: creen en varios dioses.',
             },
             {
-              fr: 'Des **récits** : l’*Iliade* et l’*Odyssée*, deux longs poèmes du VIIIe siècle avant J.-C. que la tradition attribue à Homère. Ils racontent la guerre de Troie et le retour d’Ulysse.',
-              es: 'Unos **relatos**: la *Ilíada* y la *Odisea*, dos largos poemas del siglo VIII a. C. que la tradición atribuye a Homero. Cuentan la guerra de Troya y el regreso de Ulises.',
+              fr: 'Des **récits** : l’*Iliade* et l’*Odyssée*, deux longs poèmes sans doute composés au VIIIe siècle avant J.-C., que la tradition attribue à Homère. Ils racontent la guerre de Troie et le retour d’Ulysse.',
+              es: 'Unos **relatos**: la *Ilíada* y la *Odisea*, dos largos poemas compuestos probablemente en el siglo VIII a. C., que la tradición atribuye a Homero. Cuentan la guerra de Troya y el regreso de Ulises.',
             },
             {
               fr: 'Des **sanctuaires** communs, des lieux consacrés à un dieu. À Olympie, des concours sportifs honorent Zeus tous les quatre ans.',
@@ -97,8 +97,8 @@ export const SIXIEME_HISTOIRE_GEO_MONDE_GREC: Lesson = {
                   es: 'Poemas de Homero',
                 },
                 detail: {
-                  fr: 'L’Iliade et l’Odyssée sont composées au VIIIe siècle avant J.-C.',
-                  es: 'La Ilíada y la Odisea se componen en el siglo VIII a. C.',
+                  fr: 'L’Iliade et l’Odyssée sont sans doute composées vers la fin du VIIIe siècle avant J.-C. Les historiens discutent encore la date exacte.',
+                  es: 'La Ilíada y la Odisea se componen probablemente hacia finales del siglo VIII a. C. Los historiadores todavía discuten la fecha exacta.',
                 },
               },
               {
@@ -273,7 +273,7 @@ export const SIXIEME_HISTOIRE_GEO_MONDE_GREC: Lesson = {
           kind: 'text',
           body: {
             fr: 'Dans beaucoup de cités, un roi ou quelques familles riches décident de tout. À Athènes, à partir de la fin du VIe siècle avant J.-C., ce sont les **citoyens** qui votent les lois. Ce régime s’appelle la **démocratie**, de deux mots grecs : *dêmos*, le peuple, et *kratos*, le pouvoir.\n\nTout au long de l’année, les citoyens se réunissent en plein air sur une colline, la Pnyx. Cette assemblée s’appelle l’**Ecclésia**. Quelques milliers de citoyens y viennent. Chacun peut y prendre la parole.',
-            es: 'En muchas ciudades, un rey o unas pocas familias ricas lo deciden todo. En Atenas, desde finales del siglo VI a. C., son los **ciudadanos** (*citoyens*) quienes votan las leyes. Ese régimen se llama **democracia** (*démocratie*), de dos palabras griegas: *dêmos*, el pueblo, y *kratos*, el poder.\n\nA lo largo de todo el año, los ciudadanos se reúnen al aire libre en una colina, la Pnyx. Esa asamblea se llama la ***Ecclésia***. Asisten unos miles de ciudadanos. Cada uno puede tomar la palabra.',
+            es: 'En muchas ciudades, un rey o unas pocas familias ricas lo deciden todo. En Atenas, desde finales del siglo VI a. C., son los **ciudadanos** (*citoyens*) quienes votan las leyes. Ese régimen se llama **democracia** (*démocratie*), de dos palabras griegas: *dêmos*, el pueblo, y *kratos*, el poder.\n\nA lo largo de todo el año, los ciudadanos se reúnen al aire libre en una colina, la Pnyx. Esa asamblea se llama la **Ecclésia**. Asisten unos miles de ciudadanos. Cada uno puede tomar la palabra.',
           },
         },
         {
@@ -445,8 +445,8 @@ export const SIXIEME_HISTOIRE_GEO_MONDE_GREC: Lesson = {
         {
           kind: 'text',
           body: {
-            fr: 'Les **esclaves** sont des prisonniers de guerre ou des enfants d’esclaves. Un maître peut les acheter et les vendre. Ils travaillent dans les maisons, les champs, les ateliers et les mines d’argent du Laurion, près d’Athènes. L’esclavage existe dans toutes les cités grecques. Aujourd’hui, la loi l’interdit dans tous les pays.',
-            es: 'Los **esclavos** son prisioneros de guerra o hijos de esclavos. Un amo puede comprarlos y venderlos. Trabajan en las casas, los campos, los talleres y las minas de plata del Laurión, cerca de Atenas. La esclavitud existe en todas las ciudades griegas. Hoy, la ley la prohíbe en todos los países.',
+            fr: 'Les **esclaves** sont souvent des prisonniers de guerre ou des enfants d’esclaves. Un maître peut les acheter et les vendre. Ils travaillent dans les maisons, les champs, les ateliers et les mines d’argent du Laurion, près d’Athènes. L’esclavage existe dans toutes les cités grecques. Aujourd’hui, la loi l’interdit dans tous les pays.',
+            es: 'Los **esclavos** son a menudo prisioneros de guerra o hijos de esclavos. Un amo puede comprarlos y venderlos. Trabajan en las casas, los campos, los talleres y las minas de plata del Laurión, cerca de Atenas. La esclavitud existe en todas las ciudades griegas. Hoy, la ley la prohíbe en todos los países.',
           },
         },
         {
@@ -573,8 +573,8 @@ export const SIXIEME_HISTOIRE_GEO_MONDE_GREC: Lesson = {
         {
           kind: 'text',
           body: {
-            fr: 'D’autres fêtes honorent le dieu Dionysos. On y joue des pièces de **théâtre**, tragédies et comédies, devant des milliers de spectateurs assis sur des gradins en plein air.\n\nÀ Olympie, les concours rassemblent des athlètes de tout le monde grec. Pendant la fête, une trêve protège ceux qui voyagent vers le sanctuaire. Seuls les hommes grecs libres peuvent concourir. Le vainqueur reçoit une couronne d’olivier. Les Jeux olympiques d’aujourd’hui, créés en 1896, ont repris leur nom.',
-            es: 'Otras fiestas honran al dios Dioniso. En ellas se representan obras de **teatro**, tragedias y comedias, ante miles de espectadores sentados en gradas al aire libre.\n\nEn Olimpia, las competencias reúnen a atletas de todo el mundo griego. Durante la fiesta, una tregua protege a quienes viajan hacia el santuario. Solo los hombres griegos libres pueden competir. El vencedor recibe una corona de olivo. Los Juegos Olímpicos de hoy, creados en 1896, retomaron su nombre.',
+            fr: 'D’autres fêtes honorent le dieu Dionysos. On y joue des pièces de **théâtre**, tragédies et comédies, devant des milliers de spectateurs assis sur des gradins en plein air.\n\nÀ Olympie, les concours rassemblent des athlètes de tout le monde grec. Pendant la fête, une trêve protège ceux qui voyagent vers le sanctuaire. Seuls les hommes grecs libres peuvent concourir. Le vainqueur reçoit une couronne d’olivier. Les Jeux olympiques d’aujourd’hui, organisés pour la première fois en 1896, ont repris leur nom.',
+            es: 'Otras fiestas honran al dios Dioniso. En ellas se representan obras de **teatro**, tragedias y comedias, ante miles de espectadores sentados en gradas al aire libre.\n\nEn Olimpia, las competencias reúnen a atletas de todo el mundo griego. Durante la fiesta, una tregua protege a quienes viajan hacia el santuario. Solo los hombres griegos libres pueden competir. El vencedor recibe una corona de olivo. Los Juegos Olímpicos de hoy, celebrados por primera vez en 1896, retomaron su nombre.',
           },
         },
         {

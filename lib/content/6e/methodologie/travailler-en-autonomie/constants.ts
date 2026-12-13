@@ -217,7 +217,7 @@ export const SIXIEME_METHODOLOGIE_TRAVAILLER_EN_AUTONOMIE: Lesson = {
             {
               text: {
                 fr: 'Le professeur dit : « Le Nil est le plus long fleuve d’Afrique. Il traverse l’Égypte et se jette dans la mer Méditerranée. »',
-                es: 'El profesor dice: « El Nilo es el río más largo de África. Atraviesa Egipto y desemboca en el mar Mediterráneo. »',
+                es: 'El profesor dice: «El Nilo es el río más largo de África. Atraviesa Egipto y desemboca en el mar Mediterráneo.»',
               },
             },
             {
@@ -229,7 +229,7 @@ export const SIXIEME_METHODOLOGIE_TRAVAILLER_EN_AUTONOMIE: Lesson = {
             {
               text: {
                 fr: 'Tu abrèges : « Nil = + long fleuve Afrique → traverse Égypte → mer Méditerranée ».',
-                es: 'Abrevias: « Nilo = río + largo África → atraviesa Egipto → mar Mediterráneo ».',
+                es: 'Abrevias: «Nilo = río + largo África → atraviesa Egipto → mar Mediterráneo».',
               },
             },
             {
@@ -279,7 +279,7 @@ export const SIXIEME_METHODOLOGIE_TRAVAILLER_EN_AUTONOMIE: Lesson = {
             kind: 'choice',
             prompt: {
               fr: 'Le professeur dit : « Les Grecs de l’Antiquité vivaient dans des cités indépendantes, comme Athènes et Sparte. » Quelle note garde le mieux le sens ?',
-              es: 'El profesor dice: « Los griegos de la Antigüedad vivían en ciudades independientes, como Atenas y Esparta. » ¿Qué apunte conserva mejor el sentido?',
+              es: 'El profesor dice: «Los griegos de la Antigüedad vivían en ciudades independientes, como Atenas y Esparta.» ¿Qué apunte conserva mejor el sentido?',
             },
             options: [
               {
@@ -336,8 +336,8 @@ export const SIXIEME_METHODOLOGIE_TRAVAILLER_EN_AUTONOMIE: Lesson = {
             es: 'Lo que muestran tres estudios',
           },
           body: {
-            fr: 'En 2013, John Dunlosky et quatre autres chercheurs ont classé dix techniques d’étude. Deux sont très utiles : se tester et espacer les révisions. Relire et surligner le sont peu.\n\nEn 2008, Nicholas Cepeda et son équipe ont trouvé que, pour un contrôle une semaine plus tard, le meilleur écart entre deux révisions était d’un à trois jours environ.\n\nEn 2015, Doug Rohrer et deux collègues ont suivi 126 collégiens américains. Ceux qui mélangeaient les types de problèmes de maths ont mieux réussi un test surprise, un jour puis un mois plus tard, que ceux qui les faisaient par paquets.',
-            es: 'En 2013, John Dunlosky y otros cuatro investigadores clasificaron diez técnicas de estudio. Dos son muy útiles: ponerse a prueba y espaciar los repasos. Releer y resaltar lo son poco.\n\nEn 2008, Nicholas Cepeda y su equipo encontraron que, para un examen una semana después, la mejor separación entre dos repasos era de uno a tres días aproximadamente.\n\nEn 2015, Doug Rohrer y dos colegas siguieron a 126 alumnos de secundaria de Estados Unidos. Los que mezclaban los tipos de problemas de matemáticas tuvieron mejores resultados en una prueba sorpresa, un día y luego un mes después, que los que los hacían por bloques.',
+            fr: 'En 2013, John Dunlosky et quatre autres chercheurs ont classé dix techniques d’étude. Deux sont très utiles : se tester et espacer les révisions. Relire et surligner le sont peu.\n\nEn 2008, Nicholas Cepeda et son équipe ont trouvé que, pour un contrôle une semaine plus tard, le meilleur écart entre deux révisions était d’un à trois jours environ.\n\nEn 2015, Doug Rohrer et deux collègues ont suivi 126 collégiens américains. Ceux qui mélangeaient les types de problèmes de maths ont mieux réussi un test surprise, passé un jour ou un mois plus tard, que ceux qui les faisaient par paquets.',
+            es: 'En 2013, John Dunlosky y otros cuatro investigadores clasificaron diez técnicas de estudio. Dos son muy útiles: ponerse a prueba y espaciar los repasos. Releer y resaltar lo son poco.\n\nEn 2008, Nicholas Cepeda y su equipo encontraron que, para un examen una semana después, la mejor separación entre dos repasos era de uno a tres días aproximadamente.\n\nEn 2015, Doug Rohrer y dos colegas siguieron a 126 alumnos de secundaria de Estados Unidos. Los que mezclaban los tipos de problemas de matemáticas tuvieron mejores resultados en una prueba sorpresa, hecha un día o un mes después, que los que los hacían por bloques.',
           },
         },
         {
@@ -475,7 +475,7 @@ export const SIXIEME_METHODOLOGIE_TRAVAILLER_EN_AUTONOMIE: Lesson = {
           kind: 'text',
           body: {
             fr: 'Bloquer sur un exercice arrive à tout le monde, et demander de l’aide fait partie du travail. Demande **après avoir essayé**, avec une **question précise**.\n\n« Je ne comprends rien » ne dit pas où tu en es. « J’ai trouvé le prix d’un cahier, mais je ne sais pas s’il faut multiplier ou diviser pour cinq cahiers » le dit. La personne qui t’aide sait tout de suite par où commencer.',
-            es: 'Trabarse en un ejercicio le pasa a todo el mundo, y pedir ayuda es parte del trabajo. Pide **después de intentarlo**, con una **pregunta precisa**.\n\n« No entiendo nada » no dice dónde estás. « Encontré el precio de un cuaderno, pero no sé si hay que multiplicar o dividir para cinco cuadernos » sí lo dice. La persona que te ayuda sabe enseguida por dónde empezar.',
+            es: 'Trabarse en un ejercicio le pasa a todo el mundo, y pedir ayuda es parte del trabajo. Pide **después de intentarlo**, con una **pregunta precisa**.\n\n«No entiendo nada» no dice dónde estás. «Encontré el precio de un cuaderno, pero no sé si hay que multiplicar o dividir para cinco cuadernos» sí lo dice. La persona que te ayuda sabe enseguida por dónde empezar.',
           },
         },
         {
@@ -562,28 +562,28 @@ export const SIXIEME_METHODOLOGIE_TRAVAILLER_EN_AUTONOMIE: Lesson = {
                 id: 'precise',
                 text: {
                   fr: '« J’ai calculé le prix d’un ticket, mais je ne sais pas comment trouver le prix de quatre tickets. »',
-                  es: '« Calculé el precio de un boleto, pero no sé cómo encontrar el precio de cuatro boletos. »',
+                  es: '«Calculé el precio de un boleto, pero no sé cómo encontrar el precio de cuatro boletos.»',
                 },
               },
               {
                 id: 'rien',
                 text: {
                   fr: '« Je ne comprends rien. »',
-                  es: '« No entiendo nada. »',
+                  es: '«No entiendo nada.»',
                 },
               },
               {
                 id: 'reponse',
                 text: {
                   fr: '« Tu peux me donner la réponse ? »',
-                  es: '« ¿Me das la respuesta? »',
+                  es: '«¿Me das la respuesta?»',
                 },
               },
               {
                 id: 'nul',
                 text: {
                   fr: '« Je suis nulle en maths. »',
-                  es: '« Soy mala para las mate. »',
+                  es: '«Soy mala para las mate.»',
                 },
               },
             ],
@@ -638,7 +638,7 @@ export const SIXIEME_METHODOLOGIE_TRAVAILLER_EN_AUTONOMIE: Lesson = {
             [
               {
                 fr: 'Commission « Enfants et écrans », rapport remis au président de la République (avril 2024)',
-                es: 'Comisión « Niños y pantallas », informe entregado al presidente de Francia (abril de 2024)',
+                es: 'Comisión «Niños y pantallas», informe entregado al presidente de Francia (abril de 2024)',
               },
               {
                 fr: 'Des écrans en quantité modérée, à leur place parmi d’autres activités. Pas de téléphone portable avant 11 ans, puis un téléphone sans Internet. Elle signale des risques pour le sommeil, la vue et le manque d’activité physique.',
@@ -916,7 +916,7 @@ export const SIXIEME_METHODOLOGIE_TRAVAILLER_EN_AUTONOMIE: Lesson = {
       },
       explanation: {
         fr: '+ veut dire plus, = égal, → donne ou entraîne. « ex. » abrège « exemple » et « qqch » abrège « quelque chose ».',
-        es: '+ quiere decir más, = igual, → da o provoca. « ex. » abrevia « exemple » (ejemplo) y « qqch » abrevia « quelque chose » (algo).',
+        es: '+ quiere decir más, = igual, → da o provoca. «ex.» abrevia «exemple» (ejemplo) y «qqch» abrevia «quelque chose» (algo).',
       },
     },
     {
@@ -1052,7 +1052,7 @@ export const SIXIEME_METHODOLOGIE_TRAVAILLER_EN_AUTONOMIE: Lesson = {
       ],
       hint: {
         fr: 'Reprends les quatre étapes « Avant de demander ».',
-        es: 'Vuelve a los cuatro pasos « Antes de pedir ayuda ».',
+        es: 'Vuelve a los cuatro pasos «Antes de pedir ayuda».',
       },
       explanation: {
         fr: 'Je relis la consigne, je cherche un exemple qui ressemble, j’essaie, puis je dis où je bloque. Un corrigé donnerait la réponse sans te faire comprendre.',
@@ -1306,28 +1306,28 @@ export const SIXIEME_METHODOLOGIE_TRAVAILLER_EN_AUTONOMIE: Lesson = {
           id: 'precise',
           text: {
             fr: '« J’ai trouvé le verbe, mais je ne sais pas comment trouver son sujet. »',
-            es: '« Encontré el verbo, pero no sé cómo encontrar su sujeto. »',
+            es: '«Encontré el verbo, pero no sé cómo encontrar su sujeto.»',
           },
         },
         {
           id: 'rien',
           text: {
             fr: '« Je n’y arrive pas. »',
-            es: '« No me sale. »',
+            es: '«No me sale.»',
           },
         },
         {
           id: 'reponses',
           text: {
             fr: '« Tu peux me dire les réponses ? »',
-            es: '« ¿Me dices las respuestas? »',
+            es: '«¿Me dices las respuestas?»',
           },
         },
       ],
       answer: 'precise',
       explanation: {
         fr: 'La bonne question dit ce qui est fait et l’étape qui bloque. La personne qui t’aide part de là.',
-        es: 'La buena pregunta dice lo que está hecho y el paso que se traba. La persona que te ayuda parte de ahí.',
+        es: 'La buena pregunta dice lo que ya está hecho y el paso en el que te atascas. La persona que te ayuda parte de ahí.',
       },
     },
     {
@@ -1384,7 +1384,7 @@ export const SIXIEME_METHODOLOGIE_TRAVAILLER_EN_AUTONOMIE: Lesson = {
       kind: 'truefalse',
       prompt: {
         fr: 'La commission française « Enfants et écrans » (2024) propose de ne pas donner de téléphone portable avant 11 ans.',
-        es: 'La comisión francesa « Niños y pantallas » (2024) propone no dar celular antes de los 11 años.',
+        es: 'La comisión francesa «Niños y pantallas» (2024) propone no dar celular antes de los 11 años.',
       },
       answer: true,
       explanation: {
@@ -1424,8 +1424,8 @@ export const SIXIEME_METHODOLOGIE_TRAVAILLER_EN_AUTONOMIE: Lesson = {
       ],
       answer: 'melange',
       explanation: {
-        fr: 'Les élèves qui mélangeaient les types de problèmes ont mieux réussi, un jour puis un mois plus tard.',
-        es: 'Los alumnos que mezclaban los tipos de problemas tuvieron mejores resultados, un día y luego un mes después.',
+        fr: 'Les élèves qui mélangeaient les types de problèmes ont mieux réussi, au test passé un jour plus tard comme à celui passé un mois plus tard.',
+        es: 'Los alumnos que mezclaban los tipos de problemas tuvieron mejores resultados, tanto en la prueba de un día después como en la de un mes después.',
       },
     },
     {
