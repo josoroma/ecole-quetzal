@@ -49,8 +49,8 @@ export const MATIN_EN_FORET: Dictation = {
       es: 'La concordancia en el grupo nominal',
     },
     text: {
-      fr: 'Dans un groupe nominal, le déterminant, le nom et l’adjectif ont le même genre et le même nombre. Au pluriel, chacun porte sa marque : « les petits chemins », « des fleurs blanches ». Au présent, le verbe finit par « -ent » quand son sujet est au pluriel : « les enfants jouent ».',
-      es: 'En un grupo nominal, el determinante, el nombre y el adjetivo tienen el mismo género y el mismo número. En plural, cada uno lleva su marca: «les petits chemins», «des fleurs blanches». En presente, el verbo termina en «-ent» cuando su sujeto está en plural: «les enfants jouent».',
+      fr: 'Dans un groupe nominal, le déterminant, le nom et l’adjectif ont le même genre et le même nombre. Au pluriel, chacun porte sa marque : « les petits chemins », « des fleurs blanches ». Au présent, quand le sujet est à la troisième personne du pluriel, la plupart des verbes finissent par « -ent » : « les enfants jouent ».',
+      es: 'En un grupo nominal, el determinante, el nombre y el adjetivo tienen el mismo género y el mismo número. En plural, cada uno lleva su marca: «les petits chemins», «des fleurs blanches». En presente, cuando el sujeto está en tercera persona del plural, la mayoría de los verbos terminan en «-ent»: «les enfants jouent».',
     },
   },
   groups: [

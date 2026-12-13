@@ -9,8 +9,8 @@ export const WRITING_LA_COURSE_DES_GLACONS: WritingSubject = {
   level: 'cm2',
   genre: 'compte-rendu',
   instruction: {
-    fr: 'Fais l’expérience. Pose trois glaçons pareils, chacun sur une soucoupe : le premier au soleil, le deuxième à l’ombre, le troisième enveloppé dans un torchon. Regarde lequel fond le premier, puis écris le compte rendu de ton expérience.',
-    es: 'Haz el experimento. Pon tres cubitos de hielo iguales, cada uno en un platito: el primero al sol, el segundo a la sombra, el tercero envuelto en un paño. Observa cuál se derrite primero y luego escribe el informe de tu experimento.',
+    fr: 'Fais l’expérience. Pose trois glaçons pareils, chacun sur une soucoupe : le premier au soleil, le deuxième à l’ombre, le troisième à l’ombre aussi, mais enveloppé dans un torchon. Regarde lequel fond le premier, puis écris le compte rendu de ton expérience.',
+    es: 'Haz el experimento. Pon tres cubitos de hielo iguales, cada uno en un platito: el primero al sol, el segundo a la sombra, el tercero también a la sombra, pero envuelto en un paño. Observa cuál se derrite primero y luego escribe el informe de tu experimento.',
   },
   length: { min: 100, max: 160 },
   ideas: [

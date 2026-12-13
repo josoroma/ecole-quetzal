@@ -31,8 +31,8 @@ export const LE_MATCH_DE_FOOTBALL: Dictation = {
     {
       word: 'sifflet',
       reason: {
-        fr: 'Deux « f », et un « t » muet à la fin (on dit « siffloter »).',
-        es: 'Dos «f» y una «t» muda al final (se dice «siffloter»).',
+        fr: 'Deux « f », et la fin s’écrit « et », comme dans « poulet ».',
+        es: 'Dos «f», y el final se escribe «et», como en «poulet».',
       },
     },
     {

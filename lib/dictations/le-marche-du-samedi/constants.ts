@@ -18,7 +18,7 @@ export const LE_MARCHE_DU_SAMEDI: Dictation = {
       word: 'mangues',
       reason: {
         fr: 'Devant « e », le son « g » dur s’écrit « gu ».',
-        es: 'Delante de «e», el sonido «g» fuerte se escribe «gu».',
+        es: 'Delante de «e», el sonido de la «g» de «gato» se escribe «gu».',
       },
     },
     {

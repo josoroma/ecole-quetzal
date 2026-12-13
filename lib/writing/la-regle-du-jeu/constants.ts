@@ -132,8 +132,8 @@ export const WRITING_LA_REGLE_DU_JEU: WritingSubject = {
     {
       id: 'mode',
       label: {
-        fr: 'Les consignes sont toutes au même mode : le présent ou l’impératif.',
-        es: 'Las instrucciones están todas en el mismo modo: presente o imperativo.',
+        fr: 'Les consignes sont écrites d’une seule façon : toutes au présent, ou toutes à l’impératif.',
+        es: 'Las instrucciones están escritas de una sola forma: todas en presente o todas en imperativo.',
       },
     },
     {
@@ -153,8 +153,8 @@ export const WRITING_LA_REGLE_DU_JEU: WritingSubject = {
   ],
   examples: [
     {
-      fr: 'Lancez le dé chacun votre tour : celui qui fait le plus grand nombre commence.',
-      es: 'Lancen el dado por turnos: quien saque el número más alto empieza.',
+      fr: 'Chaque joueur lance le dé à son tour : celui qui fait le plus grand nombre commence.',
+      es: 'Cada jugador lanza el dado en su turno: quien saque el número más alto empieza.',
     },
     {
       fr: 'Si deux joueurs ont le même nombre de points, ils jouent un dernier tour.',

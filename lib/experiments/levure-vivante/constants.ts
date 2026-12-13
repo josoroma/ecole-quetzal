@@ -26,8 +26,8 @@ export const LEVURE_VIVANTE: Experiment = {
     { item: { fr: '2 ballons de baudruche', es: '2 globos' } },
     {
       item: {
-        fr: '1 sachet de levure de boulanger, environ 10 g',
-        es: '1 sobre de levadura de panadería, unos 10 g',
+        fr: '1 sachet de levure de boulanger sèche, environ 10 g (pas de levure chimique)',
+        es: '1 sobre de levadura seca de panadería, unos 10 g (no polvo de hornear)',
       },
       alternative: {
         fr: '2 morceaux de pâte à pain crue, demandés à une boulangerie',

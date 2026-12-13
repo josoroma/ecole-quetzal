@@ -56,8 +56,8 @@ export const UNE_JOURNEE_EN_MONTAGNE: Dictation = {
       es: 'c’est o s’est',
     },
     text: {
-      fr: '« c’est » veut dire « cela est » : on peut le remplacer par « c’était » (« c’est facile »).\n\n« s’est » vient d’un verbe pronominal au passé composé : on peut le remplacer par « s’était » (« il s’est levé »).\n\nAvec un verbe pronominal, le participe passé s’accorde le plus souvent avec le sujet : « elles se sont lavées ».',
-      es: '«c’est» significa «eso es»: se puede cambiar por «c’était» («c’est facile»).\n\n«s’est» viene de un verbo pronominal en pretérito compuesto: se puede cambiar por «s’était» («il s’est levé»).\n\nCon un verbo pronominal, el participio casi siempre concuerda con el sujeto: «elles se sont lavées».',
+      fr: '« c’est » veut dire « cela est » : on peut le remplacer par « c’était » (« c’est loin »).\n\n« s’est » vient d’un verbe pronominal au passé composé : on peut le remplacer par « s’était » (« il s’est levé »).\n\nAvec un verbe pronominal, le participe passé s’accorde le plus souvent avec le sujet : « elles se sont lavées ».',
+      es: '«c’est» significa «eso es»: se puede cambiar por «c’était» («c’est loin»).\n\n«s’est» viene de un verbo pronominal en pretérito compuesto: se puede cambiar por «s’était» («il s’est levé»).\n\nCon un verbo pronominal, el participio casi siempre concuerda con el sujeto: «elles se sont lavées».',
     },
   },
   groups: [

@@ -60,8 +60,8 @@ export const EAU_BOUEUSE: Experiment = {
     { item: { fr: 'de l’eau et une cuillère', es: 'agua y una cuchara' } },
   ],
   safety: {
-    fr: 'Ne bois jamais l’eau filtrée : elle peut contenir des microbes invisibles. Un adulte coupe la bouteille.',
-    es: 'Nunca bebas el agua filtrada: puede tener microbios invisibles. Un adulto corta la botella.',
+    fr: 'Ne bois jamais l’eau filtrée : elle peut contenir des microbes invisibles. Un adulte coupe la bouteille. Lave-toi les mains après avoir touché la terre.',
+    es: 'Nunca bebas el agua filtrada: puede tener microbios invisibles. Un adulto corta la botella. Lávate las manos después de tocar la tierra.',
   },
   steps: [
     {
@@ -122,8 +122,8 @@ export const EAU_BOUEUSE: Experiment = {
     es: '«El agua está clara, entonces puedo beberla». Un agua clara puede tener microbios o sustancias disueltas que no se ven. Solo se bebe el agua tratada para ser potable.',
   },
   further: {
-    fr: 'Recommence avec de l’eau salée à la place de l’eau boueuse. Filtre-la, puis goûte une goutte du bout du doigt. Le sel est-il resté dans le coton ?',
-    es: 'Repite con agua salada en lugar de agua lodosa. Fíltrala y prueba una gota con la punta del dedo. ¿La sal se quedó en el algodón?',
+    fr: 'Recommence avec un coton neuf, un verre propre et de l’eau potable salée à la place de l’eau boueuse. Filtre-la, puis goûte une goutte du bout du doigt. Le sel est-il resté dans le coton ?',
+    es: 'Repite con algodón nuevo, un vaso limpio y agua potable con sal en lugar de agua lodosa. Fíltrala y prueba una gota con la punta del dedo. ¿La sal se quedó en el algodón?',
   },
   lab: { id: 'mixtures', name: { fr: 'Les mélanges', es: 'Las mezclas' } },
   scene: {

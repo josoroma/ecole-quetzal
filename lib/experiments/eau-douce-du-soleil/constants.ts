@@ -34,7 +34,7 @@ export const EAU_DOUCE_DU_SOLEIL: Experiment = {
       },
     },
     { item: { fr: '2 cuillères de sel', es: '2 cucharadas de sal' } },
-    { item: { fr: 'de l’eau', es: 'agua' } },
+    { item: { fr: 'de l’eau potable', es: 'agua potable' } },
     {
       item: { fr: 'du film alimentaire', es: 'plástico adherente de cocina' },
       alternative: {
