@@ -831,7 +831,7 @@ export const SIXIEME_MATHS_FRACTIONS_ET_QUOTIENTS: Lesson = {
         fr: 'Simplifie 12/16 le plus possible. Écris ta réponse avec une barre oblique, comme 1/2.',
         es: 'Simplifica 12/16 lo más posible. Escribe tu respuesta con una barra, como 1/2.',
       },
-      answers: ['3/4', '3 / 4'],
+      answers: ['3/4', '3 / 4', '3 /4', '3/ 4'],
       hint: {
         fr: 'Cherche le plus grand nombre qui divise à la fois 12 et 16.',
         es: 'Busca el mayor número que divide a la vez a 12 y a 16.',

@@ -430,8 +430,8 @@ export const SIXIEME_MATHS_DROITES_TRIANGLES_ET_CERCLES: Lesson = {
         {
           kind: 'text',
           body: {
-            fr: 'Tu veux tracer un triangle ABC avec AB = 6 cm, AC = 4 cm et BC = 5 cm. Le point C doit respecter deux distances à la fois : 4 cm de A et 5 cm de B. Le compas trouve ce point, car un cercle rassemble tous les points situés à une même distance de son centre.',
-            es: 'Quieres trazar un triángulo ABC con AB = 6 cm, AC = 4 cm y BC = 5 cm. El punto C debe respetar dos distancias a la vez: 4 cm de A y 5 cm de B. El compás encuentra ese punto, porque una circunferencia reúne todos los puntos situados a una misma distancia de su centro.',
+            fr: 'Tu veux tracer un triangle ABC avec AB = 6 cm, AC = 4 cm et BC = 5 cm. Le point C doit respecter deux distances à la fois : 4 cm de A et 5 cm de B. Le compas trouve ce point, car un cercle rassemble tous les points situés à une même distance de son centre.\n\nTrois longueurs ne donnent pas toujours un triangle. Avec AB = 6 cm, AC = 2 cm et BC = 3 cm, les deux arcs ne se coupent pas : 2 + 3 = 5, et 5 est plus petit que 6. Les deux plus petits côtés réunis doivent être plus longs que le plus grand.',
+            es: 'Quieres trazar un triángulo ABC con AB = 6 cm, AC = 4 cm y BC = 5 cm. El punto C debe respetar dos distancias a la vez: 4 cm de A y 5 cm de B. El compás encuentra ese punto, porque una circunferencia reúne todos los puntos situados a una misma distancia de su centro.\n\nTres longitudes no siempre forman un triángulo. Con AB = 6 cm, AC = 2 cm y BC = 3 cm, los dos arcos no se cortan: 2 + 3 = 5, y 5 es menor que 6. Los dos lados más cortos juntos deben ser más largos que el lado más largo.',
           },
         },
         {

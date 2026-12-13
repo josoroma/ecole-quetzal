@@ -7,8 +7,8 @@ export const SIXIEME_MATHS_PROPORTIONNALITE_ET_POURCENTAGES: Lesson = {
     es: 'Reconocer la proporcionalidad y calcular un porcentaje',
   },
   summary: {
-    fr: 'En CM2, tu résolvais des problèmes de proportionnalité en multipliant ou en passant par l’unité. En 6e, tu ranges les nombres dans un tableau et tu rencontres les pourcentages, les échelles et la vitesse.',
-    es: 'En CM2 resolvías problemas de proporcionalidad multiplicando o pasando por la unidad. En 6e ordenas los números en una tabla y conoces los porcentajes, las escalas y la velocidad.',
+    fr: 'En CM2, tu résolvais des problèmes de proportionnalité en multipliant ou en additionnant. En 6e, tu ranges les nombres dans un tableau, tu passes par l’unité et tu rencontres les pourcentages, les échelles et la vitesse.',
+    es: 'En CM2 resolvías problemas de proporcionalidad multiplicando o sumando. En 6e ordenas los números en una tabla, pasas por la unidad y conoces los porcentajes, las escalas y la velocidad.',
   },
   minutes: 50,
   objectives: [
@@ -141,8 +141,8 @@ export const SIXIEME_MATHS_PROPORTIONNALITE_ET_POURCENTAGES: Lesson = {
         {
           kind: 'text',
           body: {
-            fr: 'Pour 4 personnes, une recette de crêpes demande 200 g de farine. Combien en faut-il pour 12, pour 6 ou pour 5 personnes ? Range ce que tu sais dans un **tableau de proportionnalité**, puis choisis ton chemin. Tu connais déjà ces trois chemins depuis le CM2.',
-            es: 'Para 4 personas, una receta de crepas pide 200 g de harina. ¿Cuánta hace falta para 12, para 6 o para 5 personas? Ordena lo que sabes en una **tabla de proporcionalidad** (*tableau de proportionnalité*) y luego elige tu camino. Ya conoces estos tres caminos desde CM2.',
+            fr: 'Pour 4 personnes, une recette de crêpes demande 200 g de farine. Combien en faut-il pour 12, pour 6 ou pour 5 personnes ? Range ce que tu sais dans un **tableau de proportionnalité**, puis choisis ton chemin. Tu as déjà utilisé les deux premiers en CM2.',
+            es: 'Para 4 personas, una receta de crepas pide 200 g de harina. ¿Cuánta hace falta para 12, para 6 o para 5 personas? Ordena lo que sabes en una **tabla de proporcionalidad** (*tableau de proportionnalité*) y luego elige tu camino. Ya usaste los dos primeros en CM2.',
           },
         },
         {
@@ -557,8 +557,8 @@ export const SIXIEME_MATHS_PROPORTIONNALITE_ET_POURCENTAGES: Lesson = {
             es: 'Solo si la velocidad no cambia',
           },
           body: {
-            fr: 'Un vrai bus ralentit, s’arrête et repart : sa vitesse change. Le tableau de proportionnalité sert quand l’énoncé dit que la vitesse reste la même pendant tout le trajet.\n\nPense aussi aux unités : avec des km/h, la durée se compte en heures. 30 minutes, c’est 0,5 h.',
-            es: 'Un bus de verdad frena, se detiene y vuelve a arrancar: su velocidad cambia. La tabla de proporcionalidad sirve cuando el enunciado dice que la velocidad sigue igual durante todo el viaje.\n\nPiensa también en las unidades: con km/h, la duración se cuenta en horas. 30 minutos son 0,5 h.',
+            fr: 'Un vrai bus ralentit, s’arrête et repart : sa vitesse change. Le tableau de proportionnalité sert quand l’énoncé dit que la vitesse reste la même pendant tout le trajet.\n\nPense aussi aux unités : avec des km/h, la durée se compte en heures. 30 minutes, c’est 0,5 h.\n\nEn 6e, l’énoncé te donne la vitesse. Calculer une vitesse à partir d’une distance et d’une durée viendra au cycle 4.',
+            es: 'Un bus de verdad frena, se detiene y vuelve a arrancar: su velocidad cambia. La tabla de proporcionalidad sirve cuando el enunciado dice que la velocidad sigue igual durante todo el viaje.\n\nPiensa también en las unidades: con km/h, la duración se cuenta en horas. 30 minutos son 0,5 h.\n\nEn 6e, el enunciado te da la velocidad. Calcular una velocidad a partir de una distancia y una duración llegará en el *cycle 4* (de 5e a 3e).',
           },
         },
         {

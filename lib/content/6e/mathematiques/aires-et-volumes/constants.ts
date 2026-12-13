@@ -1052,8 +1052,8 @@ export const SIXIEME_MATHS_AIRES_ET_VOLUMES: Lesson = {
       kind: 'input',
       mode: 'number',
       prompt: {
-        fr: 'Avec des cubes de 1 cm³, Kenji construit un escalier de 3 marches, large de 2 cubes. La première marche a 1 cube de haut, la deuxième 2, la troisième 3. Quel est le volume de l’escalier ?',
-        es: 'Con cubos de 1 cm³, Kenji construye una escalera de 3 escalones, de 2 cubos de ancho. El primer escalón tiene 1 cubo de alto, el segundo 2 y el tercero 3. ¿Cuál es el volumen de la escalera?',
+        fr: 'Avec des cubes de 1 cm³, Kenji construit un escalier de 3 marches, large de 2 cubes. Chaque marche a 1 cube de profondeur. La première marche a 1 cube de haut, la deuxième 2, la troisième 3. Quel est le volume de l’escalier ?',
+        es: 'Con cubos de 1 cm³, Kenji construye una escalera de 3 escalones, de 2 cubos de ancho. Cada escalón tiene 1 cubo de fondo. El primer escalón tiene 1 cubo de alto, el segundo 2 y el tercero 3. ¿Cuál es el volumen de la escalera?',
       },
       answers: ['12'],
       suffix: 'cm³',
