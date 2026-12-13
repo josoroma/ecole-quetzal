@@ -6,7 +6,9 @@ import { SAVE_DELAY } from '@/lib/experiments/flow/constants'
 import {
   buildExperimentFlow,
   logOf,
+  ticksOf,
   withExperimentLog,
+  withExperimentTick,
 } from '@/lib/experiments/flow/utils'
 import type { Experiment } from '@/lib/experiments/schema'
 import type { LogDrafts } from '@/lib/experiments/types'
@@ -24,9 +26,9 @@ export const useExperimentFlow = (
   const locale = useLocale()
   const [progress, setProgress] = useAtom(progressAtom)
   const [drafts, setDrafts] = useState<LogDrafts>({})
-  const [ticks, setTicks] = useState<Record<string, boolean>>({})
   const [isRevealed, setRevealed] = useState(false)
   const { slug } = experiment
+  const log = logOf(progress.experiments, slug)
 
   useEffect(() => {
     if (Object.keys(drafts).length === 0) return
@@ -46,9 +48,9 @@ export const useExperimentFlow = (
     experiment,
     labPath,
     {
-      log: logOf(progress.experiments, slug),
+      log,
       drafts,
-      ticks,
+      ticks: ticksOf(log),
       isRevealed,
     },
     locale,
@@ -57,7 +59,7 @@ export const useExperimentFlow = (
         setDrafts((current) => ({ ...current, [field]: value })),
       onSave: () => save(false),
       onTick: (key) =>
-        setTicks((current) => ({ ...current, [key]: !current[key] })),
+        setProgress((current) => withExperimentTick(current, slug, key)),
       onReveal: () => {
         save(false)
         setRevealed(true)

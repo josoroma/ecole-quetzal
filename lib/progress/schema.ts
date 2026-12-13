@@ -53,6 +53,8 @@ export const ExperimentLogSchema = z.object({
   observation: z.string().max(4000),
   conclusion: z.string().max(4000),
   done: z.boolean(),
+  /** Keys of the ticked material and steps. Optional: older vaults have none. */
+  ticks: z.array(z.string().max(12)).max(64).optional(),
 })
 
 export type ExperimentLog = z.infer<typeof ExperimentLogSchema>

@@ -52,9 +52,27 @@ export const withExperimentLog = (
         observation: next.observation.slice(0, NOTE_LIMITS.observation),
         conclusion: next.conclusion.slice(0, NOTE_LIMITS.conclusion),
         done: next.done,
+        ...(next.ticks ? { ticks: next.ticks.slice(0, 64) } : {}),
       },
     },
   }
+}
+
+/** The ticked boxes of a saved log, as the screen reads them. */
+export const ticksOf = (log: ExperimentLog): Record<string, boolean> =>
+  Object.fromEntries((log.ticks ?? []).map((key) => [key, true]))
+
+/** Ticks or unticks one box and keeps it, so a reload does not lose it. */
+export const withExperimentTick = (
+  progress: Progress,
+  slug: string,
+  key: string,
+): Progress => {
+  const ticks = logOf(progress.experiments, slug).ticks ?? []
+  const next = ticks.includes(key)
+    ? ticks.filter((tick) => tick !== key)
+    : [...ticks, key]
+  return withExperimentLog(progress, slug, { ticks: next })
 }
 
 export const hasText = (text: string) => text.trim().length >= MIN_NOTE

@@ -9,7 +9,9 @@ import {
   flowStage,
   logOf,
   tableNote,
+  ticksOf,
   withExperimentLog,
+  withExperimentTick,
 } from '@/lib/experiments/flow/utils'
 import type { FlowActions, FlowState } from '@/lib/experiments/types'
 import { findExperiment } from '@/lib/experiments/utils'
@@ -62,6 +64,30 @@ describe('withExperimentLog', () => {
 
   it('reads a missing log as empty', () => {
     expect(logOf({}, 'test')).toEqual(emptyLog())
+  })
+})
+
+describe('withExperimentTick', () => {
+  it('keeps ticked boxes, unticks on a second touch, and keeps the notes', () => {
+    const noted = withExperimentLog(EMPTY_PROGRESS, 'test', {
+      prediction: 'Elle flotte',
+    })
+    const once = withExperimentTick(noted, 'test', 's-0')
+    const twice = withExperimentTick(once, 'test', 'm-1')
+    expect(ticksOf(twice.experiments.test)).toEqual({
+      's-0': true,
+      'm-1': true,
+    })
+    expect(twice.experiments.test.prediction).toBe('Elle flotte')
+    const undone = withExperimentTick(twice, 'test', 's-0')
+    expect(ticksOf(undone.experiments.test)).toEqual({ 'm-1': true })
+  })
+
+  it('survives a later note and reads logs saved before ticks were kept', () => {
+    const ticked = withExperimentTick(EMPTY_PROGRESS, 'test', 's-2')
+    const typed = withExperimentLog(ticked, 'test', { observation: 'Rien' })
+    expect(typed.experiments.test.ticks).toEqual(['s-2'])
+    expect(ticksOf(emptyLog())).toEqual({})
   })
 })
 
