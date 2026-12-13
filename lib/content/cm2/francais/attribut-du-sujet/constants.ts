@@ -831,7 +831,11 @@ export const CM2_FRANCAIS_ATTRIBUT_DU_SUJET: Lesson = {
           text: 'La mésange attrape [un papillon].',
           category: 'cod',
         },
-        { id: 'a5', text: 'Ton dessin semble [terminé].', category: 'attribut' },
+        {
+          id: 'a5',
+          text: 'Ton dessin semble [terminé].',
+          category: 'attribut',
+        },
         { id: 'a6', text: 'Tu ranges [ton dessin].', category: 'cod' },
       ],
       hint: {

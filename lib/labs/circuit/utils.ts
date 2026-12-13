@@ -74,7 +74,10 @@ export const bulbGlows = (
     : isOut.map((out) => (out ? 'off' : 'full'))
 
 /** Loops in which the current runs on the two-bulb board. */
-export const closedLoops = (layout: CircuitLayout, isOut: readonly boolean[]) =>
+export const closedLoops = (
+  layout: CircuitLayout,
+  isOut: readonly boolean[],
+) =>
   layout === 'serie'
     ? Number(!isOut.some(Boolean))
     : isOut.filter((out) => !out).length
@@ -237,7 +240,8 @@ const buildSimple = (
   const mission = SIMPLE_MISSIONS[state.mission % SIMPLE_MISSIONS.length]
   const isLit = isLoopClosed(state)
   const isDone = isSimpleGoalMet(mission.goal, state)
-  const hint = state.hasMoved && !isDone ? simpleHint(mission.goal, state) : null
+  const hint =
+    state.hasMoved && !isDone ? simpleHint(mission.goal, state) : null
   const stats: StatItem[] = [
     {
       id: 'loop',
@@ -511,7 +515,9 @@ const buildPair = (
       {
         id: 'layout',
         label: text('layout'),
-        value: text(state.layout === 'serie' ? 'serieShort' : 'derivationShort'),
+        value: text(
+          state.layout === 'serie' ? 'serieShort' : 'derivationShort',
+        ),
         tone: 'accent',
       },
       {

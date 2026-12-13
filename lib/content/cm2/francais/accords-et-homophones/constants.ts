@@ -687,7 +687,13 @@ export const CM2_FRANCAIS_ACCORDS_ET_HOMOPHONES: Lesson = {
           lab: {
             id: 'tagger',
             mode: 'classes',
-            tags: ['verbe', 'preposition', 'conjonction', 'pronom', 'determinant'],
+            tags: [
+              'verbe',
+              'preposition',
+              'conjonction',
+              'pronom',
+              'determinant',
+            ],
             sentences: [
               {
                 tokens: [

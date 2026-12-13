@@ -82,7 +82,10 @@ export const CM2_SCIENCES_CHAINES_ET_RESEAUX_ALIMENTAIRES: Lesson = {
             [
               { fr: 'herbivore', es: 'herbívoro' },
               { fr: 'des végétaux', es: 'vegetales' },
-              { fr: 'le lapin, la sauterelle', es: 'el conejo, el saltamontes' },
+              {
+                fr: 'le lapin, la sauterelle',
+                es: 'el conejo, el saltamontes',
+              },
               {
                 fr: 'le paresseux, l’iguane vert',
                 es: 'el perezoso, la iguana verde',
@@ -363,7 +366,10 @@ export const CM2_SCIENCES_CHAINES_ET_RESEAUX_ALIMENTAIRES: Lesson = {
                 id: 'sauterelle',
                 text: { fr: 'La sauterelle', es: 'El saltamontes' },
               },
-              { id: 'grenouille', text: { fr: 'La grenouille', es: 'La rana' } },
+              {
+                id: 'grenouille',
+                text: { fr: 'La grenouille', es: 'La rana' },
+              },
               { id: 'serpent', text: { fr: 'Le serpent', es: 'La serpiente' } },
               { id: 'buse', text: { fr: 'La buse', es: 'El gavilán' } },
             ],

@@ -84,7 +84,10 @@ export const CM2_SCIENCES_LE_CORPS_HUMAIN: Lesson = {
               },
             ],
             [
-              { fr: 'La circulation du sang', es: 'La circulación de la sangre' },
+              {
+                fr: 'La circulation du sang',
+                es: 'La circulación de la sangre',
+              },
               {
                 fr: 'Elle transporte les nutriments, le dioxygène et les déchets.',
                 es: 'Transporta los nutrientes, el oxígeno y los desechos.',
@@ -108,7 +111,10 @@ export const CM2_SCIENCES_LE_CORPS_HUMAIN: Lesson = {
         {
           kind: 'callout',
           tone: 'methode',
-          title: { fr: 'Une question à garder', es: 'Una pregunta para guardar' },
+          title: {
+            fr: 'Une question à garder',
+            es: 'Una pregunta para guardar',
+          },
           body: {
             fr: 'Pourquoi le cœur bat-il plus vite quand on court ? Écris ta réponse maintenant. Tu la vérifieras plus loin en mesurant ton pouls.',
             es: '¿Por qué el corazón late más rápido cuando uno corre? Escribe tu respuesta ahora. La vas a comprobar más adelante midiendo tu pulso.',
@@ -342,7 +348,10 @@ export const CM2_SCIENCES_LE_CORPS_HUMAIN: Lesson = {
                 id: 'trachee',
                 text: { fr: 'Dans la trachée', es: 'En la tráquea' },
               },
-              { id: 'coeur', text: { fr: 'Dans le cœur', es: 'En el corazón' } },
+              {
+                id: 'coeur',
+                text: { fr: 'Dans le cœur', es: 'En el corazón' },
+              },
               {
                 id: 'estomac',
                 text: { fr: 'Dans l’estomac', es: 'En el estómago' },
@@ -577,7 +586,10 @@ export const CM2_SCIENCES_LE_CORPS_HUMAIN: Lesson = {
                 value: 132,
               },
               {
-                label: { fr: 'après 3 min de repos', es: 'tras 3 min de reposo' },
+                label: {
+                  fr: 'après 3 min de repos',
+                  es: 'tras 3 min de reposo',
+                },
                 value: 92,
               },
             ],
@@ -590,7 +602,10 @@ export const CM2_SCIENCES_LE_CORPS_HUMAIN: Lesson = {
         {
           kind: 'callout',
           tone: 'idee',
-          title: { fr: 'Ce que montre la mesure', es: 'Lo que muestra la medición' },
+          title: {
+            fr: 'Ce que montre la mesure',
+            es: 'Lo que muestra la medición',
+          },
           body: {
             fr: 'Pendant l’effort, les muscles travaillent plus. Ils demandent plus de dioxygène et de nutriments et produisent plus de dioxyde de carbone. Le cœur bat plus vite pour leur envoyer davantage de sang, et la respiration s’accélère pour échanger plus de gaz. Au repos, tout ralentit.',
             es: 'Durante el esfuerzo, los músculos trabajan más. Piden más oxígeno y nutrientes y producen más dióxido de carbono. El corazón late más rápido para enviarles más sangre, y la respiración se acelera para intercambiar más gases. En reposo, todo va más despacio.',
@@ -642,7 +657,10 @@ export const CM2_SCIENCES_LE_CORPS_HUMAIN: Lesson = {
           },
           headers: [
             { fr: 'Habitude', es: 'Hábito' },
-            { fr: 'Ce qui se passe dans le corps', es: 'Lo que pasa en el cuerpo' },
+            {
+              fr: 'Ce qui se passe dans le corps',
+              es: 'Lo que pasa en el cuerpo',
+            },
             { fr: 'Un repère', es: 'Una referencia' },
           ],
           rows: [

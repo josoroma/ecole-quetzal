@@ -97,7 +97,10 @@ export const CM2_MATHS_LONGUEURS_MASSES_CONTENANCES: Lesson = {
               es: '¿Qué se mide en cada situación?',
             },
             categories: [
-              { id: 'longueur', label: { fr: 'Une longueur', es: 'Una longitud' } },
+              {
+                id: 'longueur',
+                label: { fr: 'Une longueur', es: 'Una longitud' },
+              },
               { id: 'masse', label: { fr: 'Une masse', es: 'Una masa' } },
               {
                 id: 'contenance',
@@ -358,7 +361,10 @@ export const CM2_MATHS_LONGUEURS_MASSES_CONTENANCES: Lesson = {
         {
           kind: 'callout',
           tone: 'methode',
-          title: { fr: 'Multiplier ou diviser ?', es: '¿Multiplicar o dividir?' },
+          title: {
+            fr: 'Multiplier ou diviser ?',
+            es: '¿Multiplicar o dividir?',
+          },
           body: {
             fr: 'Vers une unité **plus petite**, il en faut plus : on **multiplie**. Vers une unité **plus grande**, il en faut moins : on **divise**.\n\nLa relation entre les deux unités dit par combien : 10, 100 ou 1 000.',
             es: 'Hacia una unidad **más pequeña**, hacen falta más: se **multiplica**. Hacia una unidad **más grande**, hacen falta menos: se **divide**.\n\nLa relación entre las dos unidades dice por cuánto: 10, 100 o 1 000.',

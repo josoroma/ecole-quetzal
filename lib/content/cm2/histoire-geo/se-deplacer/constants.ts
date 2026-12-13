@@ -1202,13 +1202,21 @@ export const CM2_HISTOIRE_GEO_SE_DEPLACER: Lesson = {
         { id: 'beaucoup', label: { fr: 'Beaucoup de CO2', es: 'Mucho CO2' } },
       ],
       items: [
-        { id: 'marche', text: { fr: 'la marche', es: 'caminar' }, category: 'peu' },
+        {
+          id: 'marche',
+          text: { fr: 'la marche', es: 'caminar' },
+          category: 'peu',
+        },
         {
           id: 'velo',
           text: { fr: 'le vélo', es: 'la bicicleta' },
           category: 'peu',
         },
-        { id: 'train', text: { fr: 'le train', es: 'el tren' }, category: 'peu' },
+        {
+          id: 'train',
+          text: { fr: 'le train', es: 'el tren' },
+          category: 'peu',
+        },
         {
           id: 'voiture-seul',
           text: {

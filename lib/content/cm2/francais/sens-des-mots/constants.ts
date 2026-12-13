@@ -592,7 +592,10 @@ export const CM2_FRANCAIS_SENS_DES_MOTS: Lesson = {
             options: [
               {
                 id: 'sens-1',
-                text: { fr: 'sens 1 : eau gelée', es: 'sentido 1: agua helada' },
+                text: {
+                  fr: 'sens 1 : eau gelée',
+                  es: 'sentido 1: agua helada',
+                },
               },
               {
                 id: 'sens-2',

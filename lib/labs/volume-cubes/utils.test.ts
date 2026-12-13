@@ -50,9 +50,12 @@ const withBlock = (block: CubeBlock, mission = 0, spread = 0) => ({
 })
 
 /** Builds the view, lets the test use one handler, and returns the state it leaves. */
-const act = (state: VolumeCubesState, use: (view: VolumeCubesView) => void) => {
+const act = (
+  state: VolumeCubesState,
+  apply: (view: VolumeCubesView) => void,
+) => {
   let next = state
-  use(
+  apply(
     buildVolumeCubes({ id: 'volume-cubes' }, state, 'fr', (change) => {
       next = change(next)
     }),

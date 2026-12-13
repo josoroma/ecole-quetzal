@@ -840,7 +840,10 @@ export const CM2_MATHS_DIVISION: Lesson = {
         es: 'Cada vez se calcula 30 ÷ 4. ¿Qué parte del resultado responde a la pregunta?',
       },
       categories: [
-        { id: 'quotient', label: { fr: 'Le quotient : 7', es: 'El cociente: 7' } },
+        {
+          id: 'quotient',
+          label: { fr: 'Le quotient : 7', es: 'El cociente: 7' },
+        },
         { id: 'reste', label: { fr: 'Le reste : 2', es: 'El residuo: 2' } },
         {
           id: 'decimal',

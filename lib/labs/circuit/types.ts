@@ -13,13 +13,7 @@ export type BulbGlow = 'off' | 'dim' | 'full'
 export type CircuitGuess = 'conducteur' | 'isolant'
 
 export type TestObjectId =
-  | 'cle'
-  | 'regle'
-  | 'piece'
-  | 'cuillere'
-  | 'ficelle'
-  | 'aluminium'
-  | 'mine'
+  'cle' | 'regle' | 'piece' | 'cuillere' | 'ficelle' | 'aluminium' | 'mine'
 
 /** An object the pupil puts in the gap of the circuit. */
 export type TestObject = {

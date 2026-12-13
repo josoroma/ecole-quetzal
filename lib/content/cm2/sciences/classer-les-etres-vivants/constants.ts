@@ -105,20 +105,8 @@ export const CM2_SCIENCES_CLASSER_LES_ETRES_VIVANTS: Lesson = {
               { fr: 'oui', es: 'sí' },
               { fr: 'oui', es: 'sí' },
             ],
-            [
-              { fr: 'Caillou', es: 'Piedra' },
-              'non',
-              'non',
-              'non',
-              'non',
-            ],
-            [
-              { fr: 'Vélo', es: 'Bicicleta' },
-              'non',
-              'non',
-              'non',
-              'non',
-            ],
+            [{ fr: 'Caillou', es: 'Piedra' }, 'non', 'non', 'non', 'non'],
+            [{ fr: 'Vélo', es: 'Bicicleta' }, 'non', 'non', 'non', 'non'],
           ],
         },
         {
@@ -154,7 +142,10 @@ export const CM2_SCIENCES_CLASSER_LES_ETRES_VIVANTS: Lesson = {
             options: [
               {
                 id: 'graine',
-                text: { fr: 'Une graine de haricot', es: 'Una semilla de frijol' },
+                text: {
+                  fr: 'Une graine de haricot',
+                  es: 'Una semilla de frijol',
+                },
               },
               { id: 'nuage', text: { fr: 'Un nuage', es: 'Una nube' } },
               { id: 'riviere', text: { fr: 'Une rivière', es: 'Un río' } },
@@ -320,13 +311,7 @@ export const CM2_SCIENCES_CLASSER_LES_ETRES_VIVANTS: Lesson = {
             { fr: 'Plumes', es: 'Plumas' },
           ],
           rows: [
-            [
-              { fr: 'Fourmi', es: 'Hormiga' },
-              'non',
-              'non',
-              'non',
-              'non',
-            ],
+            [{ fr: 'Fourmi', es: 'Hormiga' }, 'non', 'non', 'non', 'non'],
             [
               { fr: 'Truite', es: 'Trucha' },
               { fr: 'oui', es: 'sí' },

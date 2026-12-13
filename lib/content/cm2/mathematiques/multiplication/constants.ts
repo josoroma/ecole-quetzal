@@ -671,7 +671,10 @@ export const CM2_MATHS_MULTIPLICATION: Lesson = {
       id: 'deux-chiffres',
       kind: 'input',
       mode: 'number',
-      prompt: { fr: 'Pose et calcule 53 × 27.', es: 'Calcula 53 × 27 en columnas.' },
+      prompt: {
+        fr: 'Pose et calcule 53 × 27.',
+        es: 'Calcula 53 × 27 en columnas.',
+      },
       answers: ['1431'],
       hint: {
         fr: 'Deux lignes : 53 × 7, puis 53 × 20. Un ordre de grandeur : 50 × 30.',

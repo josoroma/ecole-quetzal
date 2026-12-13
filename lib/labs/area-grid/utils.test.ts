@@ -61,10 +61,10 @@ const withShape = (mode: AreaGridMode, mission: number, shape: GridShape) => ({
 const act = (
   mode: AreaGridMode,
   state: AreaGridState,
-  use: (view: AreaGridView) => void,
+  apply: (view: AreaGridView) => void,
 ) => {
   let next = state
-  use(
+  apply(
     buildAreaGrid({ id: 'area-grid', mode }, state, 'fr', (change) => {
       next = change(next)
     }),

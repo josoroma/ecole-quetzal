@@ -288,7 +288,10 @@ export const CM2_MATHS_ANGLES_ET_FIGURES: Lesson = {
             options: [
               {
                 id: 'isocele',
-                text: { fr: 'Un triangle isocèle', es: 'Un triángulo isósceles' },
+                text: {
+                  fr: 'Un triangle isocèle',
+                  es: 'Un triángulo isósceles',
+                },
               },
               {
                 id: 'equilateral',

@@ -980,7 +980,10 @@ export const CM2_MATHS_ADDITION_SOUSTRACTION_DECIMAUX: Lesson = {
     },
     {
       id: 'signe-environ',
-      front: { fr: 'Que veut dire le signe ≈ ?', es: '¿Qué significa el signo ≈?' },
+      front: {
+        fr: 'Que veut dire le signe ≈ ?',
+        es: '¿Qué significa el signo ≈?',
+      },
       back: {
         fr: '« Est à peu près égal à ».',
         es: '«Es aproximadamente igual a».',

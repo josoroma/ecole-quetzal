@@ -368,7 +368,10 @@ export const CM2_SCIENCES_ETATS_DE_L_EAU: Lesson = {
                 unit: 'g',
                 data: [
                   {
-                    label: { fr: 'Bocal avec la glace', es: 'Frasco con hielo' },
+                    label: {
+                      fr: 'Bocal avec la glace',
+                      es: 'Frasco con hielo',
+                    },
                     value: 250,
                   },
                   {

@@ -762,7 +762,10 @@ export const CM2_FRANCAIS_FAMILLES_DE_MOTS: Lesson = {
               es: '« Pliable » está formado sobre el radical de « plier » (doblar). ¿Cuál es su clase?',
             },
             options: [
-              { id: 'adjectif', text: { fr: 'un adjectif', es: 'un adjetivo' } },
+              {
+                id: 'adjectif',
+                text: { fr: 'un adjectif', es: 'un adjetivo' },
+              },
               { id: 'nom', text: { fr: 'un nom', es: 'un sustantivo' } },
               { id: 'verbe', text: { fr: 'un verbe', es: 'un verbo' } },
               { id: 'adverbe', text: { fr: 'un adverbe', es: 'un adverbio' } },
@@ -849,7 +852,14 @@ export const CM2_FRANCAIS_FAMILLES_DE_MOTS: Lesson = {
               fr: 'Le quetzal est un oiseau « frugivore ». Que mange-t-il surtout ? Écris un seul mot.',
               es: 'El quetzal es un ave « frugivore ». ¿Qué come sobre todo? Escribe una sola palabra.',
             },
-            answers: ['fruits', 'fruit', 'des fruits', 'frutas', 'fruta', 'frutos'],
+            answers: [
+              'fruits',
+              'fruit',
+              'des fruits',
+              'frutas',
+              'fruta',
+              'frutos',
+            ],
             hint: {
               fr: '-vore veut dire « qui mange ». Le début du mot ressemble à un mot que tu connais.',
               es: '-vore quiere decir « que come ». El principio de la palabra se parece a una que conoces.',
@@ -1092,7 +1102,10 @@ export const CM2_FRANCAIS_FAMILLES_DE_MOTS: Lesson = {
       categories: [
         { id: 'nom', label: { fr: 'Nom', es: 'Nom (sustantivo)' } },
         { id: 'verbe', label: { fr: 'Verbe', es: 'Verbe (verbo)' } },
-        { id: 'adjectif', label: { fr: 'Adjectif', es: 'Adjectif (adjetivo)' } },
+        {
+          id: 'adjectif',
+          label: { fr: 'Adjectif', es: 'Adjectif (adjetivo)' },
+        },
       ],
       items: [
         { id: 'lavage', text: 'lavage', category: 'nom' },

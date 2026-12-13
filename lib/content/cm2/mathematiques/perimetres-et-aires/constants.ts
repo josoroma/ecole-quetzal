@@ -37,7 +37,10 @@ export const CM2_MATHS_PERIMETRES_ET_AIRES: Lesson = {
   sections: [
     {
       id: 'tour-ou-surface',
-      title: { fr: 'Le tour ou la surface ?', es: '¿El contorno o la superficie?' },
+      title: {
+        fr: 'Le tour ou la surface ?',
+        es: '¿El contorno o la superficie?',
+      },
       blocks: [
         {
           kind: 'text',
@@ -86,7 +89,10 @@ export const CM2_MATHS_PERIMETRES_ET_AIRES: Lesson = {
               es: 'Para cada trabajo, ¿hay que conocer un perímetro o un área?',
             },
             categories: [
-              { id: 'perimetre', label: { fr: 'Un périmètre', es: 'Un perímetro' } },
+              {
+                id: 'perimetre',
+                label: { fr: 'Un périmètre', es: 'Un perímetro' },
+              },
               { id: 'aire', label: { fr: 'Une aire', es: 'Un área' } },
             ],
             items: [
@@ -951,7 +957,10 @@ export const CM2_MATHS_PERIMETRES_ET_AIRES: Lesson = {
         { id: 'surface', text: { fr: 'Sa surface', es: 'Su superficie' } },
         {
           id: 'tour',
-          text: { fr: 'La longueur de son tour', es: 'La longitud de su contorno' },
+          text: {
+            fr: 'La longueur de son tour',
+            es: 'La longitud de su contorno',
+          },
         },
         {
           id: 'cote',

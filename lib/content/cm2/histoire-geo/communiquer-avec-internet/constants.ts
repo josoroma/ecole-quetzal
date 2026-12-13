@@ -588,7 +588,10 @@ export const CM2_HISTOIRE_GEO_COMMUNIQUER_AVEC_INTERNET: Lesson = {
               es: '¿Cuáles de estas informaciones son datos personales?',
             },
             options: [
-              { id: 'adresse', text: { fr: 'Ton adresse', es: 'Tu dirección' } },
+              {
+                id: 'adresse',
+                text: { fr: 'Ton adresse', es: 'Tu dirección' },
+              },
               {
                 id: 'naissance',
                 text: {
@@ -1277,7 +1280,10 @@ export const CM2_HISTOIRE_GEO_COMMUNIQUER_AVEC_INTERNET: Lesson = {
         },
         {
           id: 'asie',
-          text: { fr: 'En Asie et dans le Pacifique', es: 'En Asia y el Pacífico' },
+          text: {
+            fr: 'En Asie et dans le Pacifique',
+            es: 'En Asia y el Pacífico',
+          },
         },
       ],
       answer: 'afrique',

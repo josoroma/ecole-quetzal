@@ -1520,7 +1520,10 @@ export const CM2_FRANCAIS_CLASSES_DE_MOTS: Lesson = {
     },
     {
       id: 'role-du-pronom',
-      front: { fr: 'À quoi sert un pronom ?', es: '¿Para qué sirve un pronombre?' },
+      front: {
+        fr: 'À quoi sert un pronom ?',
+        es: '¿Para qué sirve un pronombre?',
+      },
       back: {
         fr: 'Il remplace un nom ou un groupe de mots : « Les enfants » devient « ils ».',
         es: 'Reemplaza a un sustantivo o a un grupo de palabras: « Les enfants » se vuelve « ils ».',

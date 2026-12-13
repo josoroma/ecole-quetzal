@@ -477,7 +477,10 @@ export const CM2_FRANCAIS_SUJET_VERBE_COMPLEMENTS: Lesson = {
             es: 'Tres circunstancias que hay que reconocer',
           },
           headers: [
-            { fr: 'Complément circonstanciel', es: 'Complemento circunstancial' },
+            {
+              fr: 'Complément circonstanciel',
+              es: 'Complemento circunstancial',
+            },
             { fr: 'Question', es: 'Pregunta' },
             { fr: 'Exemples', es: 'Ejemplos' },
           ],
