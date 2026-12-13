@@ -1,6 +1,27 @@
-import { describe, expect, it } from 'vitest'
+import { afterEach, describe, expect, it, vi } from 'vitest'
 
-import { pickVoice, splitSentences } from '@/lib/speech/utils'
+import { hasVoiceFor, pickVoice, splitSentences } from '@/lib/speech/utils'
+
+describe('hasVoiceFor', () => {
+  afterEach(() => {
+    vi.unstubAllGlobals()
+  })
+
+  it('needs a voice of the language, not just speech', () => {
+    vi.stubGlobal('window', {
+      speechSynthesis: {
+        getVoices: () => [{ lang: 'es-MX', name: 'Paulina' }],
+      },
+    })
+    expect(hasVoiceFor('es-MX')).toBe(true)
+    expect(hasVoiceFor('fr-FR')).toBe(false)
+  })
+
+  it('is false where the browser cannot speak', () => {
+    vi.stubGlobal('window', {})
+    expect(hasVoiceFor('fr-FR')).toBe(false)
+  })
+})
 
 describe('pickVoice', () => {
   const voices = [

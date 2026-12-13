@@ -28,3 +28,19 @@ export const canSpeak = () =>
   typeof window !== 'undefined' && 'speechSynthesis' in window
 
 export const cannotSpeak = () => false
+
+/**
+ * True when the device has a voice for this language tag. Without one the
+ * browser falls back to another language's voice, which would read French with
+ * a Spanish accent: better to ask an adult. Never call during render on the server.
+ */
+export const hasVoiceFor = (lang: string) =>
+  canSpeak() && pickVoice(window.speechSynthesis.getVoices(), lang) !== null
+
+/** Voices of some browsers arrive after the page: tell React when they do. */
+export const subscribeVoices = (notify: () => void) => {
+  if (!canSpeak()) return () => undefined
+  window.speechSynthesis.addEventListener('voiceschanged', notify)
+  return () =>
+    window.speechSynthesis.removeEventListener('voiceschanged', notify)
+}

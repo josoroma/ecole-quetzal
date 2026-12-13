@@ -1,17 +1,23 @@
 import { useEffect, useState, useSyncExternalStore } from 'react'
 
 import { SPEECH_LANG } from '@/lib/i18n/constants'
-import { subscribeNever } from '@/lib/site/utils'
-import { canSpeak, cannotSpeak, pickVoice } from '@/lib/speech/utils'
+import {
+  canSpeak,
+  cannotSpeak,
+  hasVoiceFor,
+  pickVoice,
+  subscribeVoices,
+} from '@/lib/speech/utils'
 
 /**
  * Reads text aloud with the voices installed on the device. `speaking` is the
  * id of what is being read, so each button knows whether it is the one playing.
+ * `isSupported` is false when no voice of the language is installed.
  */
 export const useSpeech = (language: 'fr' | 'es' | 'en') => {
   const isSupported = useSyncExternalStore(
-    subscribeNever,
-    canSpeak,
+    subscribeVoices,
+    () => hasVoiceFor(SPEECH_LANG[language]),
     cannotSpeak,
   )
   const [speaking, setSpeaking] = useState<string | null>(null)

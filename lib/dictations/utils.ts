@@ -17,7 +17,7 @@ import { formatGrade } from '@/lib/format/utils'
 import type { Locale } from '@/lib/i18n/types'
 import { plural, tx } from '@/lib/i18n/utils'
 import type { Progress } from '@/lib/progress/schema'
-import { canSpeak, pickVoice } from '@/lib/speech/utils'
+import { hasVoiceFor } from '@/lib/speech/utils'
 import { bestScore } from '@/lib/progress/utils'
 
 const TOKEN = /[\p{L}\p{N}]+(?:['-][\p{L}\p{N}]+)*|[^\s\p{L}\p{N}]/gu
@@ -231,16 +231,7 @@ export const buildDictationLevels = (
   })).filter((level) => level.rows.length > 0)
 
 /** True when the device has a French voice. Never call during render on the server. */
-export const hasFrenchVoice = () =>
-  canSpeak() && pickVoice(window.speechSynthesis.getVoices(), 'fr-FR') !== null
-
-/** Voices of some browsers arrive after the page: tell React when they do. */
-export const subscribeVoices = (notify: () => void) => {
-  if (!canSpeak()) return () => undefined
-  window.speechSynthesis.addEventListener('voiceschanged', notify)
-  return () =>
-    window.speechSynthesis.removeEventListener('voiceschanged', notify)
-}
+export const hasFrenchVoice = () => hasVoiceFor('fr-FR')
 
 export const noFrenchVoice = () => false
 
