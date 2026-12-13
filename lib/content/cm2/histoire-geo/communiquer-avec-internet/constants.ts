@@ -369,8 +369,8 @@ export const CM2_HISTOIRE_GEO_COMMUNIQUER_AVEC_INTERNET: Lesson = {
         {
           kind: 'text',
           body: {
-            fr: "Environ deux habitants de la Terre sur trois utilisent Internet. Un sur trois n'y a donc pas accès. Ces nombres changent chaque année : la part des personnes connectées augmente.\n\nL'écart est grand entre les régions du monde. Il existe aussi à l'intérieur d'un même pays.",
-            es: 'Más o menos dos de cada tres habitantes de la Tierra usan Internet. Uno de cada tres, entonces, no tiene acceso. Esos números cambian cada año: la parte de las personas conectadas aumenta.\n\nLa diferencia es grande entre las regiones del mundo. También existe dentro de un mismo país.',
+            fr: "Environ trois habitants de la Terre sur quatre utilisent Internet. Un sur quatre n'est donc pas connecté. Ces nombres changent chaque année : la part des personnes connectées augmente.\n\nL'écart est grand entre les régions du monde. Il existe aussi à l'intérieur d'un même pays.",
+            es: 'Más o menos tres de cada cuatro habitantes de la Tierra usan Internet. Uno de cada cuatro, entonces, no está conectado. Esos números cambian cada año: la parte de las personas conectadas aumenta.\n\nLa diferencia es grande entre las regiones del mundo. También existe dentro de un mismo país.',
           },
         },
         {
@@ -391,7 +391,7 @@ export const CM2_HISTOIRE_GEO_COMMUNIQUER_AVEC_INTERNET: Lesson = {
               { label: { fr: 'Amériques', es: 'Américas' }, value: 9 },
               {
                 label: { fr: 'Asie et Pacifique', es: 'Asia y Pacífico' },
-                value: 7,
+                value: 8,
               },
               { label: { fr: 'Afrique', es: 'África' }, value: 4 },
               { label: { fr: 'Monde', es: 'Mundo' }, value: 7 },
@@ -639,8 +639,8 @@ export const CM2_HISTOIRE_GEO_COMMUNIQUER_AVEC_INTERNET: Lesson = {
       es: 'Un mensaje cruza el mundo en unos segundos. La distancia cuenta menos, pero la diferencia horaria sigue ahí.',
     },
     {
-      fr: 'Environ deux habitants de la Terre sur trois sont connectés. L’accès dépend du lieu, du prix, de l’électricité et de ce qu’on a appris.',
-      es: 'Más o menos dos de cada tres habitantes de la Tierra están conectados. El acceso depende del lugar, del precio, de la electricidad y de lo que se ha aprendido.',
+      fr: 'Environ trois habitants de la Terre sur quatre sont connectés. L’accès dépend du lieu, du prix, de l’électricité et de ce qu’on a appris.',
+      es: 'Más o menos tres de cada cuatro habitantes de la Tierra están conectados. El acceso depende del lugar, del precio, de la electricidad y de lo que se ha aprendido.',
     },
     {
       fr: 'Je garde pour moi mes **données personnelles** et je choisis des mots de passe longs, différents pour chaque service.',
@@ -1052,8 +1052,8 @@ export const CM2_HISTOIRE_GEO_COMMUNIQUER_AVEC_INTERNET: Lesson = {
               es: 'uno de cada diez habitantes',
             },
             {
-              fr: 'deux habitants sur trois',
-              es: 'dos de cada tres habitantes',
+              fr: 'trois habitants sur quatre',
+              es: 'tres de cada cuatro habitantes',
             },
             { fr: 'tous les habitants', es: 'todos los habitantes' },
           ],
@@ -1085,8 +1085,8 @@ export const CM2_HISTOIRE_GEO_COMMUNIQUER_AVEC_INTERNET: Lesson = {
         es: 'Vuelve a leer el gráfico de las regiones del mundo y el recuadro que le sigue.',
       },
       explanation: {
-        fr: 'Environ deux habitants sur trois sont connectés. Les installations arrivent d’abord là où vivent beaucoup de personnes. L’écart qui en résulte est la fracture numérique.',
-        es: 'Más o menos dos de cada tres habitantes están conectados. Las instalaciones llegan primero adonde viven muchas personas. La diferencia que resulta es la brecha digital.',
+        fr: 'Environ trois habitants sur quatre sont connectés. Les installations arrivent d’abord là où vivent beaucoup de personnes. L’écart qui en résulte est la fracture numérique.',
+        es: 'Más o menos tres de cada cuatro habitantes están conectados. Las instalaciones llegan primero adonde viven muchas personas. La diferencia que resulta es la brecha digital.',
       },
     },
     {

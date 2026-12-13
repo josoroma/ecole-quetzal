@@ -332,8 +332,8 @@ export const CM2_HISTOIRE_GEO_L_AGE_INDUSTRIEL: Lesson = {
             [
               '1841',
               {
-                fr: '8 ans, dans les usines de plus de 20 ouvriers',
-                es: '8 años, en las fábricas de más de 20 obreros',
+                fr: '8 ans, dans les usines à machines et les ateliers de plus de 20 ouvriers',
+                es: '8 años, en las fábricas con máquinas y los talleres de más de 20 obreros',
               },
               {
                 fr: 'de 8 à 12 ans, 8 heures par jour au plus',
@@ -465,8 +465,8 @@ export const CM2_HISTOIRE_GEO_L_AGE_INDUSTRIEL: Lesson = {
             ],
           },
           caption: {
-            fr: 'Chiffres arrondis. En 1914, le train arrive dans la plupart des petites villes.',
-            es: 'Cifras redondeadas. En 1914, el tren llega a la mayoría de las ciudades pequeñas.',
+            fr: 'Chiffres arrondis, sans les petites lignes locales. En 1914, le train arrive dans la plupart des petites villes.',
+            es: 'Cifras redondeadas, sin contar las pequeñas líneas locales. En 1914, el tren llega a la mayoría de las ciudades pequeñas.',
           },
         },
         {
@@ -1414,7 +1414,14 @@ export const CM2_HISTOIRE_GEO_L_AGE_INDUSTRIEL: Lesson = {
         fr: 'Comment appelle-t-on le gaz qui provoque des explosions dans les mines de charbon ?',
         es: '¿Cómo se llama el gas que provoca explosiones en las minas de carbón?',
       },
-      answers: ['grisou', 'le grisou', 'grisú', 'el grisú', 'grisu'],
+      answers: [
+        'grisou',
+        'le grisou',
+        'grisú',
+        'el grisú',
+        'grisu',
+        'el grisu',
+      ],
       explanation: {
         fr: "C'est le grisou. En 1906, à Courrières, une explosion tue 1 099 mineurs.",
         es: 'Es el grisú (*grisou* en francés). En 1906, en Courrières, una explosión mata a 1 099 mineros.',

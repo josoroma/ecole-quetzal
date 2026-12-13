@@ -433,8 +433,8 @@ export const CM2_HISTOIRE_GEO_LA_CONSTRUCTION_EUROPEENNE: Lesson = {
             [
               { fr: 'Les voyages', es: 'Los viajes' },
               {
-                fr: 'Pas de contrôle aux frontières de l’espace Schengen, en temps normal',
-                es: 'Sin control en las fronteras del espacio Schengen, en tiempos normales',
+                fr: 'Pas de contrôle aux frontières entre les pays de l’espace Schengen, en temps normal',
+                es: 'Sin control en las fronteras entre los países del espacio Schengen, en tiempos normales',
               },
             ],
             [
@@ -468,8 +468,8 @@ export const CM2_HISTOIRE_GEO_LA_CONSTRUCTION_EUROPEENNE: Lesson = {
             [
               { fr: 'Les chargeurs', es: 'Los cargadores' },
               {
-                fr: 'Depuis fin 2024, les téléphones neufs utilisent le même chargeur USB-C.',
-                es: 'Desde fines de 2024, los celulares nuevos usan el mismo cargador USB-C.',
+                fr: 'Depuis fin 2024, les téléphones neufs vendus dans l’Union se rechargent tous avec un câble USB-C.',
+                es: 'Desde fines de 2024, todos los celulares nuevos que se venden en la Unión se cargan con un cable USB-C.',
               },
             ],
           ],
@@ -482,8 +482,8 @@ export const CM2_HISTOIRE_GEO_LA_CONSTRUCTION_EUROPEENNE: Lesson = {
             es: 'Europa y Unión Europea',
           },
           body: {
-            fr: 'L’Europe est un continent de plus de quarante pays. L’Union européenne en réunit 27. La Suisse, la Norvège ou la Serbie sont en Europe, mais pas dans l’Union. Et tous les pays de l’Union n’ont pas l’euro : le Danemark, la Suède ou la Pologne gardent leur monnaie.',
-            es: 'Europa es un continente de más de cuarenta países. La Unión Europea reúne a 27. Suiza, Noruega o Serbia están en Europa, pero no en la Unión. Y no todos los países de la Unión tienen el euro: Dinamarca, Suecia o Polonia conservan su moneda.',
+            fr: 'L’Europe est un continent de plus de quarante pays. L’Union européenne en réunit 27. La Suisse, la Norvège, l’Islande ou la Serbie sont en Europe, mais pas dans l’Union. Et tous les pays de l’Union n’ont pas l’euro : le Danemark, la Suède ou la Pologne gardent leur monnaie.',
+            es: 'Europa es un continente de más de cuarenta países. La Unión Europea reúne a 27. Suiza, Noruega, Islandia o Serbia están en Europa, pero no en la Unión. Y no todos los países de la Unión tienen el euro: Dinamarca, Suecia o Polonia conservan su moneda.',
           },
         },
         {
@@ -1021,8 +1021,8 @@ export const CM2_HISTOIRE_GEO_LA_CONSTRUCTION_EUROPEENNE: Lesson = {
         {
           id: 'frontieres',
           text: {
-            fr: 'Passer les frontières de l’espace Schengen sans contrôle, en temps normal',
-            es: 'Cruzar las fronteras del espacio Schengen sin control, en tiempos normales',
+            fr: 'Passer les frontières entre les pays de l’espace Schengen sans contrôle, en temps normal',
+            es: 'Cruzar las fronteras entre los países del espacio Schengen sin control, en tiempos normales',
           },
         },
         {
@@ -1153,7 +1153,7 @@ export const CM2_HISTOIRE_GEO_LA_CONSTRUCTION_EUROPEENNE: Lesson = {
       kind: 'input',
       mode: 'number',
       prompt: {
-        fr: 'En 2027, on fêtera l’anniversaire des traités de Rome, signés en 1957. Ce sera leur combientième anniversaire ?',
+        fr: 'En 2027, on fêtera l’anniversaire des traités de Rome, signés en 1957. Combien d’années se seront écoulées depuis leur signature ?',
         es: 'En 2027 se celebrará el aniversario de los tratados de Roma, firmados en 1957. ¿Cuántos años cumplirán?',
       },
       answers: ['70'],

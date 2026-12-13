@@ -149,8 +149,8 @@ export const CM2_HISTOIRE_GEO_LA_PREMIERE_GUERRE_MONDIALE: Lesson = {
               {
                 year: 1915,
                 label: {
-                  fr: 'Premiers gaz de combat',
-                  es: 'Primeros gases de combate',
+                  fr: 'Première grande attaque au gaz',
+                  es: 'Primer gran ataque con gas',
                 },
                 detail: {
                   fr: 'En avril, l’armée allemande lâche un gaz toxique près d’Ypres, en Belgique. Les deux camps en utilisent ensuite.',
@@ -294,8 +294,8 @@ export const CM2_HISTOIRE_GEO_LA_PREMIERE_GUERRE_MONDIALE: Lesson = {
             },
             {
               text: {
-                fr: 'Fin 1914 : personne ne peut avancer. Les deux armées creusent des tranchées face à face, sur environ 700 kilomètres, de la mer du Nord à la Suisse.',
-                es: 'Fines de 1914: nadie puede avanzar. Los dos ejércitos cavan trincheras frente a frente, a lo largo de unos 700 kilómetros, del mar del Norte a Suiza.',
+                fr: 'Fin 1914 : personne ne peut avancer. Les deux armées creusent des tranchées face à face, sur plus de 700 kilomètres, de la mer du Nord à la Suisse.',
+                es: 'Fines de 1914: nadie puede avanzar. Los dos ejércitos cavan trincheras frente a frente, a lo largo de más de 700 kilómetros, del mar del Norte a Suiza.',
               },
             },
           ],
@@ -382,8 +382,8 @@ export const CM2_HISTOIRE_GEO_LA_PREMIERE_GUERRE_MONDIALE: Lesson = {
               es: 'Vuelve a leer el último paso de 1914.',
             },
             explanation: {
-              fr: 'Vrai. Aucune armée ne peut plus avancer. Les deux s’enterrent face à face sur environ 700 kilomètres.',
-              es: 'Verdadero. Ningún ejército puede avanzar. Los dos se entierran frente a frente a lo largo de unos 700 kilómetros.',
+              fr: 'Vrai. Aucune armée ne peut plus avancer. Les deux s’enterrent face à face sur plus de 700 kilomètres.',
+              es: 'Verdadero. Ningún ejército puede avanzar. Los dos se entierran frente a frente a lo largo de más de 700 kilómetros.',
             },
           },
         },
@@ -456,8 +456,8 @@ export const CM2_HISTOIRE_GEO_LA_PREMIERE_GUERRE_MONDIALE: Lesson = {
             es: 'Los «tiradores senegaleses»',
           },
           body: {
-            fr: 'On appelle ainsi les soldats d’Afrique de l’Ouest et d’Afrique centrale. Ils ne viennent pas tous du Sénégal : le nom vient du premier régiment, créé au Sénégal.',
-            es: 'Así se llama a los soldados de África Occidental y de África Central. No todos vienen de Senegal: el nombre viene del primer regimiento, creado en Senegal.',
+            fr: 'On appelle ainsi les soldats d’Afrique de l’Ouest et d’Afrique centrale. Ils ne viennent pas tous du Sénégal : le nom vient du premier bataillon, créé au Sénégal en 1857.',
+            es: 'Así se llama a los soldados de África Occidental y de África Central. No todos vienen de Senegal: el nombre viene del primer batallón, creado en Senegal en 1857.',
           },
         },
         {
@@ -482,8 +482,8 @@ export const CM2_HISTOIRE_GEO_LA_PREMIERE_GUERRE_MONDIALE: Lesson = {
               es: 'Vuelve a leer de dónde viene su nombre.',
             },
             explanation: {
-              fr: 'Faux. Ils viennent de toute l’Afrique de l’Ouest et d’Afrique centrale. Le nom vient seulement du premier régiment.',
-              es: 'Falso. Vienen de toda África Occidental y de África Central. El nombre viene solo del primer regimiento.',
+              fr: 'Faux. Ils viennent de toute l’Afrique de l’Ouest et d’Afrique centrale. Le nom vient seulement du premier bataillon.',
+              es: 'Falso. Vienen de toda África Occidental y de África Central. El nombre viene solo del primer batallón.',
             },
           },
         },
@@ -630,15 +630,15 @@ export const CM2_HISTOIRE_GEO_LA_PREMIERE_GUERRE_MONDIALE: Lesson = {
           },
           visual: { kind: 'grid', rows: 1, cols: 6, filled: 1 },
           caption: {
-            fr: 'Selon les estimations des historiens, entre 1,3 et 1,4 million de soldats français sont morts. Des millions d’autres sont blessés.',
-            es: 'Según las estimaciones de los historiadores, murieron entre 1,3 y 1,4 millones de soldados franceses. Millones más quedaron heridos.',
+            fr: 'Selon les estimations des historiens, environ 1,4 million de soldats français sont morts. Des millions d’autres sont blessés.',
+            es: 'Según las estimaciones de los historiadores, murieron unos 1,4 millones de soldados franceses. Millones más quedaron heridos.',
           },
         },
         {
           kind: 'text',
           body: {
-            fr: 'Dans le monde, 9 à 10 millions de soldats sont morts, selon les estimations. Des millions de civils aussi. En France, des soldats reviennent avec le visage abîmé : on les appelle les **gueules cassées**. Des centaines de milliers d’enfants ont perdu leur père. Dans le nord-est, des villages entiers sont détruits ; autour de Verdun, plusieurs n’ont jamais été reconstruits.',
-            es: 'En el mundo murieron entre 9 y 10 millones de soldados, según las estimaciones. También millones de civiles. En Francia, algunos soldados vuelven con el rostro destrozado: los llaman *gueules cassées* («caras rotas»). Cientos de miles de niños perdieron a su padre. En el noreste, pueblos enteros quedan destruidos; alrededor de Verdún, varios nunca se reconstruyeron.',
+            fr: 'Dans le monde, entre 8 et 10 millions de soldats sont morts, selon les estimations. Des millions de civils aussi. En France, des soldats reviennent avec le visage abîmé : on les appelle les **gueules cassées**. Des centaines de milliers d’enfants ont perdu leur père. Dans le nord-est, des villages entiers sont détruits ; autour de Verdun, plusieurs n’ont jamais été reconstruits.',
+            es: 'En el mundo murieron entre 8 y 10 millones de soldados, según las estimaciones. También millones de civiles. En Francia, algunos soldados vuelven con el rostro destrozado: los llaman *gueules cassées* («caras rotas»). Cientos de miles de niños perdieron a su padre. En el noreste, pueblos enteros quedan destruidos; alrededor de Verdún, varios nunca se reconstruyeron.',
           },
         },
         {
@@ -875,8 +875,8 @@ export const CM2_HISTOIRE_GEO_LA_PREMIERE_GUERRE_MONDIALE: Lesson = {
       es: 'Cientos de miles de soldados vienen de las **colonias**. En la retaguardia, las mujeres reemplazan a los hombres en el campo y en la fábrica.',
     },
     {
-      fr: 'L’**armistice** du 11 novembre 1918 arrête les combats. Entre 1,3 et 1,4 million de soldats français sont morts.',
-      es: 'El **armisticio** del 11 de noviembre de 1918 detiene los combates. Murieron entre 1,3 y 1,4 millones de soldados franceses.',
+      fr: 'L’**armistice** du 11 novembre 1918 arrête les combats. Environ 1,4 million de soldats français sont morts.',
+      es: 'El **armisticio** del 11 de noviembre de 1918 detiene los combates. Murieron unos 1,4 millones de soldados franceses.',
     },
     {
       fr: 'Presque chaque commune a son **monument aux morts**. Chaque 11 novembre, on s’y rassemble pour se souvenir.',
@@ -1541,8 +1541,8 @@ export const CM2_HISTOIRE_GEO_LA_PREMIERE_GUERRE_MONDIALE: Lesson = {
       ],
       answer: 'afrique-ouest',
       explanation: {
-        fr: 'Le nom vient du premier régiment, créé au Sénégal. Les soldats viennent de nombreux territoires d’Afrique de l’Ouest et d’Afrique centrale.',
-        es: 'El nombre viene del primer regimiento, creado en Senegal. Los soldados vienen de muchos territorios de África Occidental y de África Central.',
+        fr: 'Le nom vient du premier bataillon, créé au Sénégal. Les soldats viennent de nombreux territoires d’Afrique de l’Ouest et d’Afrique centrale.',
+        es: 'El nombre viene del primer batallón, creado en Senegal. Los soldados vienen de muchos territorios de África Occidental y de África Central.',
       },
     },
     {
