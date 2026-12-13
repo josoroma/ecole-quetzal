@@ -187,8 +187,8 @@ export const CM2_HISTOIRE_GEO_MIEUX_HABITER: Lesson = {
         {
           kind: 'text',
           body: {
-            fr: "En France, chaque habitant produit plus de 500 kilos de déchets par an. Cela fait plus d'un kilo par jour. Ce nombre varie selon les années et les communes.\n\nUn **déchet** est ce qu'on jette parce qu'on n'en a plus l'usage. **Trier**, c'est séparer les déchets selon leur matière. **Recycler**, c'est utiliser la matière d'un déchet pour fabriquer un nouvel objet.",
-            es: 'En Francia, cada habitante produce más de 500 kilos de basura por año. Es más de un kilo por día. Ese número varía según los años y los municipios.\n\nUn **desecho** (*déchet*) es lo que se bota porque ya no se usa. **Separar** (*trier*) es clasificar los desechos según su material. **Reciclar** (*recycler*) es usar el material de un desecho para fabricar un objeto nuevo.',
+            fr: "En France, chaque habitant jette plus de 500 kilos de déchets de la maison par an. Cela fait plus d'un kilo par jour. Ce nombre varie selon les années et les communes.\n\nUn **déchet** est ce qu'on jette parce qu'on n'en a plus l'usage. **Trier**, c'est séparer les déchets selon leur matière. **Recycler**, c'est utiliser la matière d'un déchet pour fabriquer un nouvel objet.",
+            es: 'En Francia, cada habitante bota más de 500 kilos de basura de la casa por año. Es más de un kilo por día. Ese número varía según los años y los municipios.\n\nUn **desecho** (*déchet*) es lo que se bota porque ya no se usa. **Separar** (*trier*) es clasificar los desechos según su material. **Reciclar** (*recycler*) es usar el material de un desecho para fabricar un objeto nuevo.',
           },
         },
         {
@@ -302,7 +302,7 @@ export const CM2_HISTOIRE_GEO_MIEUX_HABITER: Lesson = {
             kind: 'choice',
             prompt: {
               fr: 'Que veut dire « recycler » ?',
-              es: '¿Qué quiere decir « recycler » (reciclar)?',
+              es: '¿Qué quiere decir «recycler» (reciclar)?',
             },
             options: [
               {
@@ -421,7 +421,7 @@ export const CM2_HISTOIRE_GEO_MIEUX_HABITER: Lesson = {
           title: { fr: 'Deux exemples', es: 'Dos ejemplos' },
           body: {
             fr: 'À Grenoble, l’écoquartier de Bonne a été construit sur le terrain d’une ancienne caserne militaire. À Fribourg-en-Brisgau, en Allemagne, le quartier Vauban est connu pour ses rues presque sans voitures.\n\nEn France, l’État donne un label « ÉcoQuartier » aux projets qui respectent une liste d’engagements.',
-            es: 'En Grenoble, el ecobarrio de Bonne se construyó en el terreno de un antiguo cuartel militar. En Friburgo de Brisgovia (Alemania), el barrio Vauban es conocido por sus calles casi sin carros.\n\nEn Francia, el Estado da un sello « ÉcoQuartier » a los proyectos que respetan una lista de compromisos.',
+            es: 'En Grenoble, el ecobarrio de Bonne se construyó en el terreno de un antiguo cuartel militar. En Friburgo de Brisgovia (Alemania), el barrio Vauban es conocido por sus calles casi sin carros.\n\nEn Francia, el Estado da un sello «ÉcoQuartier» a los proyectos que respetan una lista de compromisos.',
           },
         },
         {
@@ -458,7 +458,7 @@ export const CM2_HISTOIRE_GEO_MIEUX_HABITER: Lesson = {
             ],
             answer: 'energie',
             hint: {
-              fr: 'Un bâtiment isolé ressemble à une gourde qui garde la boisson chaude ou froide.',
+              fr: 'Un bâtiment isolé ressemble à une bouteille isotherme, qui garde la boisson chaude ou froide.',
               es: 'Un edificio aislado se parece a un termo que mantiene la bebida caliente o fría.',
             },
             explanation: {
@@ -671,7 +671,7 @@ export const CM2_HISTOIRE_GEO_MIEUX_HABITER: Lesson = {
             answer: 'besoins',
             hint: {
               fr: 'Le mot « durable » parle ici du temps : aujourd’hui et demain.',
-              es: 'La palabra « durable » habla aquí del tiempo: hoy y mañana.',
+              es: 'La palabra «durable» habla aquí del tiempo: hoy y mañana.',
             },
             explanation: {
               fr: 'Le développement durable pense aux habitants d’aujourd’hui et à ceux de demain. On continue à construire et à fabriquer, mais en ménageant l’eau, l’énergie, les sols et le vivant.',
@@ -1115,7 +1115,7 @@ export const CM2_HISTOIRE_GEO_MIEUX_HABITER: Lesson = {
       ],
       hint: {
         fr: '« Ruisseler », c’est couler à la surface ; « s’infiltrer », c’est entrer dans le sol.',
-        es: '« Ruisseler » es correr por la superficie; « s’infiltrer » es entrar en el suelo.',
+        es: '«Ruisseler» es correr por la superficie; «s’infiltrer» es entrar en el suelo.',
       },
       explanation: {
         fr: 'Le bitume est imperméable : l’eau ruisselle. La terre la laisse s’infiltrer. Les arbres rafraîchissent l’air par leur ombre et par la vapeur d’eau de leurs feuilles.',
@@ -1238,7 +1238,7 @@ export const CM2_HISTOIRE_GEO_MIEUX_HABITER: Lesson = {
       kind: 'choice',
       prompt: {
         fr: 'Qu’est-ce qu’une trame verte ?',
-        es: '¿Qué es una « trame verte »?',
+        es: '¿Qué es una «trame verte»?',
       },
       options: [
         {
@@ -1537,7 +1537,7 @@ export const CM2_HISTOIRE_GEO_MIEUX_HABITER: Lesson = {
       id: 'trame-verte',
       front: {
         fr: 'Qu’est-ce qu’une trame verte ?',
-        es: '¿Qué es una « trame verte »?',
+        es: '¿Qué es una «trame verte»?',
       },
       back: {
         fr: 'Des bandes plantées qui relient les espaces verts d’une ville.',

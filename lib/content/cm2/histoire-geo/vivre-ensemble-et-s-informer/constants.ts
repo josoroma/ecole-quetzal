@@ -210,8 +210,8 @@ export const CM2_HISTOIRE_GEO_VIVRE_ENSEMBLE_ET_S_INFORMER: Lesson = {
             },
             {
               text: {
-                fr: 'En France, deux numéros gratuits répondent aux enfants : le **119** pour un enfant en danger, le **3018** pour le harcèlement en ligne. Si tu vis dans un autre pays, demande à un adulte de confiance quel numéro y existe.',
-                es: 'En Francia, dos números gratuitos atienden a los niños: el **119** para un niño en peligro y el **3018** para el acoso en línea. Si vives en otro país, pregúntale a un adulto de confianza qué número existe allí.',
+                fr: 'En France, deux numéros gratuits répondent aux enfants. Le **119** répond jour et nuit à un enfant en danger. Le **3018** aide contre le harcèlement, à l’école ou en ligne. On peut aussi écrire au 3018, sur son site ou dans son application. Si tu vis dans un autre pays, demande à un adulte de confiance quel numéro y existe.',
+                es: 'En Francia, dos números gratuitos atienden a los niños. El **119** atiende de día y de noche a un niño en peligro. El **3018** ayuda contra el acoso, en la escuela o en línea. También se le puede escribir al 3018, en su sitio web o en su aplicación. Si vives en otro país, pregúntale a un adulto de confianza qué número existe allí.',
               },
             },
           ],
@@ -1076,8 +1076,8 @@ export const CM2_HISTOIRE_GEO_VIVRE_ENSEMBLE_ET_S_INFORMER: Lesson = {
         es: 'Tiene tres cifras. Aparece en los pasos para actuar si eres víctima o testigo.',
       },
       explanation: {
-        fr: 'Le 119 est gratuit et répond aux enfants en danger. Le 3018 répond pour le harcèlement en ligne. Hors de France, un adulte de confiance peut t’aider à trouver le numéro de ton pays.',
-        es: 'El 119 es gratuito y atiende a los niños en peligro. El 3018 atiende el acoso en línea. Fuera de Francia, un adulto de confianza puede ayudarte a encontrar el número de tu país.',
+        fr: 'Le 119 est gratuit et répond aux enfants en danger. Le 3018 répond pour le harcèlement, à l’école ou en ligne. Hors de France, un adulte de confiance peut t’aider à trouver le numéro de ton pays.',
+        es: 'El 119 es gratuito y atiende a los niños en peligro. El 3018 atiende el acoso, en la escuela o en línea. Fuera de Francia, un adulto de confianza puede ayudarte a encontrar el número de tu país.',
       },
     },
     {
@@ -1441,7 +1441,7 @@ export const CM2_HISTOIRE_GEO_VIVRE_ENSEMBLE_ET_S_INFORMER: Lesson = {
         {
           id: 'vote',
           text: {
-            fr: 'Les femmes votent plus tard que les hommes.',
+            fr: 'Les femmes doivent être plus âgées que les hommes pour voter.',
             es: 'Las mujeres votan a una edad mayor que los hombres.',
           },
         },

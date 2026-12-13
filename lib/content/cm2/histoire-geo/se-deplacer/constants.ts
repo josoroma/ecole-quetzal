@@ -220,8 +220,8 @@ export const CM2_HISTOIRE_GEO_SE_DEPLACER: Lesson = {
         {
           kind: 'text',
           body: {
-            fr: "En France, les lignes de train à grande vitesse (le **TGV**) et les autoroutes partent presque toutes de Paris, comme les rayons d'une roue. Les géographes parlent d'un réseau **en étoile**.\n\nAller de Paris à Lyon, Marseille, Bordeaux ou Lille est rapide. Relier deux villes sans passer par Paris, par exemple Bordeaux et Lyon, prend souvent plus de temps.",
-            es: 'En Francia, las líneas de tren de alta velocidad (el **TGV**) y las autopistas salen casi todas de París, como los rayos de una rueda. Los geógrafos hablan de una red **en estrella** (*en étoile*).\n\nIr de París a Lyon, Marsella, Burdeos o Lille es rápido. Unir dos ciudades sin pasar por París, por ejemplo Burdeos y Lyon, suele tomar más tiempo.',
+            fr: "En France, la plupart des lignes de train à grande vitesse (le **TGV**) et des grandes autoroutes partent de Paris, comme les rayons d'une roue. Les géographes parlent d'un réseau **en étoile**.\n\nAller de Paris à Lyon, Marseille, Bordeaux ou Lille est rapide. Relier deux villes sans passer par Paris, par exemple Bordeaux et Lyon, prend souvent plus de temps.",
+            es: 'En Francia, la mayoría de las líneas de tren de alta velocidad (el **TGV**) y de las grandes autopistas salen de París, como los rayos de una rueda. Los geógrafos hablan de una red **en estrella** (*en étoile*).\n\nIr de París a Lyon, Marsella, Burdeos o Lille es rápido. Unir dos ciudades sin pasar por París, por ejemplo Burdeos y Lyon, suele tomar más tiempo.',
           },
         },
         {
@@ -504,7 +504,7 @@ export const CM2_HISTOIRE_GEO_SE_DEPLACER: Lesson = {
             answer: 'enclave',
             hint: {
               fr: 'Ce mot vient d’un mot latin qui veut dire « clé » : pense à un lieu fermé à clé.',
-              es: 'Esta palabra viene de una palabra latina que significa « llave »: piensa en un lugar cerrado con llave.',
+              es: 'Esta palabra viene de una palabra latina que significa «llave»: piensa en un lugar cerrado con llave.',
             },
             explanation: {
               fr: 'Un lieu enclavé est mal relié aux autres. Ses habitants mettent plus de temps et dépensent plus pour se déplacer.',
@@ -1139,8 +1139,8 @@ export const CM2_HISTOIRE_GEO_SE_DEPLACER: Lesson = {
       ],
       answer: 'tgv',
       explanation: {
-        fr: 'À près de 300 km/h, le TGV parcourt 750 km en un peu plus de 3 heures. En voiture, il faut plus de 7 heures.',
-        es: 'A cerca de 300 km/h, el TGV recorre 750 km en un poco más de 3 horas. En carro hacen falta más de 7 horas.',
+        fr: 'Le TGV roule à près de 300 km/h sur la ligne à grande vitesse, et moins vite près des villes : il met un peu plus de 3 heures. En voiture, il faut plus de 7 heures.',
+        es: 'El TGV circula a cerca de 300 km/h en la línea de alta velocidad, y más despacio cerca de las ciudades: tarda un poco más de 3 horas. En carro hacen falta más de 7 horas.',
       },
     },
     {
@@ -1166,19 +1166,19 @@ export const CM2_HISTOIRE_GEO_SE_DEPLACER: Lesson = {
       options: [
         {
           id: 'enclavee',
-          text: { fr: 'Elle est enclavée.', es: 'Es « enclavée ».' },
+          text: { fr: 'Elle est enclavée.', es: 'Es «enclavée».' },
         },
         {
           id: 'etoile',
-          text: { fr: 'Elle est en étoile.', es: 'Es « en étoile ».' },
+          text: { fr: 'Elle est en étoile.', es: 'Es «en étoile».' },
         },
         {
           id: 'pietonne',
-          text: { fr: 'Elle est piétonne.', es: 'Es « piétonne ».' },
+          text: { fr: 'Elle est piétonne.', es: 'Es «piétonne».' },
         },
         {
           id: 'connectee',
-          text: { fr: 'Elle est bien reliée.', es: 'Es « bien reliée ».' },
+          text: { fr: 'Elle est bien reliée.', es: 'Es «bien reliée».' },
         },
       ],
       answer: 'enclavee',
@@ -1344,7 +1344,7 @@ export const CM2_HISTOIRE_GEO_SE_DEPLACER: Lesson = {
       id: 'enclave',
       front: {
         fr: 'Que veut dire « enclavé » ?',
-        es: '¿Qué quiere decir « enclavé »?',
+        es: '¿Qué quiere decir «enclavé»?',
       },
       back: {
         fr: 'Difficile à atteindre, faute de routes ou de lignes de transport.',
@@ -1355,7 +1355,7 @@ export const CM2_HISTOIRE_GEO_SE_DEPLACER: Lesson = {
       id: 'covoiturage',
       front: {
         fr: 'Qu’est-ce que le covoiturage ?',
-        es: '¿Qué es el « covoiturage »?',
+        es: '¿Qué es el «covoiturage»?',
       },
       back: {
         fr: 'Plusieurs personnes partagent la même voiture pour un trajet.',

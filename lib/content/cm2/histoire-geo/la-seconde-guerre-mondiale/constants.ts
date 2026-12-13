@@ -410,8 +410,8 @@ export const CM2_HISTOIRE_GEO_LA_SECONDE_GUERRE_MONDIALE: Lesson = {
         {
           kind: 'text',
           body: {
-            fr: 'Le 10 juillet 1940, à Vichy, une ville du centre de la France, les députés et les sénateurs donnent tous les pouvoirs au maréchal Pétain. La République est supprimée. Pétain dirige l’« État français », qu’on appelle aussi le **régime de Vichy**. Il n’y a plus d’élections. La devise « Liberté, Égalité, Fraternité » est remplacée par « Travail, Famille, Patrie ».\n\nAu début, beaucoup de Français font confiance à Pétain, qu’on présente comme le vainqueur de Verdun.',
-            es: 'El 10 de julio de 1940, en Vichy, una ciudad del centro de Francia, los diputados y los senadores le dan todos los poderes al mariscal Pétain. La República queda suprimida. Pétain dirige el «Estado francés», que también se llama **régimen de Vichy**. Ya no hay elecciones. El lema «Libertad, Igualdad, Fraternidad» se reemplaza por «Trabajo, Familia, Patria».\n\nAl principio, muchos franceses confían en Pétain, a quien presentan como el vencedor de Verdún.',
+            fr: 'Le 10 juillet 1940, à Vichy, une ville du centre de la France, la plupart des députés et des sénateurs donnent tous les pouvoirs au maréchal Pétain. Quatre-vingts d’entre eux votent contre. La République est supprimée. Pétain dirige l’« État français », qu’on appelle aussi le **régime de Vichy**. Il n’y a plus d’élections. La devise « Liberté, Égalité, Fraternité » est remplacée par « Travail, Famille, Patrie ».\n\nAu début, beaucoup de Français font confiance à Pétain, qu’on présente comme le vainqueur de Verdun.',
+            es: 'El 10 de julio de 1940, en Vichy, una ciudad del centro de Francia, la mayoría de los diputados y los senadores le dan todos los poderes al mariscal Pétain. Ochenta de ellos votan en contra. La República queda suprimida. Pétain dirige el «Estado francés», que también se llama **régimen de Vichy**. Ya no hay elecciones. El lema «Libertad, Igualdad, Fraternidad» se reemplaza por «Trabajo, Familia, Patria».\n\nAl principio, muchos franceses confían en Pétain, a quien presentan como el vencedor de Verdún.',
           },
         },
         {
@@ -548,8 +548,8 @@ export const CM2_HISTOIRE_GEO_LA_SECONDE_GUERRE_MONDIALE: Lesson = {
         {
           kind: 'text',
           body: {
-            fr: 'Les nazis sont **antisémites** : ils haïssent les Juifs. Ils les accusent, à tort, d’être la cause des malheurs de l’Allemagne. Dès 1933, en Allemagne, les Juifs perdent peu à peu leurs droits.\n\nEn France, le régime de Vichy fait lui-même des lois contre les Juifs, dès octobre 1940. Ils n’ont plus le droit d’être professeurs, fonctionnaires ou journalistes. Dans la zone occupée, à partir de juin 1942, les Juifs doivent porter une étoile jaune sur leurs vêtements, dès l’âge de 6 ans.',
-            es: 'Los nazis son **antisemitas**: odian a los judíos. Los acusan, falsamente, de ser la causa de las desgracias de Alemania. Desde 1933, en Alemania, los judíos pierden poco a poco sus derechos.\n\nEn Francia, el propio régimen de Vichy hace leyes contra los judíos, desde octubre de 1940. Ya no tienen derecho a ser profesores, funcionarios ni periodistas. En la zona ocupada, a partir de junio de 1942, los judíos deben llevar una estrella amarilla en la ropa, desde los 6 años.',
+            fr: 'Les nazis sont **antisémites** : ils haïssent les Juifs. Ils les accusent, à tort, d’être la cause des malheurs de l’Allemagne. Dès 1933, en Allemagne, les Juifs perdent peu à peu leurs droits.\n\nEn France, le régime de Vichy fait lui-même des lois contre les Juifs, dès octobre 1940. Ils n’ont plus le droit d’être professeurs, fonctionnaires ou journalistes. Ils doivent aussi se faire inscrire sur des listes, que la police utilise ensuite pour les arrêter. Dans la zone occupée, à partir de juin 1942, les Juifs doivent porter une étoile jaune sur leurs vêtements, dès l’âge de 6 ans.',
+            es: 'Los nazis son **antisemitas**: odian a los judíos. Los acusan, falsamente, de ser la causa de las desgracias de Alemania. Desde 1933, en Alemania, los judíos pierden poco a poco sus derechos.\n\nEn Francia, el propio régimen de Vichy hace leyes contra los judíos, desde octubre de 1940. Ya no tienen derecho a ser profesores, funcionarios ni periodistas. También deben inscribirse en listas, que la policía usa después para detenerlos. En la zona ocupada, a partir de junio de 1942, los judíos deben llevar una estrella amarilla en la ropa, desde los 6 años.',
           },
         },
         {
@@ -673,7 +673,7 @@ export const CM2_HISTOIRE_GEO_LA_SECONDE_GUERRE_MONDIALE: Lesson = {
           kind: 'text',
           body: {
             fr: 'À partir de 1943, les Alliés prennent l’avantage. Au début de l’année, l’armée soviétique bat l’armée allemande à Stalingrad. Les Alliés ont déjà débarqué en Afrique du Nord, puis ils débarquent en Italie.\n\nLe **6 juin 1944**, les Alliés débarquent sur les plages de Normandie. Un **débarquement** est l’arrivée de soldats par la mer sur une côte tenue par l’ennemi. Le premier jour, plus de 150 000 soldats américains, britanniques, canadiens et d’autres pays, dont des Français, arrivent en Normandie. Les résistants sabotent les voies ferrées pour ralentir l’armée allemande.',
-            es: 'A partir de 1943, los Aliados toman la ventaja. A comienzos de ese año, el ejército soviético vence al ejército alemán en Stalingrado. Los Aliados ya desembarcaron en el norte de África y luego desembarcan en Italia.\n\nEl **6 de junio de 1944**, los Aliados desembarcan en las playas de Normandía. Un **desembarco** es la llegada de soldados por mar a una costa controlada por el enemigo. El primer día, más de 150 000 soldados estadounidenses, británicos, canadienses y de otros países, entre ellos franceses, llegan a Normandía. Los resistentes sabotean las vías férreas para frenar al ejército alemán.',
+            es: 'A partir de 1943, los Aliados toman la delantera. A comienzos de ese año, el ejército soviético vence al ejército alemán en Stalingrado. Los Aliados ya desembarcaron en el norte de África y luego desembarcan en Italia.\n\nEl **6 de junio de 1944**, los Aliados desembarcan en las playas de Normandía. Un **desembarco** es la llegada de soldados por mar a una costa controlada por el enemigo. El primer día, más de 150 000 soldados estadounidenses, británicos, canadienses y de otros países, entre ellos franceses, llegan a Normandía. Los resistentes sabotean las vías férreas para frenar al ejército alemán.',
           },
         },
         {
@@ -724,8 +724,8 @@ export const CM2_HISTOIRE_GEO_LA_SECONDE_GUERRE_MONDIALE: Lesson = {
         {
           kind: 'text',
           body: {
-            fr: 'En reculant, des soldats allemands commettent des massacres. Le 10 juin 1944, à Oradour-sur-Glane, des soldats SS tuent plus de 600 habitants, dont des femmes et des enfants.\n\nEn 1945, les armées alliées ouvrent les camps. Les survivants, peu nombreux, rentrent chez eux. Le monde découvre ce qui s’y est passé.',
-            es: 'Al retroceder, algunos soldados alemanes cometen masacres. El 10 de junio de 1944, en Oradour-sur-Glane, soldados de las SS matan a más de 600 habitantes, entre ellos mujeres y niños.\n\nEn 1945, los ejércitos aliados abren los campos. Los sobrevivientes, pocos, vuelven a sus casas. El mundo descubre lo que pasó allí.',
+            fr: 'Pendant les combats de 1944, des soldats allemands commettent des massacres de civils. Le 10 juin 1944, à Oradour-sur-Glane, des soldats SS tuent plus de 600 personnes, dont des femmes et des enfants.\n\nEn 1945, les armées alliées ouvrent les camps. Les survivants, peu nombreux, rentrent chez eux. Le monde découvre ce qui s’y est passé.',
+            es: 'Durante los combates de 1944, algunos soldados alemanes cometen masacres de civiles. El 10 de junio de 1944, en Oradour-sur-Glane, soldados de las SS matan a más de 600 personas, entre ellas mujeres y niños.\n\nEn 1945, los ejércitos aliados abren los campos. Los sobrevivientes, pocos, vuelven a sus casas. El mundo descubre lo que pasó allí.',
           },
         },
         {
@@ -1422,8 +1422,8 @@ export const CM2_HISTOIRE_GEO_LA_SECONDE_GUERRE_MONDIALE: Lesson = {
         es: 'Resta el año más antiguo del más reciente.',
       },
       explanation: {
-        fr: '1939 − 1918 = 21. Un enfant né en 1918 a 21 ans quand la nouvelle guerre commence.',
-        es: '1939 − 1918 = 21. Un niño nacido en 1918 tiene 21 años cuando empieza la nueva guerra.',
+        fr: '1939 − 1918 = 21. Un enfant né en 1918 fête ses 21 ans en 1939, l’année où la nouvelle guerre commence.',
+        es: '1939 − 1918 = 21. Un niño nacido en 1918 cumple 21 años en 1939, el año en que empieza la nueva guerra.',
       },
     },
     {
