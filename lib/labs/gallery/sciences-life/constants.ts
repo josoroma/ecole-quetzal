@@ -17,4 +17,34 @@ export const SCIENCES_LIFE_GALLERY: LabGalleryItem[] = [
     subject: 'sciences',
     levels: ['cm2', '6e'],
   },
+  {
+    spec: {
+      id: 'food-web',
+    },
+    title: {
+      fr: 'Réseau alimentaire',
+      es: 'Red alimentaria',
+    },
+    summary: {
+      fr: 'Trace les flèches « est mangé par » dans une mare ou en lisière de forêt tropicale, puis retire une espèce.',
+      es: 'Traza las flechas «es comido por» en una charca o en el borde de un bosque tropical y retira una especie.',
+    },
+    subject: 'sciences',
+    levels: ['cm2', '6e'],
+  },
+  {
+    spec: {
+      id: 'plant-growth',
+    },
+    title: {
+      fr: 'Le haricot et ses besoins',
+      es: 'El frijol y lo que necesita',
+    },
+    summary: {
+      fr: 'Fais varier l’eau, la lumière et la température d’un pot de haricot et compare-le avec un pot témoin.',
+      es: 'Cambia el agua, la luz y la temperatura de un tiesto de frijol y compáralo con un tiesto testigo.',
+    },
+    subject: 'sciences',
+    levels: ['cm2', '6e'],
+  },
 ]
