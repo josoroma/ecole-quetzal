@@ -242,8 +242,8 @@ export const CM2_SCIENCES_ETATS_DE_L_EAU: Lesson = {
             ],
           },
           caption: {
-            fr: 'En dessous de 0 °C, l’eau est solide. De 0 °C à 100 °C, elle est liquide. À 100 °C, elle bout et devient de la vapeur.',
-            es: 'Por debajo de 0 °C, el agua es sólida. De 0 °C a 100 °C es líquida. A 100 °C hierve y se vuelve vapor.',
+            fr: 'Au niveau de la mer : en dessous de 0 °C, l’eau est solide. De 0 °C à 100 °C, elle est liquide. À 100 °C, elle bout et devient de la vapeur.',
+            es: 'Al nivel del mar: por debajo de 0 °C, el agua es sólida. De 0 °C a 100 °C es líquida. A 100 °C hierve y se vuelve vapor.',
           },
         },
         {
@@ -438,8 +438,8 @@ export const CM2_SCIENCES_ETATS_DE_L_EAU: Lesson = {
         {
           kind: 'text',
           body: {
-            fr: 'Après l’averse, la flaque de la cour sèche au soleil. Personne ne l’a chauffée à 100 °C. Son eau est pourtant devenue de la vapeur, lentement, par sa surface : c’est l’**évaporation**.\n\nDans une casserole sur le feu, tout va plus vite. À 100 °C, de grosses bulles naissent au fond et montent : c’est l’**ébullition**. Regarde-la de loin et avec un adulte, car la vapeur brûle.\n\nÉvaporation et ébullition sont les deux façons de passer de l’état liquide à l’état gazeux.',
-            es: 'Después del aguacero, el charco del patio se seca al sol. Nadie lo calentó a 100 °C. Sin embargo, su agua se volvió vapor, despacio, por la superficie: es la *évaporation* (**evaporación**).\n\nEn una olla sobre el fuego, todo va más rápido. A 100 °C nacen burbujas grandes en el fondo y suben: es la *ébullition* (**ebullición**). Mírala de lejos y con un adulto, porque el vapor quema.\n\nLa evaporación y la ebullición son las dos maneras de pasar del estado líquido al estado gaseoso.',
+            fr: 'Après l’averse, la flaque de la cour sèche au soleil. Personne ne l’a chauffée à 100 °C. Son eau est pourtant devenue de la vapeur, lentement, par sa surface : c’est l’**évaporation**.\n\nDans une casserole sur le feu, tout va plus vite. À 100 °C au niveau de la mer, de grosses bulles naissent au fond et montent : c’est l’**ébullition**. Regarde-la de loin et avec un adulte, car la vapeur brûle.\n\nÉvaporation et ébullition sont les deux façons de passer de l’état liquide à l’état gazeux.',
+            es: 'Después del aguacero, el charco del patio se seca al sol. Nadie lo calentó a 100 °C. Sin embargo, su agua se volvió vapor, despacio, por la superficie: es la *évaporation* (**evaporación**).\n\nEn una olla sobre el fuego, todo va más rápido. A 100 °C al nivel del mar, nacen burbujas grandes en el fondo y suben: es la *ébullition* (**ebullición**). Mírala de lejos y con un adulto, porque el vapor quema.\n\nLa evaporación y la ebullición son las dos maneras de pasar del estado líquido al estado gaseoso.',
           },
         },
         {
@@ -1451,7 +1451,7 @@ export const CM2_SCIENCES_ETATS_DE_L_EAU: Lesson = {
         fr: 'Comment s’appelle le passage de l’état solide à l’état liquide ?',
         es: '¿Cómo se llama el paso del estado sólido al estado líquido?',
       },
-      back: { fr: 'La fusion.', es: 'La fusión (en francés, « fusion »).' },
+      back: { fr: 'La fusion.', es: 'La fusión (en francés, «fusion»).' },
     },
     {
       id: 'condensation',
@@ -1461,7 +1461,7 @@ export const CM2_SCIENCES_ETATS_DE_L_EAU: Lesson = {
       },
       back: {
         fr: 'La condensation (ou liquéfaction).',
-        es: 'La condensación (en francés, « condensation »).',
+        es: 'La condensación (en francés, «condensation»).',
       },
     },
     {
@@ -1493,8 +1493,8 @@ export const CM2_SCIENCES_ETATS_DE_L_EAU: Lesson = {
         es: '¿Qué diferencia hay entre evaporación y ebullición?',
       },
       back: {
-        fr: 'L’évaporation est lente, en surface, à toute température. L’ébullition fait des bulles dans tout le liquide, à 100 °C.',
-        es: 'La evaporación es lenta, en la superficie, a cualquier temperatura. La ebullición hace burbujas en todo el líquido, a 100 °C.',
+        fr: 'L’évaporation est lente, en surface, à toute température. L’ébullition fait des bulles dans tout le liquide, à 100 °C au niveau de la mer.',
+        es: 'La evaporación es lenta, en la superficie, a cualquier temperatura. La ebullición hace burbujas en todo el líquido, a 100 °C al nivel del mar.',
       },
     },
     {

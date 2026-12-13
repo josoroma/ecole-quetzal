@@ -445,8 +445,8 @@ export const CM2_SCIENCES_CIRCUITS_ELECTRIQUES: Lesson = {
         {
           kind: 'text',
           body: {
-            fr: 'Ajoute une deuxième ampoule dans la boucle, à la suite de la première. Le courant traverse l’une, puis l’autre. Les ampoules sont branchées **en série**.\n\nDeux choses changent. Les ampoules brillent moins fort qu’une ampoule seule, car elles se partagent l’énergie de la même pile. Et si tu en dévisses une, la boucle est ouverte : l’autre s’éteint aussi.',
-            es: 'Agrega un segundo bombillo en el circuito, a continuación del primero. La corriente atraviesa uno y luego el otro. Los bombillos están conectados *en série* (**en serie**).\n\nCambian dos cosas. Los bombillos brillan menos que uno solo, porque se reparten la energía de la misma pila. Y si desenroscas uno, el circuito queda abierto: el otro también se apaga.',
+            fr: 'Ajoute une deuxième ampoule dans la boucle, à la suite de la première. Le courant traverse l’une, puis l’autre. Les ampoules sont branchées **en série**.\n\nDeux choses changent. Les ampoules brillent moins fort qu’une ampoule seule : le courant doit traverser deux ampoules au lieu d’une, alors il en passe moins. Et si tu en dévisses une, la boucle est ouverte : l’autre s’éteint aussi.',
+            es: 'Agrega un segundo bombillo en el circuito, a continuación del primero. La corriente atraviesa uno y luego el otro. Los bombillos están conectados *en série* (**en serie**).\n\nCambian dos cosas. Los bombillos brillan menos que uno solo: la corriente tiene que atravesar dos bombillos en vez de uno, así que pasa menos corriente. Y si desenroscas uno, el circuito queda abierto: el otro también se apaga.',
           },
         },
         {
@@ -558,8 +558,8 @@ export const CM2_SCIENCES_CIRCUITS_ELECTRIQUES: Lesson = {
         {
           kind: 'text',
           body: {
-            fr: 'Sur une pile de lampe de poche, tu lis 1,5 V ou 4,5 V : ce sont des volts. Tu peux la manipuler sans danger. Sur une prise de courant, c’est 110 V à 230 V selon les pays, environ cent fois plus. Ce courant traverse le corps, brûle et peut arrêter le cœur.\n\nLes expériences se font donc avec des piles, jamais avec le **secteur**, c’est-à-dire le courant des prises.',
-            es: 'En una pila de linterna lees 1,5 V o 4,5 V: son voltios. Puedes manipularla sin peligro. En un tomacorriente son de 110 V a 230 V según el país, unas cien veces más. Esa corriente atraviesa el cuerpo, quema y puede detener el corazón.\n\nPor eso los experimentos se hacen con pilas, nunca con el *secteur* (la **red eléctrica**, es decir, la corriente de los tomacorrientes).',
+            fr: 'Sur une pile de lampe de poche, tu lis 1,5 V ou 4,5 V : ce sont des volts. Tu peux la manipuler sans danger. Sur une prise de courant, c’est de 100 V à 240 V selon les pays : des dizaines de fois plus. Ce courant traverse le corps, brûle et peut arrêter le cœur.\n\nLes expériences se font donc avec des piles, jamais avec le **secteur**, c’est-à-dire le courant des prises.',
+            es: 'En una pila de linterna lees 1,5 V o 4,5 V: son voltios. Puedes manipularla sin peligro. En un tomacorriente son de 100 V a 240 V según el país: decenas de veces más. Esa corriente atraviesa el cuerpo, quema y puede detener el corazón.\n\nPor eso los experimentos se hacen con pilas, nunca con el *secteur* (la **red eléctrica**, es decir, la corriente de los tomacorrientes).',
           },
         },
         {
@@ -1072,8 +1072,8 @@ export const CM2_SCIENCES_CIRCUITS_ELECTRIQUES: Lesson = {
         es: 'La pila no cambió, pero hay dos bombillos que alimentar en el mismo camino.',
       },
       explanation: {
-        fr: 'Les deux ampoules se partagent l’énergie de la même pile : chacune brille moins fort.',
-        es: 'Los dos bombillos se reparten la energía de la misma pila: cada uno brilla menos.',
+        fr: 'Le courant doit traverser deux ampoules au lieu d’une : il en passe moins dans la boucle, et chacune brille moins fort.',
+        es: 'La corriente tiene que atravesar dos bombillos en vez de uno: pasa menos corriente por el circuito y cada uno brilla menos.',
       },
     },
     {

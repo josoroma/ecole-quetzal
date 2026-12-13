@@ -162,8 +162,8 @@ export const CM2_SCIENCES_L_ENERGIE: Lesson = {
         {
           kind: 'text',
           body: {
-            fr: 'Une **source d’énergie** est ce que la nature fournit et dont on tire de l’énergie : le Soleil, le vent, l’eau des rivières, le bois, le pétrole.\n\nCertaines sources se reconstituent sans cesse ou en peu de temps : elles sont **renouvelables**. D’autres ont mis des millions d’années à se former sous la terre. Ce qu’on en brûle n’est pas remplacé : elles sont **non renouvelables**.',
-            es: 'Una *source d’énergie* (**fuente de energía**) es lo que la naturaleza ofrece y de donde se saca energía: el Sol, el viento, el agua de los ríos, la leña, el petróleo.\n\nAlgunas fuentes se reponen sin cesar o en poco tiempo: son *renouvelables* (**renovables**). Otras tardaron millones de años en formarse bajo la tierra. Lo que se quema no se repone: son *non renouvelables* (**no renovables**).',
+            fr: 'Une **source d’énergie** est ce que la nature fournit et dont on tire de l’énergie : le Soleil, le vent, l’eau des rivières, le bois, le pétrole.\n\nCertaines sources se reconstituent sans cesse ou en peu de temps : elles sont **renouvelables**. D’autres ont mis des millions d’années à se former sous la terre. Ce qu’on en utilise n’est pas remplacé : elles sont **non renouvelables**.',
+            es: 'Una *source d’énergie* (**fuente de energía**) es lo que la naturaleza ofrece y de donde se saca energía: el Sol, el viento, el agua de los ríos, la leña, el petróleo.\n\nAlgunas fuentes se reponen sin cesar o en poco tiempo: son *renouvelables* (**renovables**). Otras tardaron millones de años en formarse bajo la tierra. Lo que se usa no se repone: son *non renouvelables* (**no renovables**).',
           },
         },
         {
@@ -1481,8 +1481,8 @@ export const CM2_SCIENCES_L_ENERGIE: Lesson = {
         },
       ],
       explanation: {
-        fr: 'Le panneau et l’éolienne produisent de l’électricité, l’un avec la lumière, l’autre avec le vent. La lampe et le moteur la consomment pour éclairer ou faire tourner.',
-        es: 'El panel y la turbina eólica producen electricidad, uno con la luz y la otra con el viento. La lámpara y el motor la consumen para alumbrar o hacer girar.',
+        fr: 'Le panneau et l’éolienne produisent de l’électricité, l’un avec la lumière, l’autre avec le vent. La lampe et le moteur la convertissent en lumière ou en mouvement.',
+        es: 'El panel y la turbina eólica producen electricidad, uno con la luz y la otra con el viento. La lámpara y el motor la convierten en luz o en movimiento.',
       },
     },
     {
@@ -1610,8 +1610,8 @@ export const CM2_SCIENCES_L_ENERGIE: Lesson = {
       ],
       answer: 'eteindre',
       explanation: {
-        fr: 'Une lampe éteinte ne convertit plus d’énergie pour rien. Les trois autres gestes en gaspillent : chaleur perdue, veille, eau chaude inutile.',
-        es: 'Una lámpara apagada ya no convierte energía para nada. Los otros tres gestos la desperdician: calor perdido, modo de espera, agua caliente inútil.',
+        fr: 'Une lampe éteinte ne convertit plus d’énergie pour rien. Les trois autres gestes en gaspillent : chaleur qui s’échappe de la casserole, veille, eau chaude inutile.',
+        es: 'Una lámpara apagada ya no convierte energía para nada. Los otros tres gestos la desperdician: calor que se escapa de la olla, modo de espera, agua caliente inútil.',
       },
     },
   ],

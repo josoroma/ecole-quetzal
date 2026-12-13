@@ -117,8 +117,8 @@ export const CM2_SCIENCES_CLASSER_LES_ETRES_VIVANTS: Lesson = {
             es: 'Moverse no es la pista correcta',
           },
           body: {
-            fr: 'Un arbre, une mousse ou un corail restent à la même place toute leur vie et ils sont vivants. Une graine sèche est vivante aussi : elle attend de l’eau pour germer.\n\nUne voiture, un nuage ou une rivière bougent sans être vivants : ils ne se nourrissent pas et ne se reproduisent pas.',
-            es: 'Un árbol, un musgo o un coral se quedan en el mismo lugar toda su vida y están vivos. Una semilla seca también está viva: espera agua para germinar.\n\nUn carro, una nube o un río se mueven sin estar vivos: no se alimentan ni se reproducen.',
+            fr: 'Un arbre, une mousse ou un corail restent fixés au même endroit et ils sont vivants. Une graine sèche est vivante aussi : elle attend de l’eau pour germer.\n\nUne voiture, un nuage ou une rivière bougent sans être vivants : ils ne se nourrissent pas et ne se reproduisent pas.',
+            es: 'Un árbol, un musgo o un coral se quedan fijos en el mismo lugar y están vivos. Una semilla seca también está viva: espera agua para germinar.\n\nUn carro, una nube o un río se mueven sin estar vivos: no se alimentan ni se reproducen.',
           },
         },
         {
@@ -443,7 +443,7 @@ export const CM2_SCIENCES_CLASSER_LES_ETRES_VIVANTS: Lesson = {
           kind: 'text',
           body: {
             fr: 'Pourquoi le chat et le paresseux ont-ils tous les deux des poils ? Les scientifiques l’expliquent ainsi : ils les ont hérités d’un même **ancêtre commun**, un animal très ancien qui avait déjà des poils. Partager un attribut, c’est avoir un lien de **parenté**.\n\nPlus deux êtres vivants partagent d’attributs, plus ils sont proches parents. Le chat est plus proche du paresseux que de la grenouille. Il est plus proche de la grenouille que de la fourmi.',
-            es: '¿Por qué el gato y el perezoso tienen pelos los dos? Los científicos lo explican así: los heredaron de un mismo **ancestro común** (*ancêtre commun*), un animal muy antiguo que ya tenía pelos. Compartir un atributo es tener un lazo de **parentesco** (*parenté*).\n\nCuantos más atributos comparten dos seres vivos, más cercano es su parentesco. El gato es pariente más cercano del perezoso que de la rana. Y es más cercano de la rana que de la hormiga.',
+            es: '¿Por qué el gato y el perezoso tienen pelos los dos? Los científicos lo explican así: los heredaron de un mismo **ancestro común** (*ancêtre commun*), un animal muy antiguo que ya tenía pelos. Compartir un atributo es tener un lazo de **parentesco** (*parenté*).\n\nCuantos más atributos comparten dos seres vivos, más cercano es su parentesco. El gato es pariente más cercano del perezoso que de la rana. Y es pariente más cercano de la rana que de la hormiga.',
           },
         },
         {
@@ -609,7 +609,10 @@ export const CM2_SCIENCES_CLASSER_LES_ETRES_VIVANTS: Lesson = {
                     { fr: 'Araignée', es: 'Araña' },
                     '8',
                     '0',
-                    { fr: 'une carapace dure', es: 'una coraza dura' },
+                    {
+                      fr: 'une carapace à l’avant, l’arrière plus mou',
+                      es: 'una coraza adelante, la parte de atrás más blanda',
+                    },
                   ],
                   [
                     { fr: 'Gecko', es: 'Geco' },

@@ -57,8 +57,8 @@ export const CM2_SCIENCES_CHAINES_ET_RESEAUX_ALIMENTAIRES: Lesson = {
               es: 'Los **productores** (*producteurs*) son los vegetales verdes: hierbas, árboles, algas. Fabrican su propia materia con agua, sales minerales, un gas del aire y la luz del Sol. No se comen a ningún ser vivo.',
             },
             {
-              fr: 'Les **consommateurs** sont les animaux. Ils mangent d’autres êtres vivants : des végétaux, des animaux, ou les deux.',
-              es: 'Los **consumidores** (*consommateurs*) son los animales. Comen otros seres vivos: vegetales, animales, o los dos.',
+              fr: 'Les **consommateurs** sont des animaux. Ils mangent d’autres êtres vivants : des végétaux, des animaux, ou les deux.',
+              es: 'Los **consumidores** (*consommateurs*) son animales. Comen otros seres vivos: vegetales, animales, o los dos.',
             },
             {
               fr: 'Les **décomposeurs** se nourrissent des restes : feuilles mortes, bois tombé, excréments, animaux morts. Ce sont des champignons, des bactéries et de petits animaux du sol comme les vers de terre.',
@@ -447,8 +447,8 @@ export const CM2_SCIENCES_CHAINES_ET_RESEAUX_ALIMENTAIRES: Lesson = {
             es: 'El sapo dorado de Monteverde',
           },
           body: {
-            fr: 'Dans la forêt de nuages de Monteverde, au Costa Rica, vivait un petit crapaud orange vif : le crapaud doré. Personne ne l’a revu depuis 1989 et on le considère comme disparu.\n\nLes scientifiques discutent encore des causes. Les deux pistes principales sont une maladie de la peau due à un champignon et plusieurs années plus sèches.',
-            es: 'En el bosque nuboso de Monteverde, en Costa Rica, vivía un pequeño sapo de color naranja vivo: el sapo dorado. Nadie lo ha vuelto a ver desde 1989 y se le considera extinto.\n\nLos científicos todavía discuten las causas. Las dos pistas principales son una enfermedad de la piel causada por un hongo y varios años más secos.',
+            fr: 'Dans la forêt de nuages de Monteverde, au Costa Rica, vivait un petit crapaud dont les mâles étaient orange vif : le crapaud doré. Personne ne l’a revu depuis 1989 et on le considère comme disparu.\n\nLes scientifiques discutent encore des causes. Les deux pistes principales sont une maladie de la peau due à un champignon et plusieurs années plus sèches.',
+            es: 'En el bosque nuboso de Monteverde, en Costa Rica, vivía un pequeño sapo cuyos machos eran de color naranja vivo: el sapo dorado. Nadie lo ha vuelto a ver desde 1989 y se le considera extinto.\n\nLos científicos todavía discuten las causas. Las dos pistas principales son una enfermedad de la piel causada por un hongo y varios años más secos.',
           },
         },
         {
@@ -570,8 +570,8 @@ export const CM2_SCIENCES_CHAINES_ET_RESEAUX_ALIMENTAIRES: Lesson = {
             },
             {
               text: {
-                fr: '**La conclusion.** L’épluchure noircit, se couvre de fils blancs, rétrécit puis disparaît. Le plastique ne change pas. Les fils blancs sont des champignons : les décomposeurs de la terre se nourrissent des restes d’êtres vivants, pas du plastique.',
-                es: '**La conclusión.** La cáscara se pone negra, se cubre de hilos blancos, se encoge y luego desaparece. El plástico no cambia. Los hilos blancos son hongos: los descomponedores de la tierra se alimentan de restos de seres vivos, no de plástico.',
+                fr: '**La conclusion.** L’épluchure noircit, se couvre de fils blancs, puis rétrécit de semaine en semaine. Le plastique ne change pas. Les fils blancs sont des champignons : les décomposeurs de la terre se nourrissent des restes d’êtres vivants, pas du plastique.',
+                es: '**La conclusión.** La cáscara se pone negra, se cubre de hilos blancos y luego se encoge semana tras semana. El plástico no cambia. Los hilos blancos son hongos: los descomponedores de la tierra se alimentan de restos de seres vivos, no de plástico.',
               },
             },
           ],
@@ -738,8 +738,8 @@ export const CM2_SCIENCES_CHAINES_ET_RESEAUX_ALIMENTAIRES: Lesson = {
         },
       ],
       hint: {
-        fr: 'Végétal vert, animal, ou être vivant qui se nourrit de restes ?',
-        es: '¿Vegetal verde, animal, o ser vivo que se alimenta de restos?',
+        fr: 'Végétal vert qui fabrique sa matière, animal qui mange d’autres êtres vivants, ou être vivant qui se nourrit de restes ?',
+        es: '¿Vegetal verde que fabrica su materia, animal que come otros seres vivos, o ser vivo que se alimenta de restos?',
       },
       explanation: {
         fr: 'L’herbe, le manguier et l’algue sont verts et fabriquent leur matière : producteurs. Le jaguar, la sauterelle et le toucan mangent d’autres êtres vivants : consommateurs. Le champignon et le ver de terre se nourrissent de restes : décomposeurs.',
@@ -875,8 +875,8 @@ export const CM2_SCIENCES_CHAINES_ET_RESEAUX_ALIMENTAIRES: Lesson = {
         es: 'Completa con las palabras correctas.',
       },
       text: {
-        fr: 'Les végétaux verts sont des {1} : ils fabriquent leur matière grâce à la {2}. Les animaux sont des {3}. Les champignons du sol sont des {4}.',
-        es: 'Los vegetales verdes son {1}: fabrican su materia gracias a la {2}. Los animales son {3}. Los hongos del suelo son {4}.',
+        fr: 'Les végétaux verts sont des {1} : ils fabriquent leur matière grâce à la {2}. La plupart des animaux sont des {3}. Les champignons du sol sont des {4}.',
+        es: 'Los vegetales verdes son {1}: fabrican su materia gracias a la {2}. La mayoría de los animales son {3}. Los hongos del suelo son {4}.',
       },
       gaps: [
         {
@@ -921,8 +921,8 @@ export const CM2_SCIENCES_CHAINES_ET_RESEAUX_ALIMENTAIRES: Lesson = {
         es: 'Producir es fabricar. Consumir es comer. Descomponer es deshacer en pedazos pequeños.',
       },
       explanation: {
-        fr: 'Les végétaux verts sont des producteurs et ont besoin de lumière. Les animaux sont des consommateurs. Les champignons du sol sont des décomposeurs.',
-        es: 'Los vegetales verdes son productores y necesitan luz. Los animales son consumidores. Los hongos del suelo son descomponedores.',
+        fr: 'Les végétaux verts sont des producteurs et ont besoin de lumière. La plupart des animaux sont des consommateurs. Les champignons du sol sont des décomposeurs.',
+        es: 'Los vegetales verdes son productores y necesitan luz. La mayoría de los animales son consumidores. Los hongos del suelo son descomponedores.',
       },
     },
     {
