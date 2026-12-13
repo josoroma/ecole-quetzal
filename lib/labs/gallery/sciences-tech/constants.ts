@@ -32,4 +32,36 @@ export const SCIENCES_TECH_GALLERY: LabGalleryItem[] = [
     subject: 'sciences',
     levels: ['cm2', '6e'],
   },
+  {
+    spec: {
+      id: 'robot',
+      level: 1,
+    },
+    title: {
+      fr: 'Le robot : premiers programmes',
+      es: 'El robot: primeros programas',
+    },
+    summary: {
+      fr: 'Assemble des blocs pour guider le robot jusqu’à l’étoile, pas à pas.',
+      es: 'Junta bloques para guiar al robot hasta la estrella, paso a paso.',
+    },
+    subject: 'sciences',
+    levels: ['cm2', '6e'],
+  },
+  {
+    spec: {
+      id: 'robot',
+      level: 3,
+    },
+    title: {
+      fr: 'Le robot : les boucles',
+      es: 'El robot: los bucles',
+    },
+    summary: {
+      fr: 'Avec peu de blocs, le bloc « répéter » t’aide à mener le robot jusqu’à l’étoile.',
+      es: 'Con pocos bloques, el bloque «repetir» te ayuda a llevar el robot a la estrella.',
+    },
+    subject: 'sciences',
+    levels: ['cm2', '6e'],
+  },
 ]

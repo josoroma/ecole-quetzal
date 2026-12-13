@@ -16,14 +16,6 @@ export type LabHostProps = {
   spec: LabSpec
 }
 
-export type LabGroup =
-  | 'maths-number'
-  | 'maths-space'
-  | 'words'
-  | 'histoire'
-  | 'sciences-matter'
-  | 'sciences-life'
-
 /** One card of the laboratory page: a lab with ready-made settings. */
 export type LabGalleryItem = {
   spec: LabSpec

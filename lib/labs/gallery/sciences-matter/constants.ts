@@ -32,4 +32,19 @@ export const SCIENCES_MATTER_GALLERY: LabGalleryItem[] = [
     subject: 'sciences',
     levels: ['cm2', '6e'],
   },
+  {
+    spec: {
+      id: 'mixtures',
+    },
+    title: {
+      fr: 'Les mélanges et leur séparation',
+      es: 'Las mezclas y su separación',
+    },
+    summary: {
+      fr: 'Mélange deux choses, puis essaie de les séparer : filtre, décantation, évaporation, tamis ou aimant.',
+      es: 'Mezcla dos cosas y prueba a separarlas: filtro, decantación, evaporación, tamiz o imán.',
+    },
+    subject: 'sciences',
+    levels: ['cm2', '6e'],
+  },
 ]
