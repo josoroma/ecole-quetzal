@@ -218,7 +218,7 @@ export const CM2_FRANCAIS_SENS_DES_MOTS: Lesson = {
           },
           body: {
             fr: 'L’antonyme dépend du sens du mot dans la phrase. Un sac *léger* s’oppose à un sac *lourd*. Un repas *léger* s’oppose à un repas *copieux*.',
-            es: 'El antónimo depende del sentido de la palabra en la frase. Un bolso *léger* (liviano) se opone a un bolso *lourd* (pesado). Una comida *légère* (liviana) se opone a una comida *copieuse* (abundante).',
+            es: 'El antónimo depende del sentido de la palabra en la frase. Un *sac léger* (un bolso liviano) se opone a un *sac lourd* (un bolso pesado). Un *repas léger* (una comida liviana) se opone a un *repas copieux* (una comida abundante).',
           },
         },
         {

@@ -845,8 +845,8 @@ export const CM2_FRANCAIS_PASSE_COMPOSE_ET_PLUS_QUE_PARFAIT: Lesson = {
         es: 'Fíjate en el tiempo de cada verbo. ¿Cuál va más atrás en el pasado?',
       },
       explanation: {
-        fr: '« Avait préparée » est au plus-que-parfait et « a mangé » au passé composé. La soupe était prête avant que Léo la mange.',
-        es: '« Avait préparée » está en plus-que-parfait y « a mangé » en passé composé. La sopa estaba lista antes de que Léo se la comiera.',
+        fr: '« Avait préparée » est au plus-que-parfait et « a mangé » au passé composé. La soupe était prête avant que Léo la mange. Le e de « préparée » vient de « la soupe » : ce COD est placé avant le verbe, alors le participe passé s’accorde avec lui.',
+        es: '« Avait préparée » está en plus-que-parfait y « a mangé » en passé composé. La sopa estaba lista antes de que Léo se la comiera. La e de « préparée » viene de « la soupe »: ese COD (objeto directo) está antes del verbo, por eso el participio pasado concuerda con él.',
       },
     },
   ],

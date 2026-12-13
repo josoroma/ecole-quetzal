@@ -506,8 +506,8 @@ export const CM2_FRANCAIS_PRESENT_DE_L_INDICATIF: Lesson = {
       es: 'En presente, los verbos en -er llevan **-e, -es, -e, -ons, -ez, -ent**; los verbos como « finir » llevan **-is, -is, -it, -issons, -issez, -issent**.',
     },
     {
-      fr: 'Les autres verbes prennent souvent **-s, -s, -t, -ons, -ez, -ent**. Les dix verbes les plus fréquents s’apprennent par cœur : vous êtes, vous faites, vous dites.',
-      es: 'Los demás verbos llevan casi siempre **-s, -s, -t, -ons, -ez, -ent**. Los diez verbos más frecuentes se aprenden de memoria: vous êtes, vous faites, vous dites.',
+      fr: 'Les autres verbes prennent souvent **-s, -s, -t, -ons, -ez, -ent**. Les dix verbes très fréquents de la leçon s’apprennent par cœur : vous êtes, vous faites, vous dites.',
+      es: 'Los demás verbos llevan casi siempre **-s, -s, -t, -ons, -ez, -ent**. Los diez verbos muy frecuentes de la lección se aprenden de memoria: vous êtes, vous faites, vous dites.',
     },
     {
       fr: 'Dans les verbes en -cer, -ger et -yer, une lettre du radical change : **nous lançons**, **nous mangeons**, **il nettoie**.',
@@ -680,8 +680,8 @@ export const CM2_FRANCAIS_PRESENT_DE_L_INDICATIF: Lesson = {
         es: 'Recita el verbo en voz alta empezando por « je vais ».',
       },
       explanation: {
-        fr: 'Je vais, tu vas, il va, nous allons, vous allez, ils vont. Le radical change trois fois.',
-        es: 'Je vais, tu vas, il va, nous allons, vous allez, ils vont. La raíz cambia tres veces.',
+        fr: 'Je vais, tu vas, il va, nous allons, vous allez, ils vont. Le radical commence par « v- », devient « all- » avec « nous » et « vous », puis revient à « v- » avec « ils ».',
+        es: 'Je vais, tu vas, il va, nous allons, vous allez, ils vont. La raíz empieza con « v- », pasa a « all- » con « nous » y « vous », y vuelve a « v- » con « ils ».',
       },
     },
     {

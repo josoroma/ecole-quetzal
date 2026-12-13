@@ -971,7 +971,7 @@ export const CM2_FRANCAIS_SUJET_VERBE_COMPLEMENTS: Lesson = {
         fr: 'Remplace chaque complément par le bon pronom.',
         es: 'Reemplaza cada complemento por el pronombre correcto.',
       },
-      text: '« Le facteur apporte le colis. » → « Le facteur {1} apporte. » « Nina écrit à ses cousins. » → « Nina {2} écrit. »',
+      text: '« Le facteur dépose le colis. » → « Le facteur {1} dépose. » « Nina écrit à ses cousins. » → « Nina {2} écrit. »',
       gaps: [
         { id: '1', options: ['le', 'lui', 'leur'], answer: 0 },
         { id: '2', options: ['les', 'lui', 'leur'], answer: 2 },
@@ -1337,8 +1337,8 @@ export const CM2_FRANCAIS_SUJET_VERBE_COMPLEMENTS: Lesson = {
       ],
       answer: 'a',
       explanation: {
-        fr: 'Seul le déplacement le prouve. Un COI commence aussi par une préposition, et un COD est aussi placé après le verbe.',
-        es: 'Solo el desplazamiento lo demuestra. Un COI también empieza con una preposición, y un COD también va después del verbo.',
+        fr: 'Parmi ces quatre réponses, seul le déplacement le prouve. Un COI commence aussi par une préposition, et un COD est aussi placé après le verbe.',
+        es: 'Entre estas cuatro respuestas, solo el desplazamiento lo demuestra. Un COI también empieza con una preposición, y un COD también va después del verbo.',
       },
     },
     {

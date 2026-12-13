@@ -570,8 +570,8 @@ export const CM2_FRANCAIS_LIRE_UN_DOCUMENTAIRE: Lesson = {
         {
           kind: 'text',
           body: {
-            fr: 'Un documentaire se lit à voix haute un peu plus posément qu’une histoire : celui qui écoute doit retenir des informations. Écoute d’abord le texte avec le bouton d’écoute. Repère comment se disent les noms difficiles : *quetzal* se prononce « ketsal ».\n\nLe programme de français en vigueur en CM2 depuis la rentrée 2026 fixe un repère pour la fin de l’année : lire à voix haute environ **120 mots en une minute**, correctement. Tu peux mesurer où tu en es avec un adulte.',
-            es: 'Un texto informativo se lee en voz alta un poco más despacio que una historia: quien escucha debe retener datos. Escucha primero el texto con el botón de escucha. Fíjate en cómo se dicen los nombres difíciles: en francés, *quetzal* se pronuncia « ketsal ».\n\nEl programa francés de lengua que se aplica en CM2 (último año de primaria) desde septiembre de 2026 fija una referencia para el final del año: leer en voz alta unas **120 palabras por minuto**, correctamente. Puedes medir con un adulto en qué punto estás.',
+            fr: 'Un documentaire se lit à voix haute un peu plus posément qu’une histoire : celui qui écoute doit retenir des informations. Écoute d’abord le texte avec le bouton d’écoute. Repère comment se disent les noms difficiles : *quetzal* se prononce « ketzal » ou « ketsal ».\n\nLe programme de français en vigueur en CM2 depuis la rentrée 2026 fixe un objectif pour l’année : lire à voix haute environ **120 mots en une minute** en moyenne, correctement. Tu peux mesurer où tu en es avec un adulte.',
+            es: 'Un texto informativo se lee en voz alta un poco más despacio que una historia: quien escucha debe retener datos. Escucha primero el texto con el botón de escucha. Fíjate en cómo se dicen los nombres difíciles: en francés, *quetzal* se pronuncia « ketzal » o « ketsal ».\n\nEl programa francés de lengua que se aplica en CM2 (último año de primaria) desde septiembre de 2026 fija un objetivo para el año: leer en voz alta unas **120 palabras por minuto** en promedio, correctamente. Puedes medir con un adulto en qué punto estás.',
           },
         },
         {
@@ -683,8 +683,8 @@ export const CM2_FRANCAIS_LIRE_UN_DOCUMENTAIRE: Lesson = {
       es: 'Un **hecho** se puede comprobar. Una **opinión** dice lo que alguien piensa: *je trouve que*, *magnifique*, *le plus beau*.',
     },
     {
-      fr: 'À voix haute, je lis posément et clairement. Le repère de fin de CM2 est d’environ 120 mots par minute.',
-      es: 'En voz alta leo con calma y claridad. La referencia al final del CM2 es de unas 120 palabras por minuto.',
+      fr: 'À voix haute, je lis posément et clairement. L’objectif du CM2 est d’environ 120 mots par minute en moyenne.',
+      es: 'En voz alta leo con calma y claridad. El objetivo del CM2 es de unas 120 palabras por minuto en promedio.',
     },
   ],
   terms: [
@@ -1501,8 +1501,8 @@ export const CM2_FRANCAIS_LIRE_UN_DOCUMENTAIRE: Lesson = {
     {
       id: 'repere-fluence',
       front: {
-        fr: 'Combien de mots par minute vise-t-on en fin de CM2, à voix haute ?',
-        es: '¿Cuántas palabras por minuto se buscan al final del CM2, en voz alta?',
+        fr: 'Combien de mots par minute vise-t-on en CM2, à voix haute ?',
+        es: '¿Cuántas palabras por minuto se buscan en CM2, en voz alta?',
       },
       back: {
         fr: 'Environ 120 mots bien lus.',
