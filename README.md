@@ -16,6 +16,15 @@ Site: <https://josoroma.github.io/ecole-quetzal/> (French) · <https://josoroma.
 
 Everything a pupil does is stored in the browser of their device. There is no account, no server and no tracking. A backup file can be downloaded from the progress page.
 
+## Saving progress across devices
+
+The site works without a database, and it should stay that way: a family with one shared phone and a patchy connection loses nothing. A hosted database can be added later as an option for families who want the same progress on two devices. These notes were checked on 2026-12-12; free tiers change often.
+
+- **Supabase Free** works from a static site. The browser uses the publishable key and Row Level Security decides who reads what. The quotas (500 MB, 5 GB egress, 50,000 monthly active users) are far above what this course needs. The catches: a free project is paused after about a week of low activity (school holidays) until its owner resumes it, there are no automatic backups, and the built-in email cannot send magic links to real users.
+- **Recommended shape:** keep the browser as the source of truth and sync in the background. Sign in anonymously and pair a second device with a short code, so no child's email is collected. Store a nickname and progress only, in an EU region.
+- **For a school or an organisation:** Supabase Pro (USD 25 a month, never paused, daily backups) or a backend the organisation hosts itself, such as PocketBase.
+- **Other free options:** Neon (Postgres that sleeps but does not pause), Firebase Spark (offline cache built in, but sign-in runs in US data centres) and Cloudflare D1 (generous, but you write and secure the API yourself).
+
 ## Independence
 
 Quetzal is an independent project. It is not affiliated with, endorsed by or derived from any school, distance-learning provider or ministry. Lessons are original and written from the public official programmes, which are listed with links on the sources page. It is not a school and gives no diploma: families remain responsible for their child's enrolment and for the rules of the country they live in.
